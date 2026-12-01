@@ -1,0 +1,43 @@
+{
+  "path": "/blog/what-drives-moq",
+  "role": "post",
+  "infoTask": "Read: What actually drives MOQ in cut-and-sew",
+  "seo": {
+    "title": "Understanding What Drives Minimum Order Quantity (MOQ)",
+    "description": "Factors influencing Minimum Order Quantity in cut-and-sew apparel manufacturing Tell us what you need and we will reply with a quote.",
+    "canonicalPath": "/blog/what-drives-moq",
+    "primaryKeyword": "MOQ factors",
+    "internalLinks": [],
+    "ogImage": null
+  },
+  "blocks": [
+    {
+      "id": "hero-what-drives-moq",
+      "type": "hero",
+      "props": {
+        "headline": "What actually drives MOQ in cut-and-sew",
+        "subhead": "Understanding the factors that influence Minimum Order Quantity (MOQ) in cut-and-sew apparel manufacturing is crucial for buyers.",
+        "primaryCta": null
+      }
+    },
+    {
+      "id": "summary-what-drives-moq",
+      "type": "summary",
+      "props": {
+        "text": "Understanding the factors that influence Minimum Order Quantity (MOQ) in cut-and-sew apparel manufacturing is crucial for buyers."
+      }
+    },
+    {
+      "id": "cta-contact",
+      "type": "cta",
+      "props": {
+        "heading": "Start your order",
+        "body": "Tell us what you need — Asloom will reply with a quote.",
+        "action": {
+          "label": "Contact us",
+          "targetPath": "/contact"
+        }
+      }
+    }
+  ]
+}

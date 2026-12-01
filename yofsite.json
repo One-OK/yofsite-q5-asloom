@@ -1,0 +1,276 @@
+{
+  "schema_version": "contentdoc.v2",
+  "locale": "en-US",
+  "region": null,
+  "brand": {
+    "name": "Asloom",
+    "tagline": null
+  },
+  "site": {
+    "name": "Asloom",
+    "description": "Asloom is a cut-and-sew apparel manufacturer serving overseas B2B buyers.",
+    "canonicalBase": "https://asloom.com"
+  },
+  "theme": {
+    "primary": "#0f172a",
+    "accent": "#2563eb",
+    "surface": "#ffffff",
+    "text": "#1e293b",
+    "muted": "#64748b",
+    "font": "system-ui"
+  },
+  "images": [
+    {
+      "slot": "/:hero",
+      "prompt": "Apparel manufacturing factory",
+      "alt": "Apparel manufacturing factory with sewing machines and garment workers",
+      "aspect": "16:9",
+      "url": null
+    },
+    {
+      "slot": "/about:hero",
+      "prompt": "Professional apparel factory production line with sewing machines and garment workers in a clean, organized environment",
+      "alt": "Professional apparel factory production line with sewing machines and garment workers",
+      "aspect": "16:9",
+      "url": null
+    },
+    {
+      "slot": "/contact:hero",
+      "prompt": "Contact us background image",
+      "alt": "Contact us background image",
+      "aspect": "16:9",
+      "url": null
+    },
+    {
+      "slot": "/faq:hero",
+      "prompt": "Apparel manufacturing factory",
+      "alt": "Apparel manufacturing factory",
+      "aspect": "16:9",
+      "url": null
+    },
+    {
+      "slot": "/how-it-works:hero",
+      "prompt": "Apparel manufacturing factory",
+      "alt": "Apparel manufacturing factory with sewing machines and garment workers",
+      "aspect": "16:9",
+      "url": null
+    },
+    {
+      "slot": "/moq-lead-time:hero",
+      "prompt": "apparel manufacturing factory",
+      "alt": "Apparel manufacturing factory with sewing machines and garment workers",
+      "aspect": "16:9",
+      "url": null
+    },
+    {
+      "slot": "/private-label:hero",
+      "prompt": "Apparel manufacturer factory",
+      "alt": "Apparel manufacturer factory",
+      "aspect": "16:9",
+      "url": null
+    },
+    {
+      "slot": "/full-custom:hero",
+      "prompt": "Custom apparel manufacturing factory",
+      "alt": "Custom apparel manufacturing factory with professional garment workers",
+      "aspect": "16:9",
+      "url": null
+    },
+    {
+      "slot": "/products:hero",
+      "prompt": "apparel manufacturing factory",
+      "alt": "apparel manufacturing factory",
+      "aspect": "16:9",
+      "url": null
+    },
+    {
+      "slot": "/quality:hero",
+      "prompt": "Apparel manufacturing quality control",
+      "alt": "Apparel manufacturing quality control with professional inspectors",
+      "aspect": "16:9",
+      "url": null
+    },
+    {
+      "slot": "/resources:hero",
+      "prompt": "Apparel manufacturing factory",
+      "alt": "Apparel manufacturing factory",
+      "aspect": "16:9",
+      "url": null
+    },
+    {
+      "slot": "/semi-custom:hero",
+      "prompt": "Apparel manufacturer factory photo",
+      "alt": "Apparel manufacturer factory photo",
+      "aspect": "16:9",
+      "url": null
+    },
+    {
+      "slot": "/buyer-types:hero",
+      "prompt": "Professional apparel factory workers inspecting high-quality cotton t-shirts in a clean manufacturing facility",
+      "alt": "Professional apparel factory workers inspecting high-quality cotton t-shirts",
+      "aspect": "16:9",
+      "url": null
+    },
+    {
+      "slot": "/buyer-types/brands:hero",
+      "prompt": "Apparel manufacturer factory floor",
+      "alt": "Apparel manufacturer factory floor with professional garment workers",
+      "aspect": "16:9",
+      "url": null
+    },
+    {
+      "slot": "/buyer-types/team-gym:hero",
+      "prompt": "Team wear and gym-focused apparel manufacturing",
+      "alt": "Team wear and gym-focused apparel manufacturing",
+      "aspect": "16:9",
+      "url": null
+    },
+    {
+      "slot": "/buyer-types/uniform-promo:hero",
+      "prompt": "A group of professional team members wearing high-quality, matching custom polo shirts in a clean, bright modern office environment.",
+      "alt": "A group of professional team members wearing high-quality, matching custom polo shirts",
+      "aspect": "16:9",
+      "url": null
+    },
+    {
+      "slot": "/buyer-types/uniform-promo:process",
+      "prompt": "A close-up shot of a professional garment technician reviewing a physical apparel sample and a tech pack on a clean workspace.",
+      "alt": "A close-up shot of a professional garment technician reviewing a physical apparel sample",
+      "aspect": "16:9",
+      "url": null
+    },
+    {
+      "slot": "/buyer-types/uniform-promo:proof",
+      "prompt": "A detailed macro shot of high-quality fabric texture and a precise stitching detail on a custom garment.",
+      "alt": "A detailed macro shot of high-quality fabric texture and a precise stitching detail",
+      "aspect": "16:9",
+      "url": null
+    },
+    {
+      "slot": "/buyer-types/uniform-promo:cta",
+      "prompt": "Neatly folded and packaged custom apparel in professional shipping boxes ready for international delivery.",
+      "alt": "Neatly folded and packaged custom apparel in professional shipping boxes ready for delivery",
+      "aspect": "16:9",
+      "url": null
+    },
+    {
+      "slot": "/glossary:hero",
+      "prompt": "Apparel manufacturing glossary illustration",
+      "alt": "Apparel manufacturing glossary illustration with definitions and explanations",
+      "aspect": "16:9",
+      "url": null
+    },
+    {
+      "slot": "/privacy:hero",
+      "prompt": "Data protection illustration",
+      "alt": "Data protection illustration with a lock and a shield",
+      "aspect": "16:9",
+      "url": null
+    },
+    {
+      "slot": "/services:hero",
+      "prompt": "A professional apparel manufacturing facility with high-quality sewing machines and organized fabric rolls in a clean, modern factory setting.",
+      "alt": "A professional apparel manufacturing facility with high-quality sewing machines and garment workers",
+      "aspect": "16:9",
+      "url": null
+    },
+    {
+      "slot": "/terms:hero",
+      "prompt": "Apparel manufacturing process",
+      "alt": "Apparel manufacturing process with a professional garment worker inspecting a sample",
+      "aspect": "16:9",
+      "url": null
+    }
+  ],
+  "navigation": [
+    {
+      "label": "Home",
+      "path": "/"
+    },
+    {
+      "label": "About",
+      "path": "/about"
+    },
+    {
+      "label": "Services",
+      "path": "/services"
+    },
+    {
+      "label": "FAQ",
+      "path": "/faq"
+    },
+    {
+      "label": "MOQ Lead Time",
+      "path": "/moq-lead-time"
+    },
+    {
+      "label": "How It Works",
+      "path": "/how-it-works"
+    },
+    {
+      "label": "Quality",
+      "path": "/quality"
+    },
+    {
+      "label": "Products",
+      "path": "/products"
+    },
+    {
+      "label": "Resources",
+      "path": "/resources"
+    },
+    {
+      "label": "Buyer Types",
+      "path": "/buyer-types"
+    },
+    {
+      "label": "Brands",
+      "path": "/buyer-types/brands"
+    },
+    {
+      "label": "Team Gym",
+      "path": "/buyer-types/team-gym"
+    },
+    {
+      "label": "Uniform Promo",
+      "path": "/buyer-types/uniform-promo"
+    },
+    {
+      "label": "Glossary",
+      "path": "/glossary"
+    },
+    {
+      "label": "Privacy",
+      "path": "/privacy"
+    },
+    {
+      "label": "Terms",
+      "path": "/terms"
+    },
+    {
+      "label": "Private Label",
+      "path": "/private-label"
+    },
+    {
+      "label": "Full Custom",
+      "path": "/full-custom"
+    },
+    {
+      "label": "Semi Custom",
+      "path": "/semi-custom"
+    },
+    {
+      "label": "Contact",
+      "path": "/contact"
+    }
+  ],
+  "site_config_version": 1,
+  "template": {
+    "id": "marketing-v1",
+    "version": "1.1.0"
+  },
+  "content_doc_schema": "contentdoc.v2",
+  "prompt_pack_version": "2026-11.v2.26",
+  "content_dir": "content",
+  "theme_dir": "theme"
+}

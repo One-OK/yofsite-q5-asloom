@@ -1,0 +1,80 @@
+{
+  "path": "/how-it-works",
+  "role": "page",
+  "infoTask": "Walk through the step-by-step cooperation process from tech packs to bulk delivery.",
+  "seo": {
+    "title": "Your Reliable OEM/ODM Apparel Manufacturer",
+    "description": "Asloom provides high-quality apparel manufacturing services to overseas B2B buyers with low MOQ and flexible production options.",
+    "canonicalPath": "/how-it-works",
+    "primaryKeyword": "how it works",
+    "internalLinks": [],
+    "ogImage": null
+  },
+  "blocks": [
+    {
+      "id": "hero-1",
+      "type": "hero",
+      "props": {
+        "headline": "Your Reliable OEM/ODM Apparel Manufacturer",
+        "subhead": "Asloom provides high-quality apparel manufacturing services to overseas B2B buyers, with low MOQ and flexible production options.",
+        "primaryCta": {
+          "label": "Get Started",
+          "targetPath": "/contact"
+        }
+      }
+    },
+    {
+      "id": "process-1",
+      "type": "process",
+      "props": {
+        "heading": "How We Work",
+        "steps": [
+          {
+            "title": "Step 1: Receive Your Tech Pack",
+            "description": "We review your tech pack and provide a feasibility assessment and quotation."
+          },
+          {
+            "title": "Step 2: Sample Development",
+            "description": "We develop samples based on your design and specifications, with 3 rounds of revisions included."
+          },
+          {
+            "title": "Step 3: Bulk Production",
+            "description": "We produce your apparel in bulk, with a lead time of approximately 30 days."
+          }
+        ]
+      }
+    },
+    {
+      "id": "proof-1",
+      "type": "proof",
+      "props": {
+        "heading": "Why Choose Asloom",
+        "items": [
+          {
+            "label": "Years in Business",
+            "value": "Since 2015",
+            "source": "Business Licence"
+          },
+          {
+            "label": "Partner Factory Experience",
+            "value": "Over 20 years",
+            "source": "Partner Factory"
+          }
+        ],
+        "note": null
+      }
+    },
+    {
+      "id": "cta-1",
+      "type": "cta",
+      "props": {
+        "heading": "Get Started with Asloom",
+        "body": "Contact us to learn more about our OEM/ODM apparel manufacturing services and how we can help you bring your designs to life.",
+        "action": {
+          "label": "Contact Us",
+          "targetPath": "/contact"
+        }
+      }
+    }
+  ]
+}

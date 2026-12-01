@@ -1,0 +1,117 @@
+{
+  "path": "/services",
+  "role": "services",
+  "infoTask": "Outline OEM/ODM capabilities and end-to-end manufacturing service scope.",
+  "seo": {
+    "title": "Professional OEM/ODM Apparel Manufacturing for Global B2B",
+    "description": "Asloom provides end-to-end cut-and-sew solutions for clothing brands, gym teams, and uniform providers worldwide. Contact us to request a quote.",
+    "canonicalPath": "/services",
+    "primaryKeyword": "apparel manufacturing services",
+    "internalLinks": [],
+    "ogImage": null
+  },
+  "blocks": [
+    {
+      "id": "hero-1",
+      "type": "hero",
+      "props": {
+        "headline": "Professional OEM/ODM Apparel Manufacturing for Global B2B Buyers",
+        "subhead": "From design concept to bulk production, Asloom provides end-to-end cut-and-sew solutions for clothing brands, gym teams, and uniform providers worldwide.",
+        "primaryCta": {
+          "label": "Start Your Inquiry",
+          "targetPath": "/contact"
+        }
+      }
+    },
+    {
+      "id": "summary-1",
+      "type": "summary",
+      "props": {
+        "text": "Asloom offers full-service OEM/ODM manufacturing with a low MOQ of 100 pieces per style and color, catering to brands and professional teams globally."
+      }
+    },
+    {
+      "id": "features-1",
+      "type": "features",
+      "props": {
+        "heading": "What can Asloom manufacture for you?",
+        "items": [
+          {
+            "title": "Full OEM/ODM Capabilities",
+            "description": "We transform your tech packs or design sketches into finished apparel, offering both complete customization and semi-custom options."
+          },
+          {
+            "title": "Low MOQ Flexibility",
+            "description": "Start small with a minimum order of just 100 pieces per style and color, making it easy to test new collections or manage niche markets."
+          },
+          {
+            "title": "Quality-Driven Production",
+            "description": "We manage strict quality controls, including third-party inspections and detailed workmanship reports for every order."
+          }
+        ]
+      }
+    },
+    {
+      "id": "process-1",
+      "type": "process",
+      "props": {
+        "heading": "Our End-to-End Manufacturing Workflow",
+        "steps": [
+          {
+            "title": "Inquiry & Quotation",
+            "description": "Submit your style and fabric requirements. We provide a detailed quotation including MOQ, lead time, and cost per style/color."
+          },
+          {
+            "title": "Sampling & Approval",
+            "description": "Receive physical samples within 7–15 days. We offer up to 3 revision rounds to ensure the fit and quality meet your standards."
+          },
+          {
+            "title": "Bulk Production",
+            "description": "Once the sample is approved via email, we move to bulk cutting. Production typically takes around 30 days."
+          },
+          {
+            "title": "QC & Global Dispatch",
+            "description": "We conduct strict quality checks and prepare all shipping documents, including commercial invoices and packing lists, for international delivery."
+          }
+        ]
+      }
+    },
+    {
+      "id": "proof-1",
+      "type": "proof",
+      "props": {
+        "heading": "Reliability by the Numbers",
+        "items": [
+          {
+            "label": "Monthly Capacity",
+            "value": "100,000 pcs",
+            "source": "fact-table"
+          },
+          {
+            "label": "Minimum Order",
+            "value": "100 pcs",
+            "source": "brief"
+          },
+          {
+            "label": "Sampling Time",
+            "value": "7–15 days",
+            "source": "fact-table"
+          }
+        ],
+        "note": "Capacity and lead times are based on standard operating procedures and order complexity."
+      }
+    },
+    {
+      "id": "cta-1",
+      "type": "cta",
+      "props": {
+        "heading": "Ready to Develop Your Next Collection?",
+        "body": "Contact Asloom today to discuss your manufacturing needs and receive a professional quotation tailored to your brand requirements.",
+        "action": {
+          "label": "Get a Quote",
+          "targetPath": "/contact"
+        }
+      }
+    }
+  ]
+}

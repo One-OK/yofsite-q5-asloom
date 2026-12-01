@@ -1,0 +1,80 @@
+{
+  "path": "/full-custom",
+  "role": "page",
+  "infoTask": "Explain the end-to-end custom design and development manufacturing service.",
+  "seo": {
+    "title": "Custom Apparel Manufacturing | Asloom",
+    "description": "Asloom provides OEM/ODM manufacturing services for brands, teams, and gyms worldwide with low MOQ and fast lead times. Contact us to request a quote.",
+    "canonicalPath": "/full-custom",
+    "primaryKeyword": "custom apparel",
+    "internalLinks": [],
+    "ogImage": null
+  },
+  "blocks": [
+    {
+      "id": "hero-1",
+      "type": "hero",
+      "props": {
+        "headline": "Custom Apparel Manufacturing",
+        "subhead": "Asloom provides OEM/ODM manufacturing services for brands, teams, and gyms worldwide.",
+        "primaryCta": {
+          "label": "Get Started",
+          "targetPath": "/contact"
+        }
+      }
+    },
+    {
+      "id": "process-1",
+      "type": "process",
+      "props": {
+        "heading": "How Our Custom Manufacturing Service Works",
+        "steps": [
+          {
+            "title": "Design and Development",
+            "description": "Our team works with you to create a custom design that meets your needs."
+          },
+          {
+            "title": "Sampling and Revision",
+            "description": "We provide samples and revise them based on your feedback."
+          },
+          {
+            "title": "Production and Delivery",
+            "description": "We manufacture and deliver your custom apparel products."
+          }
+        ]
+      }
+    },
+    {
+      "id": "proof-1",
+      "type": "proof",
+      "props": {
+        "heading": "Why Choose Asloom for Custom Apparel Manufacturing",
+        "items": [
+          {
+            "label": "Years in Business",
+            "value": "Since 2015",
+            "source": "Business licence"
+          },
+          {
+            "label": "MOQ",
+            "value": "100 pcs per style and colour",
+            "source": "Brief"
+          }
+        ],
+        "note": null
+      }
+    },
+    {
+      "id": "cta-1",
+      "type": "cta",
+      "props": {
+        "heading": "Get Started with Custom Apparel Manufacturing",
+        "body": "Contact us to learn more about our custom manufacturing services.",
+        "action": {
+          "label": "Contact Us",
+          "targetPath": "/contact"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "path": "/buyer-types",
+  "role": "page",
+  "infoTask": "Introduce how Asloom serves different market segments like brands and gym teams.",
+  "seo": {
+    "title": "Asloom: Your OEM/ODM Apparel Manufacturing Partner",
+    "description": "Asloom delivers high-quality cut-and-sew apparel with low MOQs for emerging clothing brands, professional gym teams, and promotional agencies.",
+    "canonicalPath": "/buyer-types",
+    "primaryKeyword": "buyer types",
+    "internalLinks": [],
+    "ogImage": null
+  },
+  "blocks": [
+    {
+      "id": "hero-1",
+      "type": "hero",
+      "props": {
+        "headline": "Asloom: Your OEM/ODM Apparel Manufacturing Partner",
+        "subhead": "From emerging clothing brands to professional gym teams and promotional agencies, we deliver high-quality cut-and-sew apparel with low MOQs.",
+        "primaryCta": {
+          "label": "Get a Quote",
+          "targetPath": "/contact"
+        }
+      }
+    },
+    {
+      "id": "definition-1",
+      "type": "definition",
+      "props": {
+        "term": "Cut-and-Sew Manufacturing",
+        "definition": "A specialized production process where fabric is cut into specific patterns and then sewn together to create custom garments, offering complete control over fit, fabric, and design."
+      }
+    },
+    {
+      "id": "features-1",
+      "type": "features",
+      "props": {
+        "heading": "How We Support Your Specific Business Needs?",
+        "items": [
+          {
+            "title": "For Growing Apparel Brands",
+            "description": "Scale your brand with full OEM/ODM services. We manage everything from fabric sourcing to production, supporting your unique design vision."
+          },
+          {
+            "title": "For Gyms and Athletic Teams",
+            "description": "Custom teamwear with low MOQs of 100 pcs per style. Perfect for high-quality athletic gear that builds community and brand identity."
+          },
+          {
+            "title": "For Uniform and Promo Needs",
+            "description": "Reliable production for corporate uniforms or promotional merchandise, ensuring consistent quality and timely delivery for your bulk orders."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cta-1",
+      "type": "cta",
+      "props": {
+        "heading": "Ready to Start Your Custom Collection?",
+        "body": "Contact us today to discuss your tech packs, fabric requirements, and production timelines. Our team is ready to bring your ideas to life.",
+        "action": {
+          "label": "Contact us",
+          "targetPath": "/contact"
+        }
+      }
+    }
+  ]
+}

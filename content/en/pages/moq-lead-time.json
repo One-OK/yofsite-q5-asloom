@@ -1,0 +1,85 @@
+{
+  "path": "/moq-lead-time",
+  "role": "page",
+  "infoTask": "Explain low MOQ requirements and standard production timelines for different orders.",
+  "seo": {
+    "title": "Low MOQ Apparel Manufacturer | Asloom",
+    "description": "Asloom offers OEM/ODM manufacturing with low MOQ of 100 pcs per style and colour for overseas B2B buyers. Contact us to request a quote.",
+    "canonicalPath": "/moq-lead-time",
+    "primaryKeyword": "low MOQ",
+    "internalLinks": [],
+    "ogImage": null
+  },
+  "blocks": [
+    {
+      "id": "hero-1",
+      "type": "hero",
+      "props": {
+        "headline": "Low MOQ Apparel Manufacturer",
+        "subhead": "Asloom offers OEM/ODM manufacturing with low MOQ of 100 pcs per style and colour, serving overseas B2B buyers.",
+        "primaryCta": {
+          "label": "Get a Quote",
+          "targetPath": "/contact"
+        }
+      }
+    },
+    {
+      "id": "process-1",
+      "type": "process",
+      "props": {
+        "heading": "How to Start Your Order",
+        "steps": [
+          {
+            "title": "Step 1: Send Inquiry",
+            "description": "Send us your inquiry with style, fabric, and quantity requirements."
+          },
+          {
+            "title": "Step 2: Receive Quotation",
+            "description": "We will send you a quotation with MOQ and lead time per style and colour."
+          },
+          {
+            "title": "Step 3: Confirm Order",
+            "description": "Confirm your order and pay the sample fee and deposit."
+          }
+        ]
+      }
+    },
+    {
+      "id": "proof-1",
+      "type": "proof",
+      "props": {
+        "heading": "Our Manufacturing Capabilities",
+        "items": [
+          {
+            "label": "MOQ",
+            "value": "100 pcs per style and colour",
+            "source": "brief"
+          },
+          {
+            "label": "Sampling Time",
+            "value": "7-15 days",
+            "source": "brief"
+          },
+          {
+            "label": "Bulk Lead Time",
+            "value": "~30 days",
+            "source": "brief"
+          }
+        ],
+        "note": null
+      }
+    },
+    {
+      "id": "cta-1",
+      "type": "cta",
+      "props": {
+        "heading": "Get Started with Your Order",
+        "body": "Contact us to learn more about our low MOQ apparel manufacturing services.",
+        "action": {
+          "label": "Contact Us",
+          "targetPath": "/contact"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "path": "/products/fsy33199",
+  "role": "product",
+  "collection": "products",
+  "itemKey": "fsy33199",
+  "infoTask": "Read the Jacket Manufacturer — Style FSY33199 specification and send an enquiry.",
+  "seo": {
+    "title": "Jacket Manufacturer — Style FSY33199 | Asloom",
+    "description": "Style FSY33199 in the Jackets programme. OEM/ODM — cut and sewn to your specification. Send your specifications or a reference sample for a quote.",
+    "canonicalPath": "/products/fsy33199",
+    "primaryKeyword": "Jacket Manufacturer — Style FSY33199",
+    "internalLinks": [],
+    "ogImage": null
+  },
+  "blocks": [
+    {
+      "id": "detail-fsy33199",
+      "type": "product-detail",
+      "props": {
+        "itemKey": "fsy33199"
+      }
+    },
+    {
+      "id": "cta-contact",
+      "type": "cta",
+      "props": {
+        "heading": "Start your order",
+        "body": "Tell us what you need — Asloom will reply with a quote.",
+        "action": {
+          "label": "Contact us",
+          "targetPath": "/contact"
+        }
+      }
+    }
+  ]
+}

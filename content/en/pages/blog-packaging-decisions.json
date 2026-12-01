@@ -1,0 +1,43 @@
+{
+  "path": "/blog/packaging-decisions",
+  "role": "post",
+  "infoTask": "Read: Hangtag, polybag, carton: where packaging changes unit cost",
+  "seo": {
+    "title": "Packaging Decisions in Apparel Manufacturing",
+    "description": "Learn how packaging decisions impact unit costs for apparel manufacturers and make informed decisions. Contact us to request a quote.",
+    "canonicalPath": "/blog/packaging-decisions",
+    "primaryKeyword": "packaging decisions",
+    "internalLinks": [],
+    "ogImage": null
+  },
+  "blocks": [
+    {
+      "id": "hero-packaging-decisions",
+      "type": "hero",
+      "props": {
+        "headline": "Hangtag, polybag, carton: where packaging changes unit cost",
+        "subhead": "Packaging decisions can significantly impact unit costs for apparel manufacturers. Understanding the options and their effects is crucial for informed decision-making.",
+        "primaryCta": null
+      }
+    },
+    {
+      "id": "summary-packaging-decisions",
+      "type": "summary",
+      "props": {
+        "text": "Packaging decisions can significantly impact unit costs for apparel manufacturers. Understanding the options and their effects is crucial for informed decision-making."
+      }
+    },
+    {
+      "id": "cta-contact",
+      "type": "cta",
+      "props": {
+        "heading": "Start your order",
+        "body": "Tell us what you need — Asloom will reply with a quote.",
+        "action": {
+          "label": "Contact us",
+          "targetPath": "/contact"
+        }
+      }
+    }
+  ]
+}

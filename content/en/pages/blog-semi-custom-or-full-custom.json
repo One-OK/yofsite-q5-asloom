@@ -1,0 +1,43 @@
+{
+  "path": "/blog/semi-custom-or-full-custom",
+  "role": "post",
+  "infoTask": "Read: Semi-custom or full custom: which brief do you actually have?",
+  "seo": {
+    "title": "Semi-Custom or Full Custom Manufacturing",
+    "description": "Decide between semi-custom and full custom manufacturing for your apparel brand with this guide. Contact us to request a quote.",
+    "canonicalPath": "/blog/semi-custom-or-full-custom",
+    "primaryKeyword": "semi-custom vs full custom",
+    "internalLinks": [],
+    "ogImage": null
+  },
+  "blocks": [
+    {
+      "id": "hero-semi-custom-or-full-custom",
+      "type": "hero",
+      "props": {
+        "headline": "Semi-custom or full custom: which brief do you actually have?",
+        "subhead": "Deciding between semi-custom and full custom manufacturing is a critical step for apparel brands. This guide helps you identify which approach matches your current technical brief and production goals.",
+        "primaryCta": null
+      }
+    },
+    {
+      "id": "summary-semi-custom-or-full-custom",
+      "type": "summary",
+      "props": {
+        "text": "Deciding between semi-custom and full custom manufacturing is a critical step for apparel brands. This guide helps you identify which approach matches your current technical brief and production goals."
+      }
+    },
+    {
+      "id": "cta-contact",
+      "type": "cta",
+      "props": {
+        "heading": "Start your order",
+        "body": "Tell us what you need — Asloom will reply with a quote.",
+        "action": {
+          "label": "Contact us",
+          "targetPath": "/contact"
+        }
+      }
+    }
+  ]
+}

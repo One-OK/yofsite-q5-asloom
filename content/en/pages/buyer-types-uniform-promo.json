@@ -1,0 +1,85 @@
+{
+  "path": "/buyer-types/uniform-promo",
+  "role": "page",
+  "infoTask": "Uniform & promo solutions: Apparel manufacturing for corporate uniforms and promotional items.",
+  "seo": {
+    "title": "Uniform & Promo Solutions | Asloom",
+    "description": "Asloom provides OEM/ODM apparel manufacturing for corporate uniforms and promotional items. Contact us to request a quote.",
+    "canonicalPath": "/buyer-types/uniform-promo",
+    "primaryKeyword": "uniform and promo solutions",
+    "internalLinks": [],
+    "ogImage": null
+  },
+  "blocks": [
+    {
+      "id": "hero-1",
+      "type": "hero",
+      "props": {
+        "headline": "Uniform & Promo Solutions",
+        "subhead": "Asloom provides OEM/ODM apparel manufacturing for corporate uniforms and promotional items.",
+        "primaryCta": {
+          "label": "Get Started",
+          "targetPath": "/contact"
+        }
+      }
+    },
+    {
+      "id": "process-1",
+      "type": "process",
+      "props": {
+        "heading": "How We Work",
+        "steps": [
+          {
+            "title": "Design and Sampling",
+            "description": "We provide sampling services with a lead time of 7-15 days."
+          },
+          {
+            "title": "Production and Quality Control",
+            "description": "We ensure high-quality products with a team of 90 people and a monthly capacity of 100,000 pcs."
+          },
+          {
+            "title": "Shipping and Delivery",
+            "description": "We provide commercial invoices, packing lists, and courier waybills, and deliver products worldwide."
+          }
+        ]
+      }
+    },
+    {
+      "id": "proof-1",
+      "type": "proof",
+      "props": {
+        "heading": "Why Choose Asloom",
+        "items": [
+          {
+            "label": "Years in Business",
+            "value": "Since 2015",
+            "source": "Business Licence"
+          },
+          {
+            "label": "Partner Factory Experience",
+            "value": "Over 20 years",
+            "source": "Partner Factory"
+          },
+          {
+            "label": "Team Size",
+            "value": "90 people",
+            "source": "Asloom Team"
+          }
+        ],
+        "note": null
+      }
+    },
+    {
+      "id": "cta-1",
+      "type": "cta",
+      "props": {
+        "heading": "Get in Touch",
+        "body": "Contact us to learn more about our uniform and promo solutions.",
+        "action": {
+          "label": "Contact Us",
+          "targetPath": "/contact"
+        }
+      }
+    }
+  ]
+}

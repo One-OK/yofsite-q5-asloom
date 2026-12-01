@@ -1,0 +1,50 @@
+{
+  "path": "/categories/shorts",
+  "role": "category",
+  "collection": "products",
+  "filter": {
+    "category": "Shorts"
+  },
+  "infoTask": "Browse Shorts styles and pick one to enquire about.",
+  "seo": {
+    "title": "Custom Shorts Manufacturer | Asloom",
+    "description": "11 Shorts products from Asloom. Browse the range and send your specifications for a quote. Send your specifications or a reference sample for a quote.",
+    "canonicalPath": "/categories/shorts",
+    "primaryKeyword": "Shorts",
+    "internalLinks": [],
+    "ogImage": null
+  },
+  "blocks": [
+    {
+      "id": "hero-shorts",
+      "type": "hero",
+      "props": {
+        "headline": "Shorts",
+        "subhead": "11 Shorts products from Asloom. Browse the range and send your specifications for a quote. Send your specifications or a reference sample for a quote.",
+        "primaryCta": null
+      }
+    },
+    {
+      "id": "list-shorts",
+      "type": "collection",
+      "props": {
+        "collection": "products",
+        "filter": {
+          "category": "Shorts"
+        }
+      }
+    },
+    {
+      "id": "cta-contact",
+      "type": "cta",
+      "props": {
+        "heading": "Start your order",
+        "body": "Tell us what you need — Asloom will reply with a quote.",
+        "action": {
+          "label": "Contact us",
+          "targetPath": "/contact"
+        }
+      }
+    }
+  ]
+}

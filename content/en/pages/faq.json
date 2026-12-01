@@ -1,0 +1,68 @@
+{
+  "path": "/faq",
+  "role": "faq",
+  "infoTask": "Frequently asked questions: Clear answers regarding MOQ, lead times, sampling, and shipping processes.",
+  "seo": {
+    "title": "Apparel Manufacturing FAQs | Asloom OEM/ODM Services",
+    "description": "Find answers to frequently asked questions about Asloom's apparel manufacturing, including OEM/ODM manufacturing and low MOQ requirements.",
+    "canonicalPath": "/faq",
+    "primaryKeyword": "Asloom apparel manufacturing FAQs",
+    "internalLinks": [],
+    "ogImage": null
+  },
+  "blocks": [
+    {
+      "id": "hero-1",
+      "type": "hero",
+      "props": {
+        "headline": "Asloom: Your Partner in OEM/ODM Apparel Manufacturing",
+        "subhead": "We provide high-quality apparel manufacturing services to overseas B2B buyers, with a focus on OEM/ODM manufacturing and low MOQ of 100 pcs per style and color.",
+        "primaryCta": {
+          "label": "Contact Us",
+          "targetPath": "/contact"
+        }
+      }
+    },
+    {
+      "id": "faq-1",
+      "type": "faq",
+      "props": {
+        "heading": "Frequently Asked Questions",
+        "items": [
+          {
+            "question": "What is the minimum order quantity (MOQ) for full custom orders?",
+            "answer": "The MOQ for full custom orders is 100 pcs per style and color."
+          },
+          {
+            "question": "How long does it take to produce a sample?",
+            "answer": "The sampling time is 7-15 days."
+          },
+          {
+            "question": "What is the lead time for bulk production?",
+            "answer": "The bulk lead time is approximately 30 days."
+          },
+          {
+            "question": "Can I request a swatch card?",
+            "answer": "Yes, swatch cards are available upon request."
+          },
+          {
+            "question": "What is the payment term for samples and bulk orders?",
+            "answer": "Samples are 100% prepaid, and bulk orders require a minimum of 60% deposit to start production."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cta-1",
+      "type": "cta",
+      "props": {
+        "heading": "Get in Touch with Us",
+        "body": "If you have any further questions or would like to inquire about our services, please don't hesitate to contact us.",
+        "action": {
+          "label": "Contact Us",
+          "targetPath": "/contact"
+        }
+      }
+    }
+  ]
+}

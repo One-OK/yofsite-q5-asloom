@@ -1,0 +1,85 @@
+{
+  "path": "/full-custom",
+  "role": "page",
+  "infoTask": "Full custom: Exploring our end-to-end bespoke apparel development process.",
+  "seo": {
+    "title": "Your Partner in Custom Apparel Manufacturing",
+    "description": "Asloom provides OEM/ODM manufacturing services with low MOQ of 100 pcs per style and color, serving brands, teams, gyms, and uniform/promo buyers worldwide.",
+    "canonicalPath": "/full-custom",
+    "primaryKeyword": "custom apparel manufacturing",
+    "internalLinks": [],
+    "ogImage": null
+  },
+  "blocks": [
+    {
+      "id": "hero-1",
+      "type": "hero",
+      "props": {
+        "headline": "Your Partner in Custom Apparel Manufacturing",
+        "subhead": "Asloom provides OEM/ODM manufacturing services with low MOQ of 100 pcs per style and color, serving brands, teams, gyms, and uniform/promo buyers worldwide.",
+        "primaryCta": {
+          "label": "Get Started",
+          "targetPath": "/contact"
+        }
+      }
+    },
+    {
+      "id": "process-1",
+      "type": "process",
+      "props": {
+        "heading": "How Our Custom Apparel Manufacturing Process Works",
+        "steps": [
+          {
+            "title": "Design and Sampling",
+            "description": "We work with you to create a custom design, and then provide a sample for your approval."
+          },
+          {
+            "title": "Production and Quality Control",
+            "description": "Once the sample is approved, we start production and ensure quality control through our partner factory with over 20 years of experience."
+          },
+          {
+            "title": "Shipping and Delivery",
+            "description": "We provide commercial invoices, packing lists, and courier waybills, and ensure timely delivery of your custom apparel."
+          }
+        ]
+      }
+    },
+    {
+      "id": "proof-1",
+      "type": "proof",
+      "props": {
+        "heading": "Why Choose Asloom for Your Custom Apparel Needs",
+        "items": [
+          {
+            "label": "Years in Business",
+            "value": "Since 2015",
+            "source": "Business License"
+          },
+          {
+            "label": "Partner Factory Experience",
+            "value": "Over 20 years",
+            "source": "Partner Factory"
+          },
+          {
+            "label": "MOQ",
+            "value": "100 pcs per style and color",
+            "source": "Asloom Manufacturing"
+          }
+        ],
+        "note": null
+      }
+    },
+    {
+      "id": "cta-1",
+      "type": "cta",
+      "props": {
+        "heading": "Get Started with Your Custom Apparel Project",
+        "body": "Contact us today to learn more about our custom apparel manufacturing services and how we can help you bring your vision to life.",
+        "action": {
+          "label": "Contact Us",
+          "targetPath": "/contact"
+        }
+      }
+    }
+  ]
+}

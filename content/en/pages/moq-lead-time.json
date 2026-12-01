@@ -1,0 +1,85 @@
+{
+  "path": "/moq-lead-time",
+  "role": "page",
+  "infoTask": "Order requirements: Detailed breakdown of minimum order quantities and production lead times.",
+  "seo": {
+    "title": "MOQ and Lead Times for Custom Apparel | Asloom",
+    "description": "Discover Asloom's low MOQ 100 pcs per style and colour and typical lead times for overseas B2B apparel manufacturing and OEM/ODM services.",
+    "canonicalPath": "/moq-lead-time",
+    "primaryKeyword": "Asloom MOQ and lead times",
+    "internalLinks": [],
+    "ogImage": null
+  },
+  "blocks": [
+    {
+      "id": "hero-1",
+      "type": "hero",
+      "props": {
+        "headline": "Asloom: Your Partner in OEM/ODM Apparel Manufacturing",
+        "subhead": "Low MOQ of 100 pcs per style and colour, serving brands, teams, gyms, and uniform/promo buyers worldwide",
+        "primaryCta": {
+          "label": "Get a Quote",
+          "targetPath": "/contact"
+        }
+      }
+    },
+    {
+      "id": "process-1",
+      "type": "process",
+      "props": {
+        "heading": "How to Start Your Order",
+        "steps": [
+          {
+            "title": "Send Inquiry",
+            "description": "Contact us with your design and quantity requirements"
+          },
+          {
+            "title": "Get Quotation",
+            "description": "We provide a detailed quotation with MOQ and lead time per style and colour"
+          },
+          {
+            "title": "Place Order",
+            "description": "Pay a 60% deposit to start production, with the balance due before shipping"
+          }
+        ]
+      }
+    },
+    {
+      "id": "proof-1",
+      "type": "proof",
+      "props": {
+        "heading": "Why Choose Asloom",
+        "items": [
+          {
+            "label": "Years in Business",
+            "value": "Since 2015",
+            "source": "Business licence"
+          },
+          {
+            "label": "MOQ",
+            "value": "100 pcs per style and colour",
+            "source": "Quotation detail"
+          },
+          {
+            "label": "Sampling Time",
+            "value": "7–15 days",
+            "source": "Sampling time"
+          }
+        ],
+        "note": null
+      }
+    },
+    {
+      "id": "cta-1",
+      "type": "cta",
+      "props": {
+        "heading": "Get Started with Asloom",
+        "body": "Contact us to discuss your OEM/ODM apparel manufacturing needs",
+        "action": {
+          "label": "Contact Us",
+          "targetPath": "/contact"
+        }
+      }
+    }
+  ]
+}

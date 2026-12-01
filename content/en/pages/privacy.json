@@ -1,0 +1,80 @@
+{
+  "path": "/privacy",
+  "role": "page",
+  "infoTask": "Privacy policy: How we manage and protect your business data and communications.",
+  "seo": {
+    "title": "Protecting Your Business Data | Asloom",
+    "description": "Asloom is committed to safeguarding your information and ensuring the security of our communications. Contact us to request a quote.",
+    "canonicalPath": "/privacy",
+    "primaryKeyword": "data protection",
+    "internalLinks": [],
+    "ogImage": null
+  },
+  "blocks": [
+    {
+      "id": "hero-1",
+      "type": "hero",
+      "props": {
+        "headline": "Protecting Your Business Data",
+        "subhead": "Asloom is committed to safeguarding your information and ensuring the security of our communications.",
+        "primaryCta": {
+          "label": "Learn More",
+          "targetPath": "/about"
+        }
+      }
+    },
+    {
+      "id": "process-1",
+      "type": "process",
+      "props": {
+        "heading": "How We Handle Your Data",
+        "steps": [
+          {
+            "title": "Collection",
+            "description": "We collect your data through our website and communication channels."
+          },
+          {
+            "title": "Storage",
+            "description": "Your data is stored securely on our servers."
+          },
+          {
+            "title": "Protection",
+            "description": "We implement robust security measures to protect your data from unauthorized access."
+          }
+        ]
+      }
+    },
+    {
+      "id": "proof-1",
+      "type": "proof",
+      "props": {
+        "heading": "Our Commitment to Security",
+        "items": [
+          {
+            "label": "Years in Business",
+            "value": "Since 2015",
+            "source": "Business Licence"
+          },
+          {
+            "label": "Certifications",
+            "value": "Fabric-level OEKO-TEX, GOTS and GRS certificates",
+            "source": "Fabric Suppliers"
+          }
+        ],
+        "note": null
+      }
+    },
+    {
+      "id": "cta-1",
+      "type": "cta",
+      "props": {
+        "heading": "Get in Touch",
+        "body": "If you have any questions or concerns about our privacy policy, please don't hesitate to reach out.",
+        "action": {
+          "label": "Contact Us",
+          "targetPath": "/contact"
+        }
+      }
+    }
+  ]
+}

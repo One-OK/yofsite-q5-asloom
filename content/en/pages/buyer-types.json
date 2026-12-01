@@ -1,0 +1,80 @@
+{
+  "path": "/buyer-types",
+  "role": "page",
+  "infoTask": "Target segments: Overview of how we serve brands, teams, and promotional clients.",
+  "seo": {
+    "title": "Who We Serve: Apparel Manufacturing for B2B | Asloom",
+    "description": "Asloom provides high-quality apparel manufacturing services tailored for brands, gym teams, and promotional clothing buyers worldwide.",
+    "canonicalPath": "/buyer-types",
+    "primaryKeyword": "Asloom B2B buyer segments",
+    "internalLinks": [],
+    "ogImage": null
+  },
+  "blocks": [
+    {
+      "id": "hero-1",
+      "type": "hero",
+      "props": {
+        "headline": "Your Partner in OEM/ODM Apparel Manufacturing",
+        "subhead": "We serve brands, teams, and promotional clients with high-quality apparel manufacturing services.",
+        "primaryCta": {
+          "label": "Get Started",
+          "targetPath": "/contact"
+        }
+      }
+    },
+    {
+      "id": "features-1",
+      "type": "features",
+      "props": {
+        "heading": "How We Serve Our Clients",
+        "items": [
+          {
+            "title": "Low MOQ",
+            "description": "We offer a low minimum order quantity of 100 pieces per style and color."
+          },
+          {
+            "title": "OEM/ODM Manufacturing",
+            "description": "We provide OEM and ODM manufacturing services to meet your specific needs."
+          },
+          {
+            "title": "Quality Assurance",
+            "description": "We ensure high-quality products through our rigorous quality control process."
+          }
+        ]
+      }
+    },
+    {
+      "id": "proof-1",
+      "type": "proof",
+      "props": {
+        "heading": "Our Expertise",
+        "items": [
+          {
+            "label": "Years in Business",
+            "value": "Since 2015",
+            "source": "business licence"
+          },
+          {
+            "label": "Partner Factory Experience",
+            "value": "Over 20 years",
+            "source": "partner factory"
+          }
+        ],
+        "note": null
+      }
+    },
+    {
+      "id": "cta-1",
+      "type": "cta",
+      "props": {
+        "heading": "Get in Touch",
+        "body": "Contact us to learn more about our apparel manufacturing services.",
+        "action": {
+          "label": "Contact Us",
+          "targetPath": "/contact"
+        }
+      }
+    }
+  ]
+}

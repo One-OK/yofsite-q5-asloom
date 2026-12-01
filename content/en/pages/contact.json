@@ -1,0 +1,72 @@
+{
+  "path": "/contact",
+  "role": "contact",
+  "infoTask": "Get in touch: Contact information and lead inquiry form for custom apparel manufacturing requests.",
+  "seo": {
+    "title": "Contact Asloom for OEM/ODM Apparel Manufacturing",
+    "description": "Get in touch with Asloom for custom apparel manufacturing requests. We serve overseas B2B buyers with low MOQ 100 pcs per style and colour.",
+    "canonicalPath": "/contact",
+    "primaryKeyword": "Asloom contact for apparel manufacturing",
+    "internalLinks": [],
+    "ogImage": null
+  },
+  "blocks": [
+    {
+      "id": "hero-1",
+      "type": "hero",
+      "props": {
+        "headline": "Asloom: Your Partner in OEM/ODM Apparel Manufacturing",
+        "subhead": "Get in touch with us for custom apparel manufacturing requests. We serve overseas B2B buyers with low MOQ and high-quality products.",
+        "primaryCta": {
+          "label": "Contact Us",
+          "targetPath": "/contact"
+        }
+      }
+    },
+    {
+      "id": "contact-1",
+      "type": "contact",
+      "props": {
+        "heading": "Contact Information",
+        "email": "info@asloom.com",
+        "phone": "+86 186 8866 5510",
+        "address": "No. 200 Hongfu Road, Nancheng Street, Dongguan, Guangdong, China",
+        "pendingNote": "Please fill in the form below to send us a message."
+      }
+    },
+    {
+      "id": "form-1",
+      "type": "form",
+      "props": {
+        "heading": null,
+        "fields": [
+          {
+            "name": "name",
+            "type": "text",
+            "label": "Name",
+            "required": true,
+            "placeholder": "Your name"
+          },
+          {
+            "name": "email",
+            "type": "email",
+            "label": "Email",
+            "required": true,
+            "placeholder": "Your email"
+          },
+          {
+            "name": "message",
+            "type": "textarea",
+            "label": "Message",
+            "required": true,
+            "placeholder": "Your message"
+          }
+        ],
+        "submitLabel": "Send message",
+        "successMessage": "Thank you for your message. We will get back to you soon.",
+        "honeypotField": "website",
+        "turnstile": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "path": "/services",
+  "role": "services",
+  "infoTask": "Service details: Comprehensive OEM/ODM apparel manufacturing solutions tailored for diverse B2B client needs.",
+  "seo": {
+    "title": "Professional OEM/ODM Cut-and-Sew Apparel Manufacturing",
+    "description": "Providing scalable manufacturing solutions for global brands, gym teams, and promotional uniform buyers. Contact us to request a quote.",
+    "canonicalPath": "/services",
+    "primaryKeyword": "apparel manufacturing services",
+    "internalLinks": [],
+    "ogImage": null
+  },
+  "blocks": [
+    {
+      "id": "hero-1",
+      "type": "hero",
+      "props": {
+        "headline": "Professional OEM/ODM Cut-and-Sew Apparel Manufacturing",
+        "subhead": "Providing scalable manufacturing solutions for global brands, gym teams, and promotional uniform buyers. From custom tech packs to bulk production, we bring your apparel designs to life with low MOQs.",
+        "primaryCta": {
+          "label": "Start Your Project",
+          "targetPath": "/contact"
+        }
+      }
+    },
+    {
+      "id": "summary-1",
+      "type": "summary",
+      "props": {
+        "text": "Asloom offers end-to-end OEM and ODM apparel manufacturing services for B2B clients worldwide, specializing in custom production with low MOQs starting at 100 pieces."
+      }
+    },
+    {
+      "id": "process-1",
+      "type": "process",
+      "props": {
+        "heading": "How We Bring Your Designs to Life",
+        "steps": [
+          {
+            "title": "Consultation & Tech Pack",
+            "description": "Share your design ideas or tech packs. Even if you only have a partial tech pack, our team will assess feasibility regarding style, fabric, and process."
+          },
+          {
+            "title": "Sampling & Approval",
+            "description": "We create samples within 7–15 days. Once you review the workmanship via video or photos, we proceed only after your formal email approval."
+          },
+          {
+            "title": "Bulk Production",
+            "description": "Upon a 60% deposit, we start bulk cutting and sewing. Production typically takes around 30 days, ensuring high-quality output for your brand."
+          },
+          {
+            "title": "Quality Control & Dispatch",
+            "description": "We welcome third-party inspections. Once production is complete, we prepare all shipping documents and dispatch your order worldwide."
+          }
+        ]
+      }
+    },
+    {
+      "id": "features-1",
+      "type": "features",
+      "props": {
+        "heading": "Why Partner with Asloom for Your Apparel Needs?",
+        "items": [
+          {
+            "title": "Flexible Manufacturing",
+            "description": "We offer both OEM and ODM services, allowing you to use your own custom designs or work with our expertise to develop new products."
+          },
+          {
+            "title": "Low MOQ for Scaling",
+            "description": "Start small with a low MOQ of 100 pieces per style and colour, making it easier for emerging brands to manage inventory."
+          },
+          {
+            "title": "Scalable Production Capacity",
+            "description": "With a monthly capacity of 100,000 pieces and a dedicated team, we can handle both small niche batches and large-scale orders."
+          }
+        ]
+      }
+    },
+    {
+      "id": "proof-1",
+      "type": "proof",
+      "props": {
+        "heading": "Manufacturing by the Numbers",
+        "items": [
+          {
+            "label": "Monthly Capacity",
+            "value": "100,000 pcs",
+            "source": "brief"
+          },
+          {
+            "label": "Minimum Order Quantity",
+            "value": "100 pcs per style/colour",
+            "source": "brief"
+          },
+          {
+            "label": "Sampling Lead Time",
+            "value": "7–15 days",
+            "source": "brief"
+          }
+        ],
+        "note": "All production metrics and lead times are based on standard operating procedures."
+      }
+    },
+    {
+      "id": "cta-1",
+      "type": "cta",
+      "props": {
+        "heading": "Ready to Start Your Custom Apparel Order?",
+        "body": "Contact us today to discuss your requirements, request a quotation, or inquire about fabric swatches. Let's build your brand together.",
+        "action": {
+          "label": "Get a Quote",
+          "targetPath": "/contact"
+        }
+      }
+    }
+  ]
+}

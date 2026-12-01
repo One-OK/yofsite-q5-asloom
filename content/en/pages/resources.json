@@ -1,0 +1,85 @@
+{
+  "path": "/resources",
+  "role": "page",
+  "infoTask": "Buyer resources: Guides and helpful information to assist in apparel sourcing and production.",
+  "seo": {
+    "title": "Apparel Sourcing Resources & Guides | Asloom",
+    "description": "Access helpful guides and information from Asloom to assist in your apparel sourcing and OEM/ODM manufacturing for brands and teams.",
+    "canonicalPath": "/resources",
+    "primaryKeyword": "Asloom apparel sourcing guides",
+    "internalLinks": [],
+    "ogImage": null
+  },
+  "blocks": [
+    {
+      "id": "hero-1",
+      "type": "hero",
+      "props": {
+        "headline": "Your Partner in OEM/ODM Apparel Manufacturing",
+        "subhead": "Asloom provides guides and helpful information to assist in apparel sourcing and production for brands, teams, and gyms.",
+        "primaryCta": {
+          "label": "Get Started",
+          "targetPath": "/contact"
+        }
+      }
+    },
+    {
+      "id": "process-1",
+      "type": "process",
+      "props": {
+        "heading": "How to Work with Us",
+        "steps": [
+          {
+            "title": "Step 1: Contact Us",
+            "description": "Reach out to us through our contact page or email to discuss your apparel needs."
+          },
+          {
+            "title": "Step 2: Receive a Quotation",
+            "description": "We will provide you with a detailed quotation, including MOQ and lead time per style and color."
+          },
+          {
+            "title": "Step 3: Approve Samples",
+            "description": "We will send you samples for approval before bulk production begins."
+          }
+        ]
+      }
+    },
+    {
+      "id": "proof-1",
+      "type": "proof",
+      "props": {
+        "heading": "Why Choose Asloom",
+        "items": [
+          {
+            "label": "Years in Business",
+            "value": "Since 2015",
+            "source": "Business License"
+          },
+          {
+            "label": "Partner Factory Experience",
+            "value": "Over 20 years",
+            "source": "Partner Factory"
+          },
+          {
+            "label": "Team Size",
+            "value": "90 people",
+            "source": "Asloom Team"
+          }
+        ],
+        "note": null
+      }
+    },
+    {
+      "id": "cta-1",
+      "type": "cta",
+      "props": {
+        "heading": "Get in Touch",
+        "body": "Contact us to learn more about our OEM/ODM apparel manufacturing services.",
+        "action": {
+          "label": "Contact Us",
+          "targetPath": "/contact"
+        }
+      }
+    }
+  ]
+}

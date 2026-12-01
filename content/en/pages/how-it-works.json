@@ -1,0 +1,85 @@
+{
+  "path": "/how-it-works",
+  "role": "page",
+  "infoTask": "Process guide: A step-by-step walkthrough of our manufacturing and sampling workflow.",
+  "seo": {
+    "title": "How Our Apparel Manufacturing Works | Asloom Guide",
+    "description": "Learn how Asloom provides high-quality cut-and-sew apparel manufacturing services with low MOQ 100 pcs per style and colour for B2B clients.",
+    "canonicalPath": "/how-it-works",
+    "primaryKeyword": "Asloom manufacturing process guide",
+    "internalLinks": [],
+    "ogImage": null
+  },
+  "blocks": [
+    {
+      "id": "hero-1",
+      "type": "hero",
+      "props": {
+        "headline": "Asloom: Your Partner in OEM/ODM Apparel Manufacturing",
+        "subhead": "We provide high-quality cut-and-sew apparel manufacturing services to overseas B2B buyers, with a focus on OEM/ODM manufacturing and low MOQ of 100 pcs per style and colour.",
+        "primaryCta": {
+          "label": "Get Started",
+          "targetPath": "/contact"
+        }
+      }
+    },
+    {
+      "id": "process-1",
+      "type": "process",
+      "props": {
+        "heading": "How We Work",
+        "steps": [
+          {
+            "title": "Step 1: Quotation and Sampling",
+            "description": "We provide a detailed quotation with MOQ and lead time per style and colour, and offer sampling services with a sampling time of 7-15 days."
+          },
+          {
+            "title": "Step 2: Fabric Approval and Production",
+            "description": "We confirm fabric samples with video and photos before bulk production, and ensure that our production meets the required standards."
+          },
+          {
+            "title": "Step 3: Quality Control and Shipping",
+            "description": "We conduct thorough quality control checks and provide dispatch photos, and ship products with commercial invoices, packing lists, and courier waybills."
+          }
+        ]
+      }
+    },
+    {
+      "id": "proof-1",
+      "type": "proof",
+      "props": {
+        "heading": "Why Choose Us",
+        "items": [
+          {
+            "label": "Years in Business",
+            "value": "Since 2015",
+            "source": "Business licence"
+          },
+          {
+            "label": "Partner Factory Experience",
+            "value": "Over 20 years",
+            "source": "Partner factory"
+          },
+          {
+            "label": "Team Size",
+            "value": "90 people",
+            "source": "Asloom"
+          }
+        ],
+        "note": null
+      }
+    },
+    {
+      "id": "cta-1",
+      "type": "cta",
+      "props": {
+        "heading": "Get in Touch",
+        "body": "Contact us to learn more about our OEM/ODM apparel manufacturing services and how we can help you.",
+        "action": {
+          "label": "Contact Us",
+          "targetPath": "/contact"
+        }
+      }
+    }
+  ]
+}

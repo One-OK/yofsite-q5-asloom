@@ -1,0 +1,85 @@
+{
+  "path": "/products",
+  "role": "page",
+  "infoTask": "Product catalog: Explore our range of apparel categories from t-shirts to jackets.",
+  "seo": {
+    "title": "Custom Apparel Product Categories | Asloom Manufacturing",
+    "description": "Explore Asloom's range of apparel categories, including t-shirts, polos, and hoodies, featuring low MOQ 100 pcs per style and colour.",
+    "canonicalPath": "/products",
+    "primaryKeyword": "Asloom apparel product catalog",
+    "internalLinks": [],
+    "ogImage": null
+  },
+  "blocks": [
+    {
+      "id": "hero-1",
+      "type": "hero",
+      "props": {
+        "headline": "Your Partner in OEM/ODM Apparel Manufacturing",
+        "subhead": "Asloom offers a wide range of apparel categories, including t-shirts, polos, and hoodies, with low MOQ and fast lead times.",
+        "primaryCta": {
+          "label": "Explore Our Products",
+          "targetPath": "/contact"
+        }
+      }
+    },
+    {
+      "id": "process-1",
+      "type": "process",
+      "props": {
+        "heading": "How We Work",
+        "steps": [
+          {
+            "title": "Design and Sampling",
+            "description": "We offer 7-15 days sampling time and 3 rounds of sample revision."
+          },
+          {
+            "title": "Production and Quality Control",
+            "description": "We have a team of 90 people and a monthly capacity of 100,000 pcs."
+          },
+          {
+            "title": "Shipping and Delivery",
+            "description": "We provide commercial invoice, packing list, and courier waybill, and offer 30 days quotation validity."
+          }
+        ]
+      }
+    },
+    {
+      "id": "proof-1",
+      "type": "proof",
+      "props": {
+        "heading": "Why Choose Us",
+        "items": [
+          {
+            "label": "Years in Business",
+            "value": "Since 2015",
+            "source": "business licence"
+          },
+          {
+            "label": "Partner Factory Experience",
+            "value": "Over 20 years",
+            "source": "partner factory"
+          },
+          {
+            "label": "Team Size",
+            "value": "90 people",
+            "source": "team size"
+          }
+        ],
+        "note": null
+      }
+    },
+    {
+      "id": "cta-1",
+      "type": "cta",
+      "props": {
+        "heading": "Get in Touch",
+        "body": "Contact us to learn more about our products and services.",
+        "action": {
+          "label": "Contact Us",
+          "targetPath": "/contact"
+        }
+      }
+    }
+  ]
+}

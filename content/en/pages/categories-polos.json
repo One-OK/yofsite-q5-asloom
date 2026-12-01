@@ -1,0 +1,50 @@
+{
+  "path": "/categories/polos",
+  "role": "category",
+  "collection": "products",
+  "filter": {
+    "category": "Polos"
+  },
+  "infoTask": "Browse Polos styles and pick one to enquire about.",
+  "seo": {
+    "title": "Custom Polos Manufacturer | Asloom",
+    "description": "30 Polos products from Asloom. Browse the range and send your specifications for a quote. Send your specifications or a reference sample for a quote.",
+    "canonicalPath": "/categories/polos",
+    "primaryKeyword": "Polos",
+    "internalLinks": [],
+    "ogImage": null
+  },
+  "blocks": [
+    {
+      "id": "hero-polos",
+      "type": "hero",
+      "props": {
+        "headline": "Polos",
+        "subhead": "30 Polos products from Asloom. Browse the range and send your specifications for a quote. Send your specifications or a reference sample for a quote.",
+        "primaryCta": null
+      }
+    },
+    {
+      "id": "list-polos",
+      "type": "collection",
+      "props": {
+        "collection": "products",
+        "filter": {
+          "category": "Polos"
+        }
+      }
+    },
+    {
+      "id": "cta-contact",
+      "type": "cta",
+      "props": {
+        "heading": "Start your order",
+        "body": "Tell us what you need — Asloom will reply with a quote.",
+        "action": {
+          "label": "Contact us",
+          "targetPath": "/contact"
+        }
+      }
+    }
+  ]
+}

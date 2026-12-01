@@ -1,0 +1,55 @@
+{
+  "path": "/glossary",
+  "role": "page",
+  "infoTask": "Industry glossary: Definitions of common apparel and manufacturing terms for buyers.",
+  "seo": {
+    "title": "Apparel Manufacturing Glossary",
+    "description": "Understanding common terms in the apparel industry Contact us to request a quote. Send your brief for a quote. Contact us to request a quote.",
+    "canonicalPath": "/glossary",
+    "primaryKeyword": "apparel manufacturing glossary",
+    "internalLinks": [],
+    "ogImage": null
+  },
+  "blocks": [
+    {
+      "id": "hero-1",
+      "type": "hero",
+      "props": {
+        "headline": "Apparel Manufacturing Glossary",
+        "subhead": "Understanding common terms in the apparel industry",
+        "primaryCta": {
+          "label": "Learn More",
+          "targetPath": "/contact"
+        }
+      }
+    },
+    {
+      "id": "definition-1",
+      "type": "definition",
+      "props": {
+        "term": "OEM/ODM",
+        "definition": "Original Equipment Manufacturer (OEM) and Original Design Manufacturer (ODM) refer to the production of products based on the customer's design and specifications."
+      }
+    },
+    {
+      "id": "definition-2",
+      "type": "definition",
+      "props": {
+        "term": "MOQ",
+        "definition": "Minimum Order Quantity (MOQ) is the smallest amount of products that a manufacturer is willing to produce for a customer."
+      }
+    },
+    {
+      "id": "cta-1",
+      "type": "cta",
+      "props": {
+        "heading": "Get in Touch",
+        "body": "Contact us to learn more about our apparel manufacturing services",
+        "action": {
+          "label": "Contact us",
+          "targetPath": "/contact"
+        }
+      }
+    }
+  ]
+}

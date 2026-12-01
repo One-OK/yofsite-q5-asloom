@@ -1,0 +1,105 @@
+{
+  "path": "/",
+  "role": "home",
+  "infoTask": "Asloom's homepage: showcasing our OEM/ODM apparel manufacturing for brands, gyms, and promos. Includes trust signals, product displays, and inquiry CTA.",
+  "seo": {
+    "title": "Asloom: Your Partner in OEM/ODM Apparel Manufacturing",
+    "description": "Asloom provides high-quality OEM/ODM apparel manufacturing services to overseas B2B buyers with low MOQ and fast lead times.",
+    "canonicalPath": "/",
+    "primaryKeyword": "OEM/ODM manufacturing",
+    "internalLinks": [],
+    "ogImage": null
+  },
+  "blocks": [
+    {
+      "id": "hero-1",
+      "type": "hero",
+      "props": {
+        "headline": "Asloom: Your Partner in OEM/ODM Apparel Manufacturing",
+        "subhead": "Serving overseas B2B buyers with low MOQ and high-quality products",
+        "primaryCta": {
+          "label": "Inquire Now",
+          "targetPath": "/contact"
+        }
+      }
+    },
+    {
+      "id": "summary-1",
+      "type": "summary",
+      "props": {
+        "text": "Asloom is a cut-and-sew apparel manufacturer with 7+ years of experience, serving brands, teams, and promos worldwide."
+      }
+    },
+    {
+      "id": "features-1",
+      "type": "features",
+      "props": {
+        "heading": "Why Choose Asloom?",
+        "items": [
+          {
+            "title": "Low MOQ",
+            "description": "100 pcs per style and color, making it easy for you to start your production"
+          },
+          {
+            "title": "Fast Sampling",
+            "description": "7-15 days for sampling, ensuring you get your products quickly"
+          },
+          {
+            "title": "High-Quality Products",
+            "description": "With fabric-level OEKO-TEX, GOTS, and GRS certificates, you can trust our products"
+          }
+        ]
+      }
+    },
+    {
+      "id": "collection-1",
+      "type": "collection",
+      "props": {
+        "collection": "products",
+        "limit": 6
+      }
+    },
+    {
+      "id": "proof-1",
+      "type": "proof",
+      "props": {
+        "heading": "Our Credentials",
+        "items": [
+          {
+            "label": "Years in Business",
+            "value": "Since 2015",
+            "source": "Business License"
+          },
+          {
+            "label": "Certifications",
+            "value": "OEKO-TEX, GOTS, GRS",
+            "source": "Fabric suppliers"
+          },
+          {
+            "label": "Team Size",
+            "value": "90 people",
+            "source": "Asloom"
+          },
+          {
+            "label": "Monthly Capacity",
+            "value": "100,000 pcs",
+            "source": "Asloom"
+          }
+        ],
+        "note": "Our credentials and capabilities make us a reliable partner for your apparel manufacturing needs"
+      }
+    },
+    {
+      "id": "cta-1",
+      "type": "cta",
+      "props": {
+        "heading": "Get Started with Asloom",
+        "body": "Inquire now to learn more about our OEM/ODM apparel manufacturing services",
+        "action": {
+          "label": "Inquire Now",
+          "targetPath": "/contact"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "path": "/semi-custom",
+  "role": "page",
+  "infoTask": "Semi-custom: Fast-track manufacturing using our existing styles and fabric library.",
+  "seo": {
+    "title": "Semi-Custom Apparel Manufacturing Services | Asloom",
+    "description": "Fast-track your production with Asloom's semi-custom apparel manufacturing using our existing styles and fabric library for B2B buyers.",
+    "canonicalPath": "/semi-custom",
+    "primaryKeyword": "Asloom semi-custom apparel",
+    "internalLinks": [],
+    "ogImage": null
+  },
+  "blocks": [
+    {
+      "id": "hero-1",
+      "type": "hero",
+      "props": {
+        "headline": "Asloom: Your Partner in OEM/ODM Apparel Manufacturing",
+        "subhead": "Fast-track manufacturing using our existing styles and fabric library, serving brands, teams, gyms, and uniform/promo buyers worldwide.",
+        "primaryCta": {
+          "label": "Get Started",
+          "targetPath": "/contact"
+        }
+      }
+    },
+    {
+      "id": "process-1",
+      "type": "process",
+      "props": {
+        "heading": "How Semi-Custom Manufacturing Works",
+        "steps": [
+          {
+            "title": "Select Existing Styles",
+            "description": "Choose from our library of existing styles to fast-track your manufacturing process."
+          },
+          {
+            "title": "Customize with Your Fabric",
+            "description": "Use our fabric library or provide your own to create a unique product."
+          },
+          {
+            "title": "Receive Your Products",
+            "description": "Get your semi-custom products delivered to your doorstep."
+          }
+        ]
+      }
+    },
+    {
+      "id": "proof-1",
+      "type": "proof",
+      "props": {
+        "heading": "Why Choose Asloom for Semi-Custom Manufacturing",
+        "items": [
+          {
+            "label": "Years in Business",
+            "value": "Since 2015",
+            "source": "Business licence"
+          },
+          {
+            "label": "MOQ",
+            "value": "100 pcs per style and colour",
+            "source": "Brief"
+          },
+          {
+            "label": "Sampling Time",
+            "value": "7-15 days",
+            "source": "Brief"
+          }
+        ],
+        "note": null
+      }
+    },
+    {
+      "id": "cta-1",
+      "type": "cta",
+      "props": {
+        "heading": "Get Started with Semi-Custom Manufacturing",
+        "body": "Contact us to learn more about our semi-custom manufacturing services and how we can help you create your desired products.",
+        "action": {
+          "label": "Contact Us",
+          "targetPath": "/contact"
+        }
+      }
+    }
+  ]
+}

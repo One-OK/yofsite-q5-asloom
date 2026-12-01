@@ -1,0 +1,89 @@
+{
+  "path": "/buyer-types/brands",
+  "role": "page",
+  "infoTask": "Brand solutions: Specialized manufacturing paths for emerging and established clothing brands.",
+  "seo": {
+    "title": "OEM/ODM Manufacturing Tailored for Clothing Brands",
+    "description": "We provide specialized cut-and-sew solutions designed for both emerging labels and established names, offering low MOQs to help you scale without excessive",
+    "canonicalPath": "/buyer-types/brands",
+    "primaryKeyword": "clothing brands",
+    "internalLinks": [],
+    "ogImage": null
+  },
+  "blocks": [
+    {
+      "id": "hero-1",
+      "type": "hero",
+      "props": {
+        "headline": "OEM/ODM Manufacturing Tailored for Clothing Brands",
+        "subhead": "We provide specialized cut-and-sew solutions designed for both emerging labels and established names, offering low MOQs to help you scale without excessive inventory.",
+        "primaryCta": {
+          "label": "Start Your Production",
+          "targetPath": "/contact"
+        }
+      }
+    },
+    {
+      "id": "definition-1",
+      "type": "definition",
+      "props": {
+        "term": "Brand-Centric Manufacturing",
+        "definition": "A production model focused on agility, allowing clothing brands to launch new collections with controlled inventory through low minimum order quantities and rapid sampling."
+      }
+    },
+    {
+      "id": "features-1",
+      "type": "features",
+      "props": {
+        "heading": "How We Support Your Brand's Growth?",
+        "items": [
+          {
+            "title": "Low MOQ for Agility",
+            "description": "Start with as little as 100 pcs per style and color, minimizing upfront investment and allowing for market testing."
+          },
+          {
+            "title": "Rapid Turnaround",
+            "description": "Speed up your collection launches with 7–15 day sampling and approximately 30-day bulk production lead times."
+          },
+          {
+            "title": "Manufacturing Expertise",
+            "description": "Leverage our partner factory's 20+ years of experience and our dedicated team of 90 professionals."
+          }
+        ]
+      }
+    },
+    {
+      "id": "process-1",
+      "type": "process",
+      "props": {
+        "heading": "Your Journey from Concept to Collection",
+        "steps": [
+          {
+            "title": "Design & Tech Pack",
+            "description": "Submit your designs. A full tech pack is not required to begin feasibility assessments."
+          },
+          {
+            "title": "Rapid Sampling",
+            "description": "We produce samples within 7–15 days for your review and email approval before bulk cutting."
+          },
+          {
+            "title": "Bulk Production",
+            "description": "Once approved, we move to mass production with strict QC and transparent progress updates."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cta-1",
+      "type": "cta",
+      "props": {
+        "heading": "Ready to Launch Your Next Collection?",
+        "body": "Contact our team today to discuss your manufacturing needs and receive a custom quotation tailored to your brand's requirements.",
+        "action": {
+          "label": "Contact us",
+          "targetPath": "/contact"
+        }
+      }
+    }
+  ]
+}

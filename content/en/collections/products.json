@@ -1,0 +1,178 @@
+[
+  {
+    "key": "79000",
+    "title": "T-Shirt Manufacturer — Style 79000",
+    "category": "T-Shirts",
+    "categorySlug": "t-shirts",
+    "description": "Style 79000 in the T-Shirts programme. OEM/ODM — cut and sewn to your specification.",
+    "specs": {
+      "Style": "79000",
+      "Route": "OEM/ODM"
+    }
+  },
+  {
+    "key": "82202",
+    "title": "T-Shirt Manufacturer — Style 82202",
+    "category": "T-Shirts",
+    "categorySlug": "t-shirts",
+    "description": "Style 82202 in the T-Shirts programme. OEM/ODM — cut and sewn to your specification.",
+    "specs": {
+      "Style": "82202",
+      "Route": "OEM/ODM"
+    }
+  },
+  {
+    "key": "2099m",
+    "title": "Polo Shirt Manufacturer — Style 2099M",
+    "category": "Polos",
+    "categorySlug": "polos",
+    "description": "Style 2099M in the Polos programme. OEM/ODM — cut and sewn to your specification.",
+    "specs": {
+      "Style": "2099M",
+      "Route": "OEM/ODM"
+    }
+  },
+  {
+    "key": "f101",
+    "title": "Polo Shirt Manufacturer — Style F101",
+    "category": "Polos",
+    "categorySlug": "polos",
+    "description": "Style F101 in the Polos programme. OEM/ODM — cut and sewn to your specification.",
+    "specs": {
+      "Style": "F101",
+      "Route": "OEM/ODM"
+    }
+  },
+  {
+    "key": "009",
+    "title": "Tank Top Manufacturer — Style 009",
+    "category": "Tank Tops",
+    "categorySlug": "tank-tops",
+    "description": "Style 009 in the Tank Tops programme. OEM/ODM — cut and sewn to your specification.",
+    "specs": {
+      "Style": "009",
+      "Route": "OEM/ODM"
+    }
+  },
+  {
+    "key": "78017",
+    "title": "Tank Top Manufacturer — Style 78017",
+    "category": "Tank Tops",
+    "categorySlug": "tank-tops",
+    "description": "Style 78017 in the Tank Tops programme. OEM/ODM — cut and sewn to your specification.",
+    "specs": {
+      "Style": "78017",
+      "Route": "OEM/ODM"
+    }
+  },
+  {
+    "key": "78058",
+    "title": "Sweatshirt Manufacturer — Style 78058",
+    "category": "Sweatshirts",
+    "categorySlug": "sweatshirts",
+    "description": "Style 78058 in the Sweatshirts programme. OEM/ODM — cut and sewn to your specification.",
+    "specs": {
+      "Style": "78058",
+      "Route": "OEM/ODM"
+    }
+  },
+  {
+    "key": "f811",
+    "title": "Sweatshirt Manufacturer — Style F811",
+    "category": "Sweatshirts",
+    "categorySlug": "sweatshirts",
+    "description": "Style F811 in the Sweatshirts programme. OEM/ODM — cut and sewn to your specification.",
+    "specs": {
+      "Style": "F811",
+      "Route": "OEM/ODM"
+    }
+  },
+  {
+    "key": "d06-1",
+    "title": "Hoodie Manufacturer — Style D06-1",
+    "category": "Hoodies",
+    "categorySlug": "hoodies",
+    "description": "Style D06-1 in the Hoodies programme. OEM/ODM — cut and sewn to your specification.",
+    "specs": {
+      "Style": "D06-1",
+      "Route": "OEM/ODM"
+    }
+  },
+  {
+    "key": "w19",
+    "title": "Hoodie Manufacturer — Style W19",
+    "category": "Hoodies",
+    "categorySlug": "hoodies",
+    "description": "Style W19 in the Hoodies programme. OEM/ODM — cut and sewn to your specification.",
+    "specs": {
+      "Style": "W19",
+      "Route": "OEM/ODM"
+    }
+  },
+  {
+    "key": "fsy33199",
+    "title": "Jacket Manufacturer — Style FSY33199",
+    "category": "Jackets",
+    "categorySlug": "jackets",
+    "description": "Style FSY33199 in the Jackets programme. OEM/ODM — cut and sewn to your specification.",
+    "specs": {
+      "Style": "FSY33199",
+      "Route": "OEM/ODM"
+    }
+  },
+  {
+    "key": "m2275",
+    "title": "Jacket Manufacturer — Style M2275",
+    "category": "Jackets",
+    "categorySlug": "jackets",
+    "description": "Style M2275 in the Jackets programme. OEM/ODM — cut and sewn to your specification.",
+    "specs": {
+      "Style": "M2275",
+      "Route": "OEM/ODM"
+    }
+  },
+  {
+    "key": "dk8196",
+    "title": "Shorts Manufacturer — Style DK8196",
+    "category": "Shorts",
+    "categorySlug": "shorts",
+    "description": "Style DK8196 in the Shorts programme. OEM/ODM — cut and sewn to your specification.",
+    "specs": {
+      "Style": "DK8196",
+      "Route": "OEM/ODM"
+    }
+  },
+  {
+    "key": "dk8310",
+    "title": "Shorts Manufacturer — Style DK8310",
+    "category": "Shorts",
+    "categorySlug": "shorts",
+    "description": "Style DK8310 in the Shorts programme. OEM/ODM — cut and sewn to your specification.",
+    "specs": {
+      "Style": "DK8310",
+      "Route": "OEM/ODM"
+    }
+  },
+  {
+    "key": "k556",
+    "title": "Pants Manufacturer — Style K556",
+    "category": "Pants",
+    "categorySlug": "pants",
+    "description": "Style K556 in the Pants programme. OEM/ODM — cut and sewn to your specification.",
+    "specs": {
+      "Style": "K556",
+      "Route": "OEM/ODM"
+    }
+  },
+  {
+    "key": "k3967jh",
+    "title": "Pants Manufacturer — Style K3967JH",
+    "category": "Pants",
+    "categorySlug": "pants",
+    "description": "Style K3967JH in the Pants programme. OEM/ODM — cut and sewn to your specification.",
+    "specs": {
+      "Style": "K3967JH",
+      "Route": "OEM/ODM"
+    }
+  }
+]

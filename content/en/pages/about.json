@@ -1,0 +1,92 @@
+{
+  "path": "/about",
+  "role": "about",
+  "infoTask": "Company overview: Our history, manufacturing scale, and core mission as a dedicated apparel partner since 2015.",
+  "seo": {
+    "title": "Asloom: Expert Cut-and-Sew Apparel Manufacturing",
+    "description": "Asloom is a cut-and-sew apparel manufacturer serving overseas B2B buyers with expertise in OEM/ODM manufacturing and low MOQ.",
+    "canonicalPath": "/about",
+    "primaryKeyword": "cut-and-sew apparel manufacturing",
+    "internalLinks": [],
+    "ogImage": null
+  },
+  "blocks": [
+    {
+      "id": "hero-1",
+      "type": "hero",
+      "props": {
+        "headline": "Asloom: Expert Cut-and-Sew Apparel Manufacturing",
+        "subhead": "We provide reliable OEM/ODM manufacturing for brands, fitness teams, and uniform providers worldwide, offering scalable production with low MOQs starting at 100 pieces.",
+        "primaryCta": {
+          "label": "Get a Quotation",
+          "targetPath": "/contact"
+        }
+      }
+    },
+    {
+      "id": "summary-1",
+      "type": "summary",
+      "props": {
+        "text": "Established in 2015, Asloom is a dedicated apparel manufacturer providing professional OEM/ODM solutions for global B2B clients."
+      }
+    },
+    {
+      "id": "features-1",
+      "type": "features",
+      "props": {
+        "heading": "How we support your production needs",
+        "items": [
+          {
+            "title": "Flexible Low MOQ",
+            "description": "We support growing brands and teams with low minimum order quantities of just 100 pieces per style and colour."
+          },
+          {
+            "title": "Scalable Infrastructure",
+            "description": "Our operations are supported by 6 warehouses totaling 10,000 sqm, ensuring efficient storage and material management."
+          },
+          {
+            "title": "Global Service Capability",
+            "description": "Operating from Dongguan, China, we provide seamless manufacturing and shipping services to buyers worldwide."
+          }
+        ]
+      }
+    },
+    {
+      "id": "proof-1",
+      "type": "proof",
+      "props": {
+        "heading": "Our Manufacturing Scale",
+        "items": [
+          {
+            "label": "Years in Business",
+            "value": "Since 2015",
+            "source": "fact-table"
+          },
+          {
+            "label": "Team Size",
+            "value": "90 people",
+            "source": "fact-table"
+          },
+          {
+            "label": "Monthly Capacity",
+            "value": "100,000 pcs",
+            "source": "fact-table"
+          }
+        ],
+        "note": null
+      }
+    },
+    {
+      "id": "cta-1",
+      "type": "cta",
+      "props": {
+        "heading": "Start Your Next Collection",
+        "body": "Contact us today to discuss your designs, request a sample, or receive a detailed quotation tailored to your requirements.",
+        "action": {
+          "label": "Contact Asloom",
+          "targetPath": "/contact"
+        }
+      }
+    }
+  ]
+}

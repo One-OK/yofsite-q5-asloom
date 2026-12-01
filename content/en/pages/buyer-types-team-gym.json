@@ -1,0 +1,80 @@
+{
+  "path": "/buyer-types/team-gym",
+  "role": "page",
+  "infoTask": "Team & gym solutions: Custom apparel manufacturing for athletic teams and fitness brands.",
+  "seo": {
+    "title": "Custom Apparel for Teams and Gyms",
+    "description": "Asloom provides high-quality, custom-made apparel for athletic teams and fitness brands worldwide. Contact us to request a quote.",
+    "canonicalPath": "/buyer-types/team-gym",
+    "primaryKeyword": "custom apparel for teams and gyms",
+    "internalLinks": [],
+    "ogImage": null
+  },
+  "blocks": [
+    {
+      "id": "hero-1",
+      "type": "hero",
+      "props": {
+        "headline": "Custom Apparel for Teams and Gyms",
+        "subhead": "Asloom provides high-quality, custom-made apparel for athletic teams and fitness brands worldwide.",
+        "primaryCta": {
+          "label": "Get Started",
+          "targetPath": "/contact"
+        }
+      }
+    },
+    {
+      "id": "process-1",
+      "type": "process",
+      "props": {
+        "heading": "How We Work",
+        "steps": [
+          {
+            "title": "Design and Sampling",
+            "description": "Our team works with you to create custom designs and samples."
+          },
+          {
+            "title": "Production and Quality Control",
+            "description": "We ensure high-quality production and rigorous quality control."
+          },
+          {
+            "title": "Delivery and Support",
+            "description": "We deliver your custom apparel and provide ongoing support."
+          }
+        ]
+      }
+    },
+    {
+      "id": "proof-1",
+      "type": "proof",
+      "props": {
+        "heading": "Why Choose Asloom",
+        "items": [
+          {
+            "label": "Years in Business",
+            "value": "Since 2015",
+            "source": "Business licence"
+          },
+          {
+            "label": "Partner Factory Experience",
+            "value": "Over 20 years",
+            "source": "Partner factory"
+          }
+        ],
+        "note": null
+      }
+    },
+    {
+      "id": "cta-1",
+      "type": "cta",
+      "props": {
+        "heading": "Get Custom Apparel for Your Team or Gym",
+        "body": "Contact us to learn more about our custom apparel manufacturing services.",
+        "action": {
+          "label": "Contact Us",
+          "targetPath": "/contact"
+        }
+      }
+    }
+  ]
+}

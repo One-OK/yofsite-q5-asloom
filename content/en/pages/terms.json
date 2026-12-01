@@ -1,0 +1,80 @@
+{
+  "path": "/terms",
+  "role": "page",
+  "infoTask": "Terms of service: Legal guidelines for our manufacturing services and partnerships.",
+  "seo": {
+    "title": "Asloom Terms of Service | Asloom",
+    "description": "Guidelines for our manufacturing services and partnerships. Contact us to request a quote. Send your brief for a quote. Contact us to request a quote.",
+    "canonicalPath": "/terms",
+    "primaryKeyword": "terms of service",
+    "internalLinks": [],
+    "ogImage": null
+  },
+  "blocks": [
+    {
+      "id": "hero-1",
+      "type": "hero",
+      "props": {
+        "headline": "Asloom Terms of Service",
+        "subhead": "Guidelines for our manufacturing services and partnerships.",
+        "primaryCta": {
+          "label": "Contact Us",
+          "targetPath": "/contact"
+        }
+      }
+    },
+    {
+      "id": "process-1",
+      "type": "process",
+      "props": {
+        "heading": "How We Work",
+        "steps": [
+          {
+            "title": "Step 1: Quotation",
+            "description": "We provide a detailed quotation for your order, including MOQ and lead time per style and colour."
+          },
+          {
+            "title": "Step 2: Sampling",
+            "description": "We offer sampling services with a sample fee of $70-300 per style, deducted on a single order of 300+ pcs of the same style."
+          },
+          {
+            "title": "Step 3: Production",
+            "description": "We start production after receiving a minimum 60% deposit, with a bulk lead time of ~30 days."
+          }
+        ]
+      }
+    },
+    {
+      "id": "proof-1",
+      "type": "proof",
+      "props": {
+        "heading": "Our Certifications",
+        "items": [
+          {
+            "label": "Fabric-level OEKO-TEX",
+            "value": "Held by fabric suppliers",
+            "source": "brief"
+          },
+          {
+            "label": "GOTS and GRS certificates",
+            "value": "Held by fabric suppliers",
+            "source": "brief"
+          }
+        ],
+        "note": "Our fabric suppliers hold these certifications, ensuring the quality of our products."
+      }
+    },
+    {
+      "id": "cta-1",
+      "type": "cta",
+      "props": {
+        "heading": "Get in Touch",
+        "body": "If you have any questions or concerns about our terms of service, please don't hesitate to contact us.",
+        "action": {
+          "label": "Contact Us",
+          "targetPath": "/contact"
+        }
+      }
+    }
+  ]
+}

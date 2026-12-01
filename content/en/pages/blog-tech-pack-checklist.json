@@ -1,0 +1,43 @@
+{
+  "path": "/blog/tech-pack-checklist",
+  "role": "post",
+  "infoTask": "Read: What a tech pack needs before a factory can quote",
+  "seo": {
+    "title": "Tech Pack Checklist for Apparel Manufacturing",
+    "description": "Essential elements for a tech pack in apparel manufacturing Contact us to request a quote. Send your brief for a quote. Contact us to request a quote.",
+    "canonicalPath": "/blog/tech-pack-checklist",
+    "primaryKeyword": "tech pack checklist",
+    "internalLinks": [],
+    "ogImage": null
+  },
+  "blocks": [
+    {
+      "id": "hero-tech-pack-checklist",
+      "type": "hero",
+      "props": {
+        "headline": "What a tech pack needs before a factory can quote",
+        "subhead": "A tech pack is a detailed document that outlines the specifications and requirements for a garment. It is essential for ensuring that the final product meets the buyer's expectations.",
+        "primaryCta": null
+      }
+    },
+    {
+      "id": "summary-tech-pack-checklist",
+      "type": "summary",
+      "props": {
+        "text": "A tech pack is a detailed document that outlines the specifications and requirements for a garment. It is essential for ensuring that the final product meets the buyer's expectations."
+      }
+    },
+    {
+      "id": "cta-contact",
+      "type": "cta",
+      "props": {
+        "heading": "Start your order",
+        "body": "Tell us what you need — Asloom will reply with a quote.",
+        "action": {
+          "label": "Contact us",
+          "targetPath": "/contact"
+        }
+      }
+    }
+  ]
+}

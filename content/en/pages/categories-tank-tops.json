@@ -1,0 +1,50 @@
+{
+  "path": "/categories/tank-tops",
+  "role": "category",
+  "collection": "products",
+  "filter": {
+    "category": "Tank Tops"
+  },
+  "infoTask": "Browse Tank Tops styles and pick one to enquire about.",
+  "seo": {
+    "title": "Custom Tank Tops Manufacturer | Asloom",
+    "description": "5 Tank Tops products from Asloom. Browse the range and send your specifications for a quote. Send your specifications or a reference sample for a quote.",
+    "canonicalPath": "/categories/tank-tops",
+    "primaryKeyword": "Tank Tops",
+    "internalLinks": [],
+    "ogImage": null
+  },
+  "blocks": [
+    {
+      "id": "hero-tank-tops",
+      "type": "hero",
+      "props": {
+        "headline": "Tank Tops",
+        "subhead": "5 Tank Tops products from Asloom. Browse the range and send your specifications for a quote. Send your specifications or a reference sample for a quote.",
+        "primaryCta": null
+      }
+    },
+    {
+      "id": "list-tank-tops",
+      "type": "collection",
+      "props": {
+        "collection": "products",
+        "filter": {
+          "category": "Tank Tops"
+        }
+      }
+    },
+    {
+      "id": "cta-contact",
+      "type": "cta",
+      "props": {
+        "heading": "Start your order",
+        "body": "Tell us what you need — Asloom will reply with a quote.",
+        "action": {
+          "label": "Contact us",
+          "targetPath": "/contact"
+        }
+      }
+    }
+  ]
+}

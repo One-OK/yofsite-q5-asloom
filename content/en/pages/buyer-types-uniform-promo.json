@@ -1,0 +1,89 @@
+{
+  "path": "/buyer-types/uniform-promo",
+  "role": "page",
+  "infoTask": "Present solutions for uniform and promotional apparel requirements.",
+  "seo": {
+    "title": "Custom Uniforms & Promotional Apparel Manufacturing",
+    "description": "Asloom provides professional OEM/ODM manufacturing for corporate uniforms, team gear, and promotional merchandise with low MOQs.",
+    "canonicalPath": "/buyer-types/uniform-promo",
+    "primaryKeyword": "uniform and promo",
+    "internalLinks": [],
+    "ogImage": null
+  },
+  "blocks": [
+    {
+      "id": "hero-1",
+      "type": "hero",
+      "props": {
+        "headline": "Custom Uniforms & Promotional Apparel Manufacturing",
+        "subhead": "Asloom provides professional OEM/ODM manufacturing for corporate uniforms, team gear, and promotional merchandise, supporting small batches with low MOQs for overseas B2B buyers.",
+        "primaryCta": {
+          "label": "Inquire Now",
+          "targetPath": "/contact"
+        }
+      }
+    },
+    {
+      "id": "process-1",
+      "type": "process",
+      "props": {
+        "heading": "How to Start Your Custom Order",
+        "steps": [
+          {
+            "title": "Style Selection",
+            "description": "Choose from our 362 existing styles or provide your own custom designs and tech packs."
+          },
+          {
+            "title": "Rapid Sampling",
+            "description": "We create physical prototypes for your review within 7–15 days."
+          },
+          {
+            "title": "Production & QC",
+            "description": "After email sample sign-off, we begin bulk production with a ~30-day lead time."
+          },
+          {
+            "title": "Inspection & Shipping",
+            "description": "We welcome third-party inspections before dispatching your order worldwide."
+          }
+        ]
+      }
+    },
+    {
+      "id": "proof-1",
+      "type": "proof",
+      "props": {
+        "heading": "Manufacturing Reliability",
+        "items": [
+          {
+            "label": "Minimum Order Quantity",
+            "value": "100 pcs per style and colour",
+            "source": "brief"
+          },
+          {
+            "label": "Bulk Lead Time",
+            "value": "~30 days",
+            "source": "brief"
+          },
+          {
+            "label": "Sampling Time",
+            "value": "7–15 days",
+            "source": "brief"
+          }
+        ],
+        "note": null
+      }
+    },
+    {
+      "id": "cta-1",
+      "type": "cta",
+      "props": {
+        "heading": "Ready to Elevate Your Brand?",
+        "body": "Get a customized quotation for your uniform or promotional apparel needs today.",
+        "action": {
+          "label": "Contact us",
+          "targetPath": "/contact"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "path": "/privacy",
+  "role": "page",
+  "infoTask": "Explain how user data and inquiry information are handled and protected.",
+  "seo": {
+    "title": "Protecting Your Data — Request a quote",
+    "description": "Asloom takes the security and confidentiality of your information seriously. Tell us what you need and we will reply with a quote.",
+    "canonicalPath": "/privacy",
+    "primaryKeyword": "privacy",
+    "internalLinks": [],
+    "ogImage": null
+  },
+  "blocks": [
+    {
+      "id": "hero-1",
+      "type": "hero",
+      "props": {
+        "headline": "Protecting Your Data",
+        "subhead": "We take the security and confidentiality of your information seriously.",
+        "primaryCta": {
+          "label": "Learn More",
+          "targetPath": "/contact"
+        }
+      }
+    },
+    {
+      "id": "process-1",
+      "type": "process",
+      "props": {
+        "heading": "How We Handle Your Data",
+        "steps": [
+          {
+            "title": "Data Collection",
+            "description": "We collect data only for the purpose of providing our services to you."
+          },
+          {
+            "title": "Data Storage",
+            "description": "We store your data securely and in compliance with relevant regulations."
+          },
+          {
+            "title": "Data Protection",
+            "description": "We protect your data from unauthorized access and use."
+          }
+        ]
+      }
+    },
+    {
+      "id": "proof-1",
+      "type": "proof",
+      "props": {
+        "heading": "Our Commitment to Data Protection",
+        "items": [
+          {
+            "label": "Years in Business",
+            "value": "Since 2015",
+            "source": "Business License"
+          },
+          {
+            "label": "Certifications",
+            "value": "Fabric-level OEKO-TEX, GOTS, and GRS certificates",
+            "source": "Fabric Suppliers"
+          }
+        ],
+        "note": "We are committed to protecting your data and maintaining the highest standards of security and confidentiality."
+      }
+    },
+    {
+      "id": "cta-1",
+      "type": "cta",
+      "props": {
+        "heading": "Get in Touch",
+        "body": "If you have any questions or concerns about our data protection policies, please don't hesitate to contact us.",
+        "action": {
+          "label": "Contact us",
+          "targetPath": "/contact"
+        }
+      }
+    }
+  ]
+}

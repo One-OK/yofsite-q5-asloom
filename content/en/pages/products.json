@@ -1,0 +1,92 @@
+{
+  "path": "/products",
+  "role": "page",
+  "infoTask": "Display the full range of apparel categories available for manufacturing.",
+  "seo": {
+    "title": "Custom Apparel Product Categories | Asloom Manufacturing",
+    "description": "Browse our wide range of apparel categories. Asloom provides professional OEM/ODM manufacturing for brands, teams, and gym-focused businesses.",
+    "canonicalPath": "/products",
+    "primaryKeyword": "Custom apparel categories",
+    "internalLinks": [],
+    "ogImage": null
+  },
+  "blocks": [
+    {
+      "id": "hero-1",
+      "type": "hero",
+      "props": {
+        "headline": "Asloom: Your Reliable OEM/ODM Apparel Manufacturer",
+        "subhead": "We offer a wide range of apparel categories for manufacturing, serving overseas B2B buyers.",
+        "primaryCta": {
+          "label": "Explore Our Products",
+          "targetPath": "/contact"
+        }
+      }
+    },
+    {
+      "id": "process-1",
+      "type": "process",
+      "props": {
+        "heading": "How We Work",
+        "steps": [
+          {
+            "title": "Step 1: Design and Sampling",
+            "description": "We provide feasibility given from style, fabric, and process minimum. Full tech pack is not required to start."
+          },
+          {
+            "title": "Step 2: Production and Quality Control",
+            "description": "We have a team of 90 people and partner factory with over 20 years of experience. We accept third-party inspection and provide dispatch photos."
+          },
+          {
+            "title": "Step 3: Shipping and Delivery",
+            "description": "We provide commercial invoice, packing list, and courier waybill. Buyer pays freight, and courier takes about 5 working days."
+          }
+        ]
+      }
+    },
+    {
+      "id": "proof-1",
+      "type": "proof",
+      "props": {
+        "heading": "Why Choose Us",
+        "items": [
+          {
+            "label": "Years in Business",
+            "value": "Since 2015",
+            "source": "business licence"
+          },
+          {
+            "label": "MOQ",
+            "value": "100 pcs per style and colour",
+            "source": "brief"
+          },
+          {
+            "label": "Sampling Time",
+            "value": "7–15 days",
+            "source": "brief"
+          }
+        ],
+        "note": "We have a strong track record of delivering high-quality products on time."
+      }
+    },
+    {
+      "id": "collection-1",
+      "type": "collection",
+      "props": {
+        "collection": "products"
+      }
+    },
+    {
+      "id": "cta-1",
+      "type": "cta",
+      "props": {
+        "heading": "Get in Touch",
+        "body": "Contact us to learn more about our products and services.",
+        "action": {
+          "label": "Contact Us",
+          "targetPath": "/contact"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "path": "/",
+  "role": "home",
+  "infoTask": "Establish identity as an OEM/ODM manufacturer, provide trust signals, showcase product categories, and drive inquiries.",
+  "seo": {
+    "title": "Asloom: Your Reliable OEM/ODM Apparel Manufacturer",
+    "description": "Asloom provides high-quality OEM/ODM apparel manufacturing services for overseas B2B buyers with low MOQ and fast lead times.",
+    "canonicalPath": "/",
+    "primaryKeyword": "OEM/ODM manufacturing",
+    "internalLinks": [],
+    "ogImage": null
+  },
+  "blocks": [
+    {
+      "id": "hero-1",
+      "type": "hero",
+      "props": {
+        "headline": "Asloom: Your Reliable OEM/ODM Apparel Manufacturer",
+        "subhead": "Serving overseas B2B buyers with low MOQ and high-quality products since 2015.",
+        "primaryCta": {
+          "label": "Get in Touch",
+          "targetPath": "/contact"
+        }
+      }
+    },
+    {
+      "id": "summary-1",
+      "type": "summary",
+      "props": {
+        "text": "Asloom offers OEM/ODM manufacturing services with a low MOQ of 100 pcs per style and color. We serve brands, teams, gyms, and uniform/promo buyers worldwide."
+      }
+    },
+    {
+      "id": "features-1",
+      "type": "features",
+      "props": {
+        "heading": "Why Choose Asloom?",
+        "items": [
+          {
+            "title": "Low MOQ",
+            "description": "We offer a low MOQ of 100 pcs per style and color, making it easy for you to start your apparel business."
+          },
+          {
+            "title": "High-Quality Products",
+            "description": "Our partner factory has over 20 years of experience, ensuring high-quality products that meet your standards."
+          },
+          {
+            "title": "Fast Sampling and Production",
+            "description": "We offer fast sampling (7-15 days) and production (~30 days) to get your products to market quickly."
+          }
+        ]
+      }
+    },
+    {
+      "id": "proof-1",
+      "type": "proof",
+      "props": {
+        "heading": "Our Credentials",
+        "items": [
+          {
+            "label": "Years in Business",
+            "value": "Since 2015",
+            "source": "Business License"
+          },
+          {
+            "label": "Partner Factory Experience",
+            "value": "Over 20 years",
+            "source": "Partner Factory"
+          },
+          {
+            "label": "Team Size",
+            "value": "90 people",
+            "source": "Asloom Team"
+          }
+        ],
+        "note": "Our credentials demonstrate our commitment to quality and reliability."
+      }
+    },
+    {
+      "id": "collection-1",
+      "type": "collection",
+      "props": {
+        "collection": "products",
+        "limit": 6
+      }
+    },
+    {
+      "id": "cta-1",
+      "type": "cta",
+      "props": {
+        "heading": "Get Started with Asloom Today",
+        "body": "Contact us to learn more about our OEM/ODM manufacturing services and how we can help you grow your apparel business.",
+        "action": {
+          "label": "Contact Us",
+          "targetPath": "/contact"
+        }
+      }
+    }
+  ]
+}

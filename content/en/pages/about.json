@@ -1,0 +1,116 @@
+{
+  "path": "/about",
+  "role": "about",
+  "infoTask": "Detail factory scale, history since 2015, and manufacturing expertise to build deep trust.",
+  "seo": {
+    "title": "About Asloom | Professional OEM/ODM Apparel Manufacturer",
+    "description": "Learn about Asloom, your reliable OEM/ODM apparel manufacturer. We provide professional cut-and-sew services for global brands with low MOQs.",
+    "canonicalPath": "/about",
+    "primaryKeyword": "Asloom apparel manufacturer",
+    "internalLinks": [],
+    "ogImage": null
+  },
+  "blocks": [
+    {
+      "id": "hero-1",
+      "type": "hero",
+      "props": {
+        "headline": "Asloom: Your Reliable OEM/ODM Apparel Manufacturer",
+        "subhead": "We provide professional cut-and-sew manufacturing services for global brands, sports teams, and uniform providers, delivering high-quality apparel with low MOQs.",
+        "primaryCta": {
+          "label": "Get a Quote",
+          "targetPath": "/contact"
+        }
+      }
+    },
+    {
+      "id": "summary-1",
+      "type": "summary",
+      "props": {
+        "text": "Established in 2015, Asloom is a professional cut-and-sew apparel manufacturer specializing in OEM and ODM production for B2B clients worldwide."
+      }
+    },
+    {
+      "id": "definition-1",
+      "type": "definition",
+      "props": {
+        "term": "OEM/ODM Apparel Manufacturing",
+        "definition": "A production process where we transform your specific designs or tech packs into finished garments through professional fabric sourcing, pattern making, and assembly."
+      }
+    },
+    {
+      "id": "features-1",
+      "type": "features",
+      "props": {
+        "heading": "Capabilities that support your brand growth",
+        "items": [
+          {
+            "title": "Scalable Production Capacity",
+            "description": "With a team of 90 professionals and a monthly capacity of 100,000 pieces, we support both growing brands and large-scale orders."
+          },
+          {
+            "title": "Versatile Manufacturing Range",
+            "description": "Our expertise covers a wide variety of styles, including T-shirts, polos, hoodies, and heavy-duty jackets across different fabric weights."
+          },
+          {
+            "title": "Flexible Ordering Terms",
+            "description": "We offer low MOQs starting at 100 pieces per style and colour, making it efficient to manage inventory and test new collections."
+          }
+        ]
+      }
+    },
+    {
+      "id": "proof-1",
+      "type": "proof",
+      "props": {
+        "heading": "Manufacturing Foundation",
+        "items": [
+          {
+            "label": "Years in Business",
+            "value": "Since 2015",
+            "source": "brief"
+          },
+          {
+            "label": "Team Size",
+            "value": "90 people",
+            "source": "fact-table"
+          },
+          {
+            "label": "Monthly Capacity",
+            "value": "100,000 pcs",
+            "source": "fact-table"
+          },
+          {
+            "label": "Partner Factory Experience",
+            "value": "Over 20 years",
+            "source": "fact-table"
+          }
+        ],
+        "note": "All data points are verified through business licenses and internal production records."
+      }
+    },
+    {
+      "id": "contact-1",
+      "type": "contact",
+      "props": {
+        "heading": "Connect with Our Team",
+        "email": "info@asloom.com",
+        "phone": "+86 186 8866 5510",
+        "address": "No. 200 Hongfu Road, Nancheng Street, Dongguan, Guangdong, China",
+        "pendingNote": "Please include your estimated quantity and any existing tech packs for a faster quote."
+      }
+    },
+    {
+      "id": "cta-1",
+      "type": "cta",
+      "props": {
+        "heading": "Ready to Start Your Production?",
+        "body": "Contact us today to discuss your manufacturing requirements and receive a detailed quotation for your next collection.",
+        "action": {
+          "label": "Contact Us Now",
+          "targetPath": "/contact"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "path": "/buyer-types/team-gym",
+  "role": "page",
+  "infoTask": "Detail manufacturing services for team wear and gym-focused apparel segments.",
+  "seo": {
+    "title": "Team and Gym Apparel Manufacturing | Asloom Custom Wear",
+    "description": "Custom apparel manufacturing for sports teams and gyms. Asloom provides high-quality team wear with low MOQ 100 pcs per style and colour.",
+    "canonicalPath": "/buyer-types/team-gym",
+    "primaryKeyword": "Team and gym apparel manufacturer",
+    "internalLinks": [],
+    "ogImage": null
+  },
+  "blocks": [
+    {
+      "id": "hero-1",
+      "type": "hero",
+      "props": {
+        "headline": "Asloom: Your Reliable OEM/ODM Apparel Manufacturer",
+        "subhead": "We provide high-quality team wear and gym-focused apparel manufacturing services for overseas B2B buyers.",
+        "primaryCta": {
+          "label": "Get Started",
+          "targetPath": "/contact"
+        }
+      }
+    },
+    {
+      "id": "features-1",
+      "type": "features",
+      "props": {
+        "heading": "What We Offer",
+        "items": [
+          {
+            "title": "Low MOQ",
+            "description": "100 pcs per style and color, making it easy for you to start your business."
+          },
+          {
+            "title": "Fast Sampling",
+            "description": "7-15 days sampling time, helping you to quickly get your products."
+          },
+          {
+            "title": "Quality Assurance",
+            "description": "We have partner factory with over 20 years of experience and accept third-party inspection."
+          }
+        ]
+      }
+    },
+    {
+      "id": "proof-1",
+      "type": "proof",
+      "props": {
+        "heading": "Our Credentials",
+        "items": [
+          {
+            "label": "Years in Business",
+            "value": "Since 2015",
+            "source": "Business licence"
+          },
+          {
+            "label": "Certifications",
+            "value": "Fabric-level OEKO-TEX, GOTS and GRS certificates",
+            "source": "Fabric suppliers"
+          },
+          {
+            "label": "Team Size",
+            "value": "90 people",
+            "source": "Asloom"
+          }
+        ],
+        "note": "We have a strong team and good credentials."
+      }
+    },
+    {
+      "id": "cta-1",
+      "type": "cta",
+      "props": {
+        "heading": "Get in Touch",
+        "body": "Contact us to learn more about our team wear and gym-focused apparel manufacturing services.",
+        "action": {
+          "label": "Contact us",
+          "targetPath": "/contact"
+        }
+      }
+    }
+  ]
+}

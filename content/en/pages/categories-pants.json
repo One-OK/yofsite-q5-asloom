@@ -1,0 +1,50 @@
+{
+  "path": "/categories/pants",
+  "role": "category",
+  "collection": "products",
+  "filter": {
+    "category": "Pants"
+  },
+  "infoTask": "Browse Pants styles and pick one to enquire about.",
+  "seo": {
+    "title": "Custom Pants Manufacturer | Asloom",
+    "description": "19 Pants products from Asloom. Browse the range and send your specifications for a quote. Send your specifications or a reference sample for a quote.",
+    "canonicalPath": "/categories/pants",
+    "primaryKeyword": "Pants",
+    "internalLinks": [],
+    "ogImage": null
+  },
+  "blocks": [
+    {
+      "id": "hero-pants",
+      "type": "hero",
+      "props": {
+        "headline": "Pants",
+        "subhead": "19 Pants products from Asloom. Browse the range and send your specifications for a quote. Send your specifications or a reference sample for a quote.",
+        "primaryCta": null
+      }
+    },
+    {
+      "id": "list-pants",
+      "type": "collection",
+      "props": {
+        "collection": "products",
+        "filter": {
+          "category": "Pants"
+        }
+      }
+    },
+    {
+      "id": "cta-contact",
+      "type": "cta",
+      "props": {
+        "heading": "Start your order",
+        "body": "Tell us what you need — Asloom will reply with a quote.",
+        "action": {
+          "label": "Contact us",
+          "targetPath": "/contact"
+        }
+      }
+    }
+  ]
+}

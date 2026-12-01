@@ -1,0 +1,60 @@
+{
+  "path": "/faq",
+  "role": "faq",
+  "infoTask": "Address common B2B concerns regarding MOQ, lead times, and sampling processes.",
+  "seo": {
+    "title": "Apparel Manufacturing FAQ | Asloom Custom Clothing Guide",
+    "description": "Find answers to common questions about Asloom's apparel manufacturing, including low MOQs, production lead times, and custom OEM/ODM processes.",
+    "canonicalPath": "/faq",
+    "primaryKeyword": "Apparel manufacturing FAQ",
+    "internalLinks": [],
+    "ogImage": null
+  },
+  "blocks": [
+    {
+      "id": "hero-1",
+      "type": "hero",
+      "props": {
+        "headline": "Asloom: Your Reliable OEM/ODM Apparel Manufacturer",
+        "subhead": "We serve overseas B2B buyers with low MOQ and fast lead times.",
+        "primaryCta": {
+          "label": "Get in Touch",
+          "targetPath": "/contact"
+        }
+      }
+    },
+    {
+      "id": "faq-1",
+      "type": "faq",
+      "props": {
+        "heading": "Frequently Asked Questions",
+        "items": [
+          {
+            "question": "What is the minimum order quantity (MOQ)?",
+            "answer": "Our MOQ is 100 pieces per style and color."
+          },
+          {
+            "question": "How long does sampling take?",
+            "answer": "Sampling takes 7-15 days."
+          },
+          {
+            "question": "What is the lead time for bulk production?",
+            "answer": "The lead time for bulk production is approximately 30 days."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cta-1",
+      "type": "cta",
+      "props": {
+        "heading": "Get Started with Asloom",
+        "body": "Contact us to learn more about our OEM/ODM apparel manufacturing services.",
+        "action": {
+          "label": "Contact Us",
+          "targetPath": "/contact"
+        }
+      }
+    }
+  ]
+}

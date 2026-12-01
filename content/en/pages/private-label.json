@@ -1,0 +1,85 @@
+{
+  "path": "/private-label",
+  "role": "page",
+  "infoTask": "Detail the private label process for building customized brand identities.",
+  "seo": {
+    "title": "Private Label Apparel Solutions | Asloom OEM/ODM Service",
+    "description": "Build your brand with Asloom's private label apparel manufacturing. We offer professional OEM/ODM services with low MOQ 100 pcs per style.",
+    "canonicalPath": "/private-label",
+    "primaryKeyword": "Private label apparel manufacturer",
+    "internalLinks": [],
+    "ogImage": null
+  },
+  "blocks": [
+    {
+      "id": "hero-1",
+      "type": "hero",
+      "props": {
+        "headline": "Asloom: Your Reliable OEM/ODM Apparel Manufacturer",
+        "subhead": "We help brands, teams, and gyms create customized apparel with low MOQ and high-quality materials.",
+        "primaryCta": {
+          "label": "Get Started",
+          "targetPath": "/contact"
+        }
+      }
+    },
+    {
+      "id": "process-1",
+      "type": "process",
+      "props": {
+        "heading": "How to Create Your Private Label Apparel",
+        "steps": [
+          {
+            "title": "Design and Sampling",
+            "description": "Our team will work with you to create a custom design and provide samples for approval."
+          },
+          {
+            "title": "Production and Quality Control",
+            "description": "We will produce your apparel with high-quality materials and conduct strict quality control checks."
+          },
+          {
+            "title": "Shipping and Delivery",
+            "description": "We will ship your apparel to you with commercial invoices, packing lists, and courier waybills."
+          }
+        ]
+      }
+    },
+    {
+      "id": "proof-1",
+      "type": "proof",
+      "props": {
+        "heading": "Why Choose Asloom",
+        "items": [
+          {
+            "label": "Years in Business",
+            "value": "Since 2015",
+            "source": "Business License"
+          },
+          {
+            "label": "Partner Factory Experience",
+            "value": "Over 20 years",
+            "source": "Partner Factory"
+          },
+          {
+            "label": "Certifications",
+            "value": "OEKO-TEX, GOTS, and GRS",
+            "source": "Fabric Suppliers"
+          }
+        ],
+        "note": "Our certifications and experience ensure high-quality products and reliable services."
+      }
+    },
+    {
+      "id": "cta-1",
+      "type": "cta",
+      "props": {
+        "heading": "Get Started with Your Private Label Apparel",
+        "body": "Contact us to learn more about our private label services and how we can help you create customized apparel.",
+        "action": {
+          "label": "Contact Us",
+          "targetPath": "/contact"
+        }
+      }
+    }
+  ]
+}

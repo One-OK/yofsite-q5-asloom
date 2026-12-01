@@ -1,0 +1,80 @@
+{
+  "path": "/quality",
+  "role": "page",
+  "infoTask": "Detail quality control standards, fabric certifications, and inspection acceptance.",
+  "seo": {
+    "title": "Quality Control at Asloom | Asloom",
+    "description": "Asloom ensures high-quality apparel manufacturing for overseas B2B buyers with strict quality control measures. Contact us to request a quote.",
+    "canonicalPath": "/quality",
+    "primaryKeyword": "quality control",
+    "internalLinks": [],
+    "ogImage": null
+  },
+  "blocks": [
+    {
+      "id": "hero-1",
+      "type": "hero",
+      "props": {
+        "headline": "Quality Control at Asloom",
+        "subhead": "Ensuring high-quality apparel manufacturing for our B2B buyers",
+        "primaryCta": {
+          "label": "Learn More",
+          "targetPath": "/contact"
+        }
+      }
+    },
+    {
+      "id": "process-1",
+      "type": "process",
+      "props": {
+        "heading": "How We Ensure Quality",
+        "steps": [
+          {
+            "title": "Fabric Selection",
+            "description": "We select high-quality fabrics from trusted suppliers"
+          },
+          {
+            "title": "Sampling and Revision",
+            "description": "We provide 3 rounds of sample revisions to ensure accuracy"
+          },
+          {
+            "title": "Inspection and Testing",
+            "description": "We conduct thorough inspections and testing to ensure quality"
+          }
+        ]
+      }
+    },
+    {
+      "id": "proof-1",
+      "type": "proof",
+      "props": {
+        "heading": "Our Quality Certifications",
+        "items": [
+          {
+            "label": "Fabric Certifications",
+            "value": "OEKO-TEX, GOTS, and GRS",
+            "source": "Fabric suppliers"
+          },
+          {
+            "label": "Years in Business",
+            "value": "Since 2015",
+            "source": "Business licence"
+          }
+        ],
+        "note": "Our fabric suppliers hold the necessary certifications"
+      }
+    },
+    {
+      "id": "cta-1",
+      "type": "cta",
+      "props": {
+        "heading": "Get in Touch for Quality Apparel",
+        "body": "Contact us to learn more about our quality control processes",
+        "action": {
+          "label": "Contact Us",
+          "targetPath": "/contact"
+        }
+      }
+    }
+  ]
+}

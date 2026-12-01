@@ -1,0 +1,80 @@
+{
+  "path": "/semi-custom",
+  "role": "page",
+  "infoTask": "Showcase flexible semi-custom options optimized for low MOQ orders.",
+  "seo": {
+    "title": "Semi-Custom Apparel Services | Asloom Low MOQ Solutions",
+    "description": "Discover flexible semi-custom apparel manufacturing with Asloom. Perfect for small batches using our professional OEM/ODM manufacturing services.",
+    "canonicalPath": "/semi-custom",
+    "primaryKeyword": "Semi-custom apparel manufacturing",
+    "internalLinks": [],
+    "ogImage": null
+  },
+  "blocks": [
+    {
+      "id": "hero-1",
+      "type": "hero",
+      "props": {
+        "headline": "Your Reliable OEM/ODM Apparel Manufacturer",
+        "subhead": "Asloom offers flexible semi-custom options for low MOQ orders, serving overseas B2B buyers with OEM/ODM manufacturing services.",
+        "primaryCta": {
+          "label": "Get Started",
+          "targetPath": "/contact"
+        }
+      }
+    },
+    {
+      "id": "process-1",
+      "type": "process",
+      "props": {
+        "heading": "How to Start Your Semi-Custom Order",
+        "steps": [
+          {
+            "title": "Send Inquiry",
+            "description": "Contact us with your semi-custom order inquiry, including style, fabric, and quantity requirements."
+          },
+          {
+            "title": "Receive Quotation",
+            "description": "We will provide a quotation with MOQ and lead time per style and color."
+          },
+          {
+            "title": "Confirm Order",
+            "description": "Confirm your order and pay a 60% deposit to start production."
+          }
+        ]
+      }
+    },
+    {
+      "id": "proof-1",
+      "type": "proof",
+      "props": {
+        "heading": "Why Choose Asloom",
+        "items": [
+          {
+            "label": "Years in Business",
+            "value": "Since 2015",
+            "source": "Business Licence"
+          },
+          {
+            "label": "Partner Factory Experience",
+            "value": "Over 20 years",
+            "source": "Brief"
+          }
+        ],
+        "note": null
+      }
+    },
+    {
+      "id": "cta-1",
+      "type": "cta",
+      "props": {
+        "heading": "Get Started with Your Semi-Custom Order",
+        "body": "Contact us today to learn more about our flexible semi-custom options and low MOQ orders.",
+        "action": {
+          "label": "Contact Us",
+          "targetPath": "/contact"
+        }
+      }
+    }
+  ]
+}

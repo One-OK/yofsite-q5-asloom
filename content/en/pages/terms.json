@@ -1,0 +1,80 @@
+{
+  "path": "/terms",
+  "role": "page",
+  "infoTask": "Outline the terms of service and manufacturing agreements.",
+  "seo": {
+    "title": "Asloom Terms of Service | Asloom",
+    "description": "Our manufacturing agreements and terms for B2B buyers. Contact us to request a quote. Send your brief for a quote. Contact us to request a quote.",
+    "canonicalPath": "/terms",
+    "primaryKeyword": "terms of service",
+    "internalLinks": [],
+    "ogImage": null
+  },
+  "blocks": [
+    {
+      "id": "hero-1",
+      "type": "hero",
+      "props": {
+        "headline": "Asloom Terms of Service",
+        "subhead": "Our manufacturing agreements and terms for B2B buyers.",
+        "primaryCta": {
+          "label": "Contact Us",
+          "targetPath": "/contact"
+        }
+      }
+    },
+    {
+      "id": "process-1",
+      "type": "process",
+      "props": {
+        "heading": "How We Work",
+        "steps": [
+          {
+            "title": "Step 1: Quotation",
+            "description": "We provide a detailed quotation with MOQ and lead time per style and color."
+          },
+          {
+            "title": "Step 2: Sampling",
+            "description": "We offer sampling with 7-15 days sampling time and 3 rounds of sample revision."
+          },
+          {
+            "title": "Step 3: Production",
+            "description": "We start production after receiving 60% deposit and provide dispatch photos."
+          }
+        ]
+      }
+    },
+    {
+      "id": "proof-1",
+      "type": "proof",
+      "props": {
+        "heading": "Our Certifications",
+        "items": [
+          {
+            "label": "Years in Business",
+            "value": "Since 2015",
+            "source": "Business License"
+          },
+          {
+            "label": "Certifications",
+            "value": "OEKO-TEX, GOTS, and GRS certificates",
+            "source": "Fabric suppliers"
+          }
+        ],
+        "note": "Our certifications are held by our fabric suppliers."
+      }
+    },
+    {
+      "id": "cta-1",
+      "type": "cta",
+      "props": {
+        "heading": "Get in Touch",
+        "body": "If you have any questions or need further information, please don't hesitate to contact us.",
+        "action": {
+          "label": "Contact Us",
+          "targetPath": "/contact"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "path": "/buyer-types/brands",
+  "role": "page",
+  "infoTask": "Showcase OEM/ODM solutions tailored specifically for apparel brands.",
+  "seo": {
+    "title": "Reliable OEM/ODM Apparel Manufacturer for Brands",
+    "description": "Asloom offers customized apparel solutions with low MOQ and fast lead times for brands worldwide. Contact us to request a quote.",
+    "canonicalPath": "/buyer-types/brands",
+    "primaryKeyword": "brands",
+    "internalLinks": [],
+    "ogImage": null
+  },
+  "blocks": [
+    {
+      "id": "hero-1",
+      "type": "hero",
+      "props": {
+        "headline": "Reliable OEM/ODM Apparel Manufacturer for Brands",
+        "subhead": "Asloom offers customized apparel solutions with low MOQ and fast lead times, serving brands worldwide.",
+        "primaryCta": {
+          "label": "Get Started",
+          "targetPath": "/contact"
+        }
+      }
+    },
+    {
+      "id": "process-1",
+      "type": "process",
+      "props": {
+        "heading": "How We Work with Brands",
+        "steps": [
+          {
+            "title": "Design and Sampling",
+            "description": "We work with you to create custom designs and samples, with a sampling time of 7-15 days."
+          },
+          {
+            "title": "Production and Quality Control",
+            "description": "We ensure high-quality production with a team of 90 people and a monthly capacity of 100,000 pcs."
+          },
+          {
+            "title": "Shipping and Delivery",
+            "description": "We provide commercial invoices, packing lists, and courier waybills, with a lead time of ~30 days."
+          }
+        ]
+      }
+    },
+    {
+      "id": "proof-1",
+      "type": "proof",
+      "props": {
+        "heading": "Why Choose Asloom",
+        "items": [
+          {
+            "label": "Years in Business",
+            "value": "Since 2015",
+            "source": "Business licence"
+          },
+          {
+            "label": "Certifications",
+            "value": "Fabric-level OEKO-TEX, GOTS, and GRS certificates",
+            "source": "Fabric suppliers"
+          }
+        ],
+        "note": null
+      }
+    },
+    {
+      "id": "cta-1",
+      "type": "cta",
+      "props": {
+        "heading": "Get in Touch with Asloom",
+        "body": "Contact us to learn more about our OEM/ODM solutions and how we can help your brand.",
+        "action": {
+          "label": "Contact Us",
+          "targetPath": "/contact"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "path": "/products/dk8196",
+  "role": "product",
+  "collection": "products",
+  "itemKey": "dk8196",
+  "infoTask": "Read the Shorts Manufacturer — Style DK8196 specification and send an enquiry.",
+  "seo": {
+    "title": "Shorts Manufacturer — Style DK8196 | Asloom",
+    "description": "Style DK8196 in the Shorts programme. OEM/ODM — cut and sewn to your specification. Send your specifications or a reference sample for a quote.",
+    "canonicalPath": "/products/dk8196",
+    "primaryKeyword": "Shorts Manufacturer — Style DK8196",
+    "internalLinks": [],
+    "ogImage": null
+  },
+  "blocks": [
+    {
+      "id": "detail-dk8196",
+      "type": "product-detail",
+      "props": {
+        "itemKey": "dk8196"
+      }
+    },
+    {
+      "id": "cta-contact",
+      "type": "cta",
+      "props": {
+        "heading": "Start your order",
+        "body": "Tell us what you need — Asloom will reply with a quote.",
+        "action": {
+          "label": "Contact us",
+          "targetPath": "/contact"
+        }
+      }
+    }
+  ]
+}

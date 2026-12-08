@@ -1,0 +1,46 @@
+{
+  "path": "/terms",
+  "role": "page",
+  "infoTask": "介绍公司的服务条款，包括使用规则和法律责任等，结尾引导联系或服务页面。",
+  "seo": {
+    "title": "Asloom Terms of Service | Asloom",
+    "description": "Asloom is dedicated to providing our customers with the highest quality products and services. Contact us to request a quote.",
+    "canonicalPath": "/terms",
+    "primaryKeyword": "Terms of Service",
+    "internalLinks": [],
+    "ogImage": null
+  },
+  "blocks": [
+    {
+      "id": "hero-1",
+      "type": "hero",
+      "props": {
+        "headline": "Asloom Terms of Service",
+        "subhead": "Our commitment to transparency and fairness in all our business dealings.",
+        "primaryCta": {
+          "label": "Contact Us",
+          "targetPath": "/contact"
+        }
+      }
+    },
+    {
+      "id": "text-1",
+      "type": "text",
+      "props": {
+        "text": "At Asloom, we are dedicated to providing our customers with the highest quality products and services. Our terms of service are designed to ensure a fair and transparent business relationship between us and our customers."
+      }
+    },
+    {
+      "id": "cta-1",
+      "type": "cta",
+      "props": {
+        "heading": "Have Questions or Concerns?",
+        "body": "If you have any questions or concerns about our terms of service, please don't hesitate to contact us.",
+        "action": {
+          "label": "Get in Touch",
+          "targetPath": "/contact"
+        }
+      }
+    }
+  ]
+}

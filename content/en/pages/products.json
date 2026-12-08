@@ -1,0 +1,89 @@
+{
+  "path": "/products",
+  "role": "page",
+  "infoTask": "展示公司的产品，包括T恤、连帽衫等，结尾引导联系或服务页面。",
+  "seo": {
+    "title": "Products: Your Reliable Cut-and-Sew Apparel Manufacturer",
+    "description": "Asloom offers OEM/ODM manufacturing services with low MOQ and fast lead time, serving brands, teams, gyms, and uniform/promo buyers worldwide.",
+    "canonicalPath": "/products",
+    "primaryKeyword": "Products",
+    "internalLinks": [],
+    "ogImage": null
+  },
+  "blocks": [
+    {
+      "id": "hero-1",
+      "type": "hero",
+      "props": {
+        "headline": "Products: Your Reliable Cut-and-Sew Apparel Manufacturer",
+        "subhead": "Asloom offers OEM/ODM manufacturing services with low MOQ and fast lead time, serving brands, teams, gyms, and uniform/promo buyers worldwide.",
+        "primaryCta": {
+          "label": "Get in Touch",
+          "targetPath": "/contact"
+        }
+      }
+    },
+    {
+      "id": "collection-1",
+      "type": "collection",
+      "props": {
+        "collection": "products",
+        "limit": 6
+      }
+    },
+    {
+      "id": "process-1",
+      "type": "process",
+      "props": {
+        "heading": "How We Work",
+        "steps": [
+          {
+            "title": "Sampling",
+            "description": "We provide sampling services with a lead time of 7-15 days."
+          },
+          {
+            "title": "Bulk Production",
+            "description": "Our bulk production lead time is approximately 30 days."
+          },
+          {
+            "title": "Quality Control",
+            "description": "We conduct thorough quality control checks before dispatching products."
+          }
+        ]
+      }
+    },
+    {
+      "id": "faq-1",
+      "type": "faq",
+      "props": {
+        "heading": "Frequently Asked Questions",
+        "items": [
+          {
+            "question": "What is your minimum order quantity?",
+            "answer": "Our minimum order quantity is 100 pieces per style and color."
+          },
+          {
+            "question": "How long does sampling take?",
+            "answer": "Our sampling lead time is 7-15 days."
+          },
+          {
+            "question": "Do you offer express sampling?",
+            "answer": "Yes, we offer express sampling with a lead time of 3-5 days, but it incurs an additional 50% sample fee."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cta-1",
+      "type": "cta",
+      "props": {
+        "heading": "Get in Touch with Asloom",
+        "body": "Contact us to learn more about our products and services.",
+        "action": {
+          "label": "Contact Us",
+          "targetPath": "/contact"
+        }
+      }
+    }
+  ]
+}

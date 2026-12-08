@@ -1,0 +1,36 @@
+{
+  "path": "/products/m2275",
+  "role": "product",
+  "collection": "products",
+  "itemKey": "m2275",
+  "infoTask": "Read the Jacket Manufacturer — Style M2275 specification and send an enquiry.",
+  "seo": {
+    "title": "Jacket Manufacturer — Style M2275 | Asloom",
+    "description": "Style M2275 in the Jackets programme. OEM/ODM — cut and sewn to your specification. Send your specifications or a reference sample for a quote.",
+    "canonicalPath": "/products/m2275",
+    "primaryKeyword": "Jacket Manufacturer — Style M2275",
+    "internalLinks": [],
+    "ogImage": null
+  },
+  "blocks": [
+    {
+      "id": "detail-m2275",
+      "type": "product-detail",
+      "props": {
+        "itemKey": "m2275"
+      }
+    },
+    {
+      "id": "cta-contact",
+      "type": "cta",
+      "props": {
+        "heading": "Start your order",
+        "body": "Tell us what you need — Asloom will reply with a quote.",
+        "action": {
+          "label": "Contact us",
+          "targetPath": "/contact"
+        }
+      }
+    }
+  ]
+}

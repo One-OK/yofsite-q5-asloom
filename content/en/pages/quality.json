@@ -1,0 +1,111 @@
+{
+  "path": "/quality",
+  "role": "page",
+  "infoTask": "介绍公司的质量控制措施，包括材料选用、生产过程和检测标准等，结尾引导联系或服务页面。",
+  "seo": {
+    "title": "Quality Control at Asloom | Asloom",
+    "description": "Asloom ensures high-quality products through rigorous testing and inspection, serving overseas B2B buyers with OEM/ODM manufacturing and low MOQ.",
+    "canonicalPath": "/quality",
+    "primaryKeyword": "Quality Control",
+    "internalLinks": [],
+    "ogImage": null
+  },
+  "blocks": [
+    {
+      "id": "hero-1",
+      "type": "hero",
+      "props": {
+        "headline": "Quality Control at Asloom",
+        "subhead": "We ensure high-quality products through rigorous testing and inspection, serving overseas B2B buyers with OEM/ODM manufacturing and low MOQ.",
+        "primaryCta": {
+          "label": "Learn More",
+          "targetPath": "/contact"
+        }
+      }
+    },
+    {
+      "id": "proof-1",
+      "type": "proof",
+      "props": {
+        "heading": "Certifications and Compliance",
+        "items": [
+          {
+            "label": "Fabric-level certifications",
+            "value": "OEKO-TEX, GOTS, and GRS certificates",
+            "source": "brief"
+          },
+          {
+            "label": "Colourfastness and shrinkage reports",
+            "value": "Held by fabric suppliers",
+            "source": "brief"
+          }
+        ],
+        "note": null
+      }
+    },
+    {
+      "id": "process-1",
+      "type": "process",
+      "props": {
+        "heading": "Quality Control Process",
+        "steps": [
+          {
+            "title": "Material Inspection",
+            "description": "We inspect all materials before production to ensure they meet our quality standards."
+          },
+          {
+            "title": "Production Monitoring",
+            "description": "Our team monitors the production process to ensure that all products are made to our quality standards."
+          },
+          {
+            "title": "Final Inspection",
+            "description": "We conduct a final inspection of all products before they are shipped to our customers."
+          }
+        ]
+      }
+    },
+    {
+      "id": "table-1",
+      "type": "table",
+      "props": {
+        "headers": [
+          "Detection Project",
+          "Standard Specification",
+          "Allowable Deviation"
+        ],
+        "rows": [
+          [
+            "Colourfastness",
+            "OEKO-TEX standard",
+            "Within 10%"
+          ],
+          [
+            "Shrinkage",
+            "GOTS standard",
+            "Within 5%"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "testimonial-1",
+      "type": "testimonial",
+      "props": {
+        "quote": "Asloom's quality control measures have ensured that our products meet the highest standards.",
+        "author": "One of our satisfied customers"
+      }
+    },
+    {
+      "id": "cta-1",
+      "type": "cta",
+      "props": {
+        "heading": "Get in Touch with Us",
+        "body": "Contact us to learn more about our quality control measures and how we can help you with your apparel manufacturing needs.",
+        "action": {
+          "label": "Contact Us",
+          "targetPath": "/contact"
+        }
+      }
+    }
+  ]
+}

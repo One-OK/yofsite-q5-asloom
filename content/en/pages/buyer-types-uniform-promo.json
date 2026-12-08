@@ -1,0 +1,85 @@
+{
+  "path": "/buyer-types/uniform-promo",
+  "role": "page",
+  "infoTask": "本页介绍面向「Uniform and promo」买家的服务与采购场景。",
+  "seo": {
+    "title": "Uniform and Promo Solutions | Asloom",
+    "description": "Asloom provides high-quality cut-and-sew apparel manufacturing services for uniform and promotional products, serving brands, teams, and gyms worldwide.",
+    "canonicalPath": "/buyer-types/uniform-promo",
+    "primaryKeyword": "Uniform and Promo",
+    "internalLinks": [],
+    "ogImage": null
+  },
+  "blocks": [
+    {
+      "id": "hero-1",
+      "type": "hero",
+      "props": {
+        "headline": "Uniform and Promo Solutions",
+        "subhead": "Asloom provides high-quality cut-and-sew apparel manufacturing services for uniform and promotional products, serving brands, teams, and gyms worldwide.",
+        "primaryCta": {
+          "label": "Get in Touch",
+          "targetPath": "/contact"
+        }
+      }
+    },
+    {
+      "id": "features-1",
+      "type": "features",
+      "props": {
+        "heading": "Why Choose Asloom for Uniform and Promo?",
+        "items": [
+          {
+            "title": "Low MOQ",
+            "description": "We offer a low minimum order quantity of 100 pieces per style and color, making it easy for you to test new designs or fulfill small orders."
+          },
+          {
+            "title": "Fast Lead Time",
+            "description": "Our bulk lead time is approximately 30 days, ensuring you receive your products quickly and efficiently."
+          },
+          {
+            "title": "Quality Assurance",
+            "description": "We have a robust quality control process in place, including fabric approval, sampling, and third-party inspection to ensure the highest"
+          }
+        ]
+      }
+    },
+    {
+      "id": "proof-1",
+      "type": "proof",
+      "props": {
+        "heading": "Our Expertise",
+        "items": [
+          {
+            "label": "Years in Business",
+            "value": "Since 2015",
+            "source": "brief"
+          },
+          {
+            "label": "Partner Factory Experience",
+            "value": "Over 20 years",
+            "source": "brief"
+          },
+          {
+            "label": "Team Size",
+            "value": "90 people",
+            "source": "brief"
+          }
+        ],
+        "note": null
+      }
+    },
+    {
+      "id": "cta-1",
+      "type": "cta",
+      "props": {
+        "heading": "Get Started with Asloom",
+        "body": "Contact us today to learn more about our uniform and promo solutions and how we can help you achieve your goals.",
+        "action": {
+          "label": "Contact Us",
+          "targetPath": "/contact"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "path": "/blog/reviewing-a-prototype-sample",
+  "role": "post",
+  "infoTask": "Read: How to review a prototype sample without losing a revision round",
+  "seo": {
+    "title": "Reviewing a Prototype Sample in Apparel Manufacturing",
+    "description": "Asloom shares insights on how to review a prototype sample without losing a revision round in cut-and-sew apparel manufacturing.",
+    "canonicalPath": "/blog/reviewing-a-prototype-sample",
+    "primaryKeyword": "prototype sample review",
+    "internalLinks": [],
+    "ogImage": null
+  },
+  "blocks": [
+    {
+      "id": "hero-reviewing-a-prototype-sample",
+      "type": "hero",
+      "props": {
+        "headline": "How to review a prototype sample without losing a revision round",
+        "subhead": "Reviewing a prototype sample is a crucial step in the apparel manufacturing process.",
+        "primaryCta": null
+      }
+    },
+    {
+      "id": "summary-reviewing-a-prototype-sample",
+      "type": "summary",
+      "props": {
+        "text": "Reviewing a prototype sample is a crucial step in the apparel manufacturing process."
+      }
+    },
+    {
+      "id": "cta-contact",
+      "type": "cta",
+      "props": {
+        "heading": "Start your order",
+        "body": "Tell us what you need — Asloom will reply with a quote.",
+        "action": {
+          "label": "Contact us",
+          "targetPath": "/contact"
+        }
+      }
+    }
+  ]
+}

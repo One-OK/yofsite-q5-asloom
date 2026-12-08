@@ -1,0 +1,92 @@
+{
+  "path": "/contact",
+  "role": "contact",
+  "infoTask": "提供联系方式，包括邮箱、电话和地址，结尾引导留言或询盘。",
+  "seo": {
+    "title": "Get in Touch with Asloom | Asloom",
+    "description": "Contact Asloom for your apparel manufacturing needs. Our team will respond to your inquiry within 24 hours. Contact us to request a quote.",
+    "canonicalPath": "/contact",
+    "primaryKeyword": "Contact Asloom",
+    "internalLinks": [],
+    "ogImage": null
+  },
+  "blocks": [
+    {
+      "id": "hero-1",
+      "type": "hero",
+      "props": {
+        "headline": "Get in Touch with Asloom",
+        "subhead": "We're here to help you with your apparel manufacturing needs. Our team will respond to your inquiry within 24 hours.",
+        "primaryCta": {
+          "label": "Contact Us",
+          "targetPath": "/contact"
+        }
+      }
+    },
+    {
+      "id": "faq-1",
+      "type": "faq",
+      "props": {
+        "heading": "Frequently Asked Questions",
+        "items": [
+          {
+            "question": "What is the typical response time for inquiries?",
+            "answer": "Our team responds to inquiries within 24 hours."
+          },
+          {
+            "question": "What information do I need to provide for a quote?",
+            "answer": "Please provide your style, fabric, and quantity requirements for a quote."
+          },
+          {
+            "question": "Can I request a sample before placing an order?",
+            "answer": "Yes, we offer sampling services. Please contact us for more information."
+          }
+        ]
+      }
+    },
+    {
+      "id": "contact-1",
+      "type": "contact",
+      "props": {
+        "heading": "Contact Us",
+        "email": "info@asloom.com",
+        "phone": "+86 186 8866 5510",
+        "address": "No. 200 Hongfu Road, Nancheng Street, Dongguan, Guangdong, China",
+        "pendingNote": null
+      }
+    },
+    {
+      "id": "form-1",
+      "type": "form",
+      "props": {
+        "fields": [
+          {
+            "name": "name",
+            "type": "text",
+            "label": "Name",
+            "required": true,
+            "placeholder": "Your name"
+          },
+          {
+            "name": "email",
+            "type": "email",
+            "label": "Email",
+            "required": true,
+            "placeholder": "Your email"
+          },
+          {
+            "name": "message",
+            "type": "textarea",
+            "label": "Message",
+            "required": true,
+            "placeholder": "Your message"
+          }
+        ],
+        "submitLabel": "Send Message",
+        "successMessage": "Thank you for your message. We will respond within 24 hours.",
+        "honeypotField": "website",
+        "turnstile": true
+      }
+    }
+  ]
+}

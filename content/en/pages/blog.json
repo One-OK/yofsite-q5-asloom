@@ -1,0 +1,44 @@
+{
+  "path": "/blog",
+  "role": "blog",
+  "infoTask": "Browse all articles and pick one to read.",
+  "seo": {
+    "title": "Asloom Blog — Ordering, sampling and production notes",
+    "description": "Articles from Asloom on ordering, sampling and production — what to prepare before you send a brief, and what drives cost and lead time.",
+    "canonicalPath": "/blog",
+    "primaryKeyword": "blog",
+    "internalLinks": [],
+    "ogImage": null
+  },
+  "blocks": [
+    {
+      "id": "hero-blog",
+      "type": "hero",
+      "props": {
+        "headline": "Blog",
+        "subhead": "Notes from Asloom on ordering, sampling, and production.",
+        "primaryCta": null
+      }
+    },
+    {
+      "id": "list-posts",
+      "type": "collection",
+      "props": {
+        "collection": "posts",
+        "sort": "newest"
+      }
+    },
+    {
+      "id": "cta-contact",
+      "type": "cta",
+      "props": {
+        "heading": "Start your order",
+        "body": "Tell us what you need — Asloom will reply with a quote.",
+        "action": {
+          "label": "Contact us",
+          "targetPath": "/contact"
+        }
+      }
+    }
+  ]
+}

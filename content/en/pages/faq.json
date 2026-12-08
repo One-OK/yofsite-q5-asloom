@@ -1,0 +1,60 @@
+{
+  "path": "/faq",
+  "role": "faq",
+  "infoTask": "回答常见问题，包括MOQ、交期、付款方式等，结尾引导联系或服务页面。",
+  "seo": {
+    "title": "Your Reliable Cut-and-Sew Apparel Manufacturer",
+    "description": "Asloom provides OEM/ODM manufacturing services with low MOQ and high-quality products. Tell us what you need and we will reply with a quote.",
+    "canonicalPath": "/faq",
+    "primaryKeyword": "FAQ",
+    "internalLinks": [],
+    "ogImage": null
+  },
+  "blocks": [
+    {
+      "id": "hero-1",
+      "type": "hero",
+      "props": {
+        "headline": "Your Reliable Cut-and-Sew Apparel Manufacturer",
+        "subhead": "Asloom provides OEM/ODM manufacturing services with low MOQ and high-quality products.",
+        "primaryCta": {
+          "label": "Contact Us",
+          "targetPath": "/contact"
+        }
+      }
+    },
+    {
+      "id": "faq-1",
+      "type": "faq",
+      "props": {
+        "heading": "Frequently Asked Questions",
+        "items": [
+          {
+            "question": "What is the minimum order quantity (MOQ) for full custom orders?",
+            "answer": "The MOQ for full custom orders is 100 pieces per style and color."
+          },
+          {
+            "question": "How long does it take to produce a sample?",
+            "answer": "The sampling time is 7-15 days."
+          },
+          {
+            "question": "What is the lead time for bulk production?",
+            "answer": "The bulk lead time is approximately 30 days."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cta-1",
+      "type": "cta",
+      "props": {
+        "heading": "Get in Touch",
+        "body": "If you have any further questions or would like to inquire about our services, please don't hesitate to contact us.",
+        "action": {
+          "label": "Contact Us",
+          "targetPath": "/contact"
+        }
+      }
+    }
+  ]
+}

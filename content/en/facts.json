@@ -1,0 +1,345 @@
+[
+  {
+    "key": "years_in_business",
+    "label": "经营年限",
+    "value": "Since 2015 (business licence)",
+    "required": true,
+    "source": "brief"
+  },
+  {
+    "key": "certifications",
+    "label": "资质与认证",
+    "value": "Fabric-level OEKO-TEX, GOTS and GRS certificates and colourfastness/shrinkage reports held by fabric suppliers, not by Asloom",
+    "required": true,
+    "source": "brief"
+  },
+  {
+    "key": "address",
+    "label": "地址",
+    "value": "No. 200 Hongfu Road, Nancheng Street, Dongguan, Guangdong, China",
+    "required": false,
+    "source": "brief"
+  },
+  {
+    "key": "service_area",
+    "label": "服务范围",
+    "value": "Worldwide",
+    "required": true,
+    "source": "brief"
+  },
+  {
+    "key": "price_range",
+    "label": "价格区间",
+    "value": null,
+    "required": false,
+    "source": null
+  },
+  {
+    "key": "key_customers",
+    "label": "客户名称",
+    "value": null,
+    "required": false,
+    "source": null
+  },
+  {
+    "key": "case_studies",
+    "label": "案例数据",
+    "value": null,
+    "required": false,
+    "source": null
+  },
+  {
+    "key": "team_size",
+    "label": "团队规模",
+    "value": "90 people",
+    "required": false,
+    "source": "brief"
+  },
+  {
+    "key": "partner_factory_experience",
+    "label": "partner_factory_experience",
+    "value": "Partner factory with over 20 years of experience",
+    "required": false,
+    "source": "brief"
+  },
+  {
+    "key": "category_t_shirts_count",
+    "label": "category_t_shirts_count",
+    "value": "57",
+    "required": false,
+    "source": "brief"
+  },
+  {
+    "key": "category_polos_count",
+    "label": "category_polos_count",
+    "value": "30",
+    "required": false,
+    "source": "brief"
+  },
+  {
+    "key": "category_tank_tops_count",
+    "label": "category_tank_tops_count",
+    "value": "5",
+    "required": false,
+    "source": "brief"
+  },
+  {
+    "key": "category_sweatshirts_count",
+    "label": "category_sweatshirts_count",
+    "value": "33",
+    "required": false,
+    "source": "brief"
+  },
+  {
+    "key": "category_hoodies_count",
+    "label": "category_hoodies_count",
+    "value": "32",
+    "required": false,
+    "source": "brief"
+  },
+  {
+    "key": "category_jackets_count",
+    "label": "category_jackets_count",
+    "value": "18",
+    "required": false,
+    "source": "brief"
+  },
+  {
+    "key": "category_shorts_count",
+    "label": "category_shorts_count",
+    "value": "11",
+    "required": false,
+    "source": "brief"
+  },
+  {
+    "key": "category_pants_count",
+    "label": "category_pants_count",
+    "value": "19",
+    "required": false,
+    "source": "brief"
+  },
+  {
+    "key": "moq_full_custom",
+    "label": "moq_full_custom",
+    "value": "100 pcs per style and colour",
+    "required": false,
+    "source": "brief"
+  },
+  {
+    "key": "moq_semi_custom",
+    "label": "moq_semi_custom",
+    "value": "100 pcs per order",
+    "required": false,
+    "source": "brief"
+  },
+  {
+    "key": "sampling_time",
+    "label": "sampling_time",
+    "value": "7–15 days",
+    "required": false,
+    "source": "brief"
+  },
+  {
+    "key": "bulk_lead_time",
+    "label": "bulk_lead_time",
+    "value": "~30 days",
+    "required": false,
+    "source": "brief"
+  },
+  {
+    "key": "sample_signoff",
+    "label": "sample_signoff",
+    "value": "Buyer email approval before bulk cutting",
+    "required": false,
+    "source": "brief"
+  },
+  {
+    "key": "dispatch_photos",
+    "label": "dispatch_photos",
+    "value": "Front, back, workmanship, trims, hangtags, packed and boxed",
+    "required": false,
+    "source": "brief"
+  },
+  {
+    "key": "third_party_inspection",
+    "label": "third_party_inspection",
+    "value": "Accepted; Asloom hosts and cooperates with buyer or third-party inspection",
+    "required": false,
+    "source": "brief"
+  },
+  {
+    "key": "sample_revision_rounds",
+    "label": "sample_revision_rounds",
+    "value": "3 rounds; beyond 3 rounds, +1x sample fee",
+    "required": false,
+    "source": "brief"
+  },
+  {
+    "key": "fabric_approval",
+    "label": "fabric_approval",
+    "value": "Fabric sample confirmed by video and photos before bulk",
+    "required": false,
+    "source": "brief"
+  },
+  {
+    "key": "swatch_card",
+    "label": "swatch_card",
+    "value": "Available on request; buyer pays freight, courier about 5 working days",
+    "required": false,
+    "source": "brief"
+  },
+  {
+    "key": "quotation_detail",
+    "label": "quotation_detail",
+    "value": "Each quotation lists MOQ and lead time per style and colour",
+    "required": false,
+    "source": "brief"
+  },
+  {
+    "key": "partial_tech_pack",
+    "label": "partial_tech_pack",
+    "value": "Feasibility given from style, fabric and process minimum; full tech pack not required to start",
+    "required": false,
+    "source": "brief"
+  },
+  {
+    "key": "shipping_documents",
+    "label": "shipping_documents",
+    "value": "Commercial invoice, packing list, courier waybill",
+    "required": false,
+    "source": "brief"
+  },
+  {
+    "key": "mixed_colour_size",
+    "label": "mixed_colour_size",
+    "value": "Allowed; MOQ 100 pcs per colour",
+    "required": false,
+    "source": "brief"
+  },
+  {
+    "key": "sealed_sample",
+    "label": "sealed_sample",
+    "value": "2 sealed samples kept, one by production and one by QC",
+    "required": false,
+    "source": "brief"
+  },
+  {
+    "key": "express_sampling",
+    "label": "express_sampling",
+    "value": "Yes, 3-5 days, +50% sample fee",
+    "required": false,
+    "source": "brief"
+  },
+  {
+    "key": "gsm_unit",
+    "label": "gsm_unit",
+    "value": "GSM, tolerance 10 gsm",
+    "required": false,
+    "source": "brief"
+  },
+  {
+    "key": "fibre_composition",
+    "label": "fibre_composition",
+    "value": "Mostly 100% cotton; other blends or supplier-suggested equivalents, confirmed with buyer",
+    "required": false,
+    "source": "brief"
+  },
+  {
+    "key": "gsm_ranges",
+    "label": "gsm_ranges",
+    "value": "T-shirts 180-350 gsm; Polos 180-280 gsm; hoodies and pants 280-560 gsm",
+    "required": false,
+    "source": "brief"
+  },
+  {
+    "key": "styles_on_file",
+    "label": "styles_on_file",
+    "value": "362, including discontinued",
+    "required": false,
+    "source": "brief"
+  },
+  {
+    "key": "payment_methods",
+    "label": "payment_methods",
+    "value": "Wise, PayPal, Alipay, bank transfer, Ali Trade Assurance; samples 100% prepaid; bulk minimum 60% deposit to start production",
+    "required": false,
+    "source": "brief"
+  },
+  {
+    "key": "quotation_currency",
+    "label": "quotation_currency",
+    "value": "USD",
+    "required": false,
+    "source": "brief"
+  },
+  {
+    "key": "incoterms",
+    "label": "incoterms",
+    "value": "EXW",
+    "required": false,
+    "source": "brief"
+  },
+  {
+    "key": "quotation_validity",
+    "label": "quotation_validity",
+    "value": "30 days",
+    "required": false,
+    "source": "brief"
+  },
+  {
+    "key": "sample_fee",
+    "label": "sample_fee",
+    "value": "$70-300 per style; deducted on a single order of 300+ pcs of the same style",
+    "required": false,
+    "source": "brief"
+  },
+  {
+    "key": "over_under_delivery",
+    "label": "over_under_delivery",
+    "value": "Generally within 10%; some fabrics may exceed, communicated in advance",
+    "required": false,
+    "source": "brief"
+  },
+  {
+    "key": "sample_freight",
+    "label": "sample_freight",
+    "value": "Not included; buyer pays sample freight",
+    "required": false,
+    "source": "brief"
+  },
+  {
+    "key": "factory_photos",
+    "label": "factory_photos",
+    "value": "Factory photos can be provided",
+    "required": false,
+    "source": "brief"
+  },
+  {
+    "key": "monthly_capacity",
+    "label": "monthly_capacity",
+    "value": "100,000 pcs per month",
+    "required": false,
+    "source": "brief"
+  },
+  {
+    "key": "warehouse",
+    "label": "warehouse",
+    "value": "6 warehouses, 10,000 sqm total area",
+    "required": false,
+    "source": "brief"
+  },
+  {
+    "key": "contact_email",
+    "label": "contact_email",
+    "value": "info@asloom.com",
+    "required": false,
+    "source": "brief"
+  },
+  {
+    "key": "contact_phone",
+    "label": "contact_phone",
+    "value": "+86 186 8866 5510",
+    "required": false,
+    "source": "brief"
+  }
+]

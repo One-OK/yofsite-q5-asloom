@@ -1,0 +1,274 @@
+{
+  "schema_version": "contentdoc.v2",
+  "locale": "en-US",
+  "region": null,
+  "brand": {
+    "name": "Asloom",
+    "tagline": null
+  },
+  "site": {
+    "name": "Asloom",
+    "description": "We serve overseas B2B buyers with OEM/ODM manufacturing and low MOQ of 100 pcs per style and color.",
+    "canonicalBase": "https://asloom.com"
+  },
+  "theme": {
+    "primary": "#16324f",
+    "accent": "#c45122",
+    "surface": "#f3f5f8",
+    "text": "#131d29",
+    "muted": "#4b5a6b",
+    "font": "\"Inter\", \"Segoe UI\", system-ui, sans-serif",
+    "fontDisplay": "\"Space Grotesk\", \"Segoe UI\", system-ui, sans-serif",
+    "archetype": "industrial-precision",
+    "heroVariant": "split",
+    "headerVariant": "top-bar",
+    "cornerStyle": "engineered",
+    "surfaceMood": "cool-slate",
+    "featuresLayout": "hairline-grid",
+    "surfacePattern": "arch-grid",
+    "visualSeed": 40218
+  },
+  "images": [
+    {
+      "slot": "/:hero",
+      "prompt": "apparel manufacturing factory",
+      "alt": "Apparel manufacturing factory",
+      "aspect": "16:9",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Flickr_-_Government_Press_Office_%28GPO%29_-_Gottex_Bathing_Suit_Manufacturing_Factory.jpg",
+      "attribution": "\"Flickr - Government Press Office (GPO) - Gottex Bathing Suit Manufacturing Factory\" by https://www.flickr.com/people/69061470@N05 is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/.",
+      "photographerUrl": "https://commons.wikimedia.org/w/index.php?curid=22807273"
+    },
+    {
+      "slot": "/about:hero",
+      "prompt": "Asloom logo",
+      "alt": "Asloom logo",
+      "aspect": "16:9",
+      "url": "https://live.staticflickr.com/4099/4919659112_70f8836dfa.jpg",
+      "attribution": "\"WordPress Logo\" by Phil Oakley is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/.",
+      "photographerUrl": "https://www.flickr.com/photos/47324319@N00/4919659112"
+    },
+    {
+      "slot": "/about:image",
+      "prompt": "Factory photos can be provided",
+      "alt": "Factory photos can be provided",
+      "aspect": "16:9",
+      "url": "https://live.staticflickr.com/3429/3350652714_88676861de_b.jpg",
+      "attribution": "\"Sodomka factory photo\" by Hugo-90 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/.",
+      "photographerUrl": "https://www.flickr.com/photos/32109282@N00/3350652714"
+    },
+    {
+      "slot": "/contact:hero",
+      "prompt": "Contact page hero image",
+      "alt": "Contact page hero image",
+      "aspect": "16:9",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Course_Page_HERO_Header_%281%29.jpg",
+      "attribution": "\"Course Page HERO Header (1)\" by Simon Jewell is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/.",
+      "photographerUrl": "https://commons.wikimedia.org/w/index.php?curid=158747353"
+    },
+    {
+      "slot": "/faq:hero",
+      "prompt": "a reliable cut-and-sew apparel manufacturer",
+      "alt": "A reliable cut-and-sew apparel manufacturer",
+      "aspect": "16:9",
+      "url": "https://live.staticflickr.com/3793/9670250341_a6fc66630a_b.jpg",
+      "attribution": "\"Haute nouveaute, Mme. Demorest's reliable patterns. In sizes, illustrated & described. 'What to wear,' 15 cts. 7 1/2 stg. Portfolio of fashions. 15 cts. 7 1/2 stg. Paris, Vienna, New York, London, agencies everywhere. Demorest's Monthly Magazine. 1879. [f\" by Boston Public Library is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/.",
+      "photographerUrl": "https://www.flickr.com/photos/24029425@N06/9670250341"
+    },
+    {
+      "slot": "/how-it-works:hero",
+      "prompt": "A photo of a person working in a factory",
+      "alt": "A photo of a person working in a factory",
+      "aspect": "16:9",
+      "url": "https://live.staticflickr.com/7885/47547041412_e7047c2dbd_b.jpg",
+      "attribution": "\"shallow focus photo person holding black ceramic mug - Credit to https://myfriendscoffee.com/\" by John Beans is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/.",
+      "photographerUrl": "https://www.flickr.com/photos/147592390@N06/47547041412"
+    },
+    {
+      "slot": "/moq-lead-time:hero",
+      "prompt": "A person holding a tablet with a factory background",
+      "alt": "A person holding a tablet with a factory background",
+      "aspect": "16:9",
+      "url": "https://live.staticflickr.com/345/19913398938_ff83c28e19_b.jpg",
+      "attribution": "\"Person Holding Binoculars\" by Image Catalog is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+      "photographerUrl": "https://www.flickr.com/photos/132795455@N08/19913398938"
+    },
+    {
+      "slot": "/products:hero",
+      "prompt": "Asloom factory overview",
+      "alt": "Asloom factory overview",
+      "aspect": "16:9",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/Chapters_Dialogue_%E2%80%93_Overview.jpg",
+      "attribution": "\"Chapters Dialogue – Overview\" by Dominic Ernst for Wikimedia Deutschland e.V. is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/.",
+      "photographerUrl": "https://commons.wikimedia.org/w/index.php?curid=34265337"
+    },
+    {
+      "slot": "/quality:hero",
+      "prompt": "A photo of a quality control inspector checking fabrics",
+      "alt": "A photo of a quality control inspector checking fabrics",
+      "aspect": "16:9",
+      "url": "https://live.staticflickr.com/3095/3227316561_85d436afd2.jpg",
+      "attribution": "\"Elevate Printing - Photo Quality Full Color Vinyl Banners Sample\" by Elevate Printing is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/.",
+      "photographerUrl": "https://www.flickr.com/photos/32791698@N08/3227316561"
+    },
+    {
+      "slot": "/resources:hero",
+      "prompt": "A person looking at a laptop with a background of fabric and sewing machines",
+      "alt": "A person looking at a laptop with a background of fabric and sewing machines",
+      "aspect": "16:9",
+      "url": "https://live.staticflickr.com/2657/3913133354_5a5e643610_b.jpg",
+      "attribution": "\"computer laptop keyboard HP Pavilion Entertainment PC\" by GoodNCrazy is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/.",
+      "photographerUrl": "https://www.flickr.com/photos/40215657@N03/3913133354"
+    },
+    {
+      "slot": "/buyer-types:hero",
+      "prompt": "Apparel manufacturing factory",
+      "alt": "Apparel manufacturing factory",
+      "aspect": "16:9",
+      "url": "https://live.staticflickr.com/3173/2886166922_0d86678af5_b.jpg",
+      "attribution": "\"Dov Charney in American Apparel and scarf\" by dovcharney is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/.",
+      "photographerUrl": "https://www.flickr.com/photos/30795532@N02/2886166922"
+    },
+    {
+      "slot": "/buyer-types/brands:hero",
+      "prompt": "A photo of a person in a factory, with a sewing machine in the background",
+      "alt": "A photo of a person in a factory, with a sewing machine in the background",
+      "aspect": "16:9",
+      "url": "https://live.staticflickr.com/50/129209518_4b292bacbd_b.jpg",
+      "attribution": "\"Ivon Watkins Dow factory, New Plymouth, New Zealand 1968 (from the summit of Paritutu)\" by In Memoriam: PhillipC is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/.",
+      "photographerUrl": "https://www.flickr.com/photos/42033648@N00/129209518"
+    },
+    {
+      "slot": "/buyer-types/team-gym:hero",
+      "prompt": "Team and gym apparel",
+      "alt": "Team and gym apparel",
+      "aspect": "16:9",
+      "url": "https://live.staticflickr.com/3229/2326838125_549b6640b7_b.jpg",
+      "attribution": "\"draft horse team\" by normanack is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/.",
+      "photographerUrl": "https://www.flickr.com/photos/29278394@N00/2326838125"
+    },
+    {
+      "slot": "/buyer-types/uniform-promo:hero",
+      "prompt": "Uniform and promo products manufacturing",
+      "alt": "Uniform and promo products manufacturing",
+      "aspect": "16:9",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Abc_promo_products_%285%29.jpg",
+      "attribution": "\"Abc promo products (5)\" by Abcpromoproducts is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/.",
+      "photographerUrl": "https://commons.wikimedia.org/w/index.php?curid=130618289"
+    },
+    {
+      "slot": "/glossary:hero",
+      "prompt": "a photo of a sewing machine",
+      "alt": "A photo of a sewing machine",
+      "aspect": "16:9",
+      "url": "https://live.staticflickr.com/4031/5142426354_6e9f7909a2_b.jpg",
+      "attribution": "\"FuJin RaiJin Fighter. Made by Glenn Waters Over 38,000 visits to this photo. Thank you. © Glenn E Waters\" by Glenn Waters ぐれんin Japan. is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/.",
+      "photographerUrl": "https://www.flickr.com/photos/23893265@N08/5142426354"
+    },
+    {
+      "slot": "/privacy:hero",
+      "prompt": "a lock icon with a shield",
+      "alt": "A lock icon with a shield",
+      "aspect": "16:9",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Twinkle_Lock_Icon_test.png",
+      "attribution": "\"Twinkle Lock Icon test\" by Star Mississippi is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/.",
+      "photographerUrl": "https://commons.wikimedia.org/w/index.php?curid=129210991"
+    },
+    {
+      "slot": "/services:hero",
+      "prompt": "Apparel manufacturing factory",
+      "alt": "Apparel manufacturing factory",
+      "aspect": "16:9",
+      "url": "https://live.staticflickr.com/3173/2886166922_0d86678af5_b.jpg",
+      "attribution": "\"Dov Charney in American Apparel and scarf\" by dovcharney is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/.",
+      "photographerUrl": "https://www.flickr.com/photos/30795532@N02/2886166922"
+    },
+    {
+      "slot": "/terms:hero",
+      "prompt": "a professional and modern office background",
+      "alt": "A professional and modern office background",
+      "aspect": "16:9",
+      "url": "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvZnJvZmZpY2VfZGVza193b3JrX2ludGVyaW9yXzEtaW1hZ2Uta3liZDQ3aDcuanBn.jpg",
+      "attribution": "\"Office, background photo\" is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+      "photographerUrl": "https://www.rawpixel.com/image/6034302/photo-image-background-public-domain-house"
+    }
+  ],
+  "navigation": [
+    {
+      "label": "Home",
+      "path": "/"
+    },
+    {
+      "label": "About",
+      "path": "/about"
+    },
+    {
+      "label": "Services",
+      "path": "/services"
+    },
+    {
+      "label": "FAQ",
+      "path": "/faq"
+    },
+    {
+      "label": "MOQ Lead Time",
+      "path": "/moq-lead-time"
+    },
+    {
+      "label": "How It Works",
+      "path": "/how-it-works"
+    },
+    {
+      "label": "Quality",
+      "path": "/quality"
+    },
+    {
+      "label": "Products",
+      "path": "/products"
+    },
+    {
+      "label": "Resources",
+      "path": "/resources"
+    },
+    {
+      "label": "Buyer Types",
+      "path": "/buyer-types"
+    },
+    {
+      "label": "Glossary",
+      "path": "/glossary"
+    },
+    {
+      "label": "Privacy",
+      "path": "/privacy"
+    },
+    {
+      "label": "Terms",
+      "path": "/terms"
+    },
+    {
+      "label": "Brands",
+      "path": "/buyer-types/brands"
+    },
+    {
+      "label": "Team Gym",
+      "path": "/buyer-types/team-gym"
+    },
+    {
+      "label": "Uniform Promo",
+      "path": "/buyer-types/uniform-promo"
+    },
+    {
+      "label": "Contact",
+      "path": "/contact"
+    }
+  ],
+  "site_config_version": 1,
+  "template": {
+    "id": "marketing-v1",
+    "version": "1.1.0"
+  },
+  "content_doc_schema": "contentdoc.v2",
+  "prompt_pack_version": "2026-12.v2.30",
+  "content_dir": "content",
+  "theme_dir": "theme"
+}

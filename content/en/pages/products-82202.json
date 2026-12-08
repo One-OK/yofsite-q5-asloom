@@ -1,0 +1,36 @@
+{
+  "path": "/products/82202",
+  "role": "product",
+  "collection": "products",
+  "itemKey": "82202",
+  "infoTask": "Read the T-Shirt Manufacturer — Style 82202 specification and send an enquiry.",
+  "seo": {
+    "title": "T-Shirt Manufacturer — Style 82202 | Asloom",
+    "description": "Style 82202 in the T-Shirts programme. OEM/ODM — cut and sewn to your specification. Send your specifications or a reference sample for a quote.",
+    "canonicalPath": "/products/82202",
+    "primaryKeyword": "T-Shirt Manufacturer — Style 82202",
+    "internalLinks": [],
+    "ogImage": null
+  },
+  "blocks": [
+    {
+      "id": "detail-82202",
+      "type": "product-detail",
+      "props": {
+        "itemKey": "82202"
+      }
+    },
+    {
+      "id": "cta-contact",
+      "type": "cta",
+      "props": {
+        "heading": "Start your order",
+        "body": "Tell us what you need — Asloom will reply with a quote.",
+        "action": {
+          "label": "Contact us",
+          "targetPath": "/contact"
+        }
+      }
+    }
+  ]
+}

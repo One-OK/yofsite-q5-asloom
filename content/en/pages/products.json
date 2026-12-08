@@ -1,0 +1,116 @@
+{
+  "path": "/products",
+  "role": "page",
+  "infoTask": "介绍公司的产品，包括T-shirts、Polos、hoodies等，结尾引导联系。",
+  "seo": {
+    "title": "Your Partner in Cut-and-Sew Apparel Manufacturing | Asloom",
+    "description": "Asloom offers OEM/ODM manufacturing services for brands, teams, and gyms, with low MOQ and fast lead times. Contact us to request a quote.",
+    "canonicalPath": "/products",
+    "primaryKeyword": "Your Partner in Cut-and-Sew Apparel",
+    "internalLinks": []
+  },
+  "blocks": [
+    {
+      "id": "hero-1",
+      "type": "hero",
+      "props": {
+        "headline": "Your Partner in Cut-and-Sew Apparel Manufacturing",
+        "subhead": "Asloom offers OEM/ODM manufacturing services for brands, teams, and gyms, with low MOQ and fast lead times.",
+        "primaryCta": {
+          "label": "Get Started",
+          "targetPath": "/contact"
+        }
+      }
+    },
+    {
+      "id": "collection-1",
+      "type": "collection",
+      "props": {
+        "collection": "products",
+        "limit": 6
+      }
+    },
+    {
+      "id": "process-1",
+      "type": "process",
+      "props": {
+        "heading": "How We Work",
+        "steps": [
+          {
+            "title": "Sampling",
+            "description": "We provide sampling services with a lead time of 7-15 days."
+          },
+          {
+            "title": "Bulk Production",
+            "description": "We offer bulk production with a lead time of approximately 30 days."
+          },
+          {
+            "title": "Quality Control",
+            "description": "We conduct quality control checks to ensure that our products meet the highest standards."
+          }
+        ]
+      }
+    },
+    {
+      "id": "table-1",
+      "type": "table",
+      "props": {
+        "headers": [
+          "Product",
+          "MOQ",
+          "Lead Time"
+        ],
+        "rows": [
+          [
+            "T-shirts",
+            "100 pcs",
+            "7-15 days"
+          ],
+          [
+            "Polos",
+            "100 pcs",
+            "7-15 days"
+          ],
+          [
+            "Hoodies",
+            "100 pcs",
+            "7-15 days"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "faq-1",
+      "type": "faq",
+      "props": {
+        "heading": "Frequently Asked Questions",
+        "items": [
+          {
+            "question": "What is the minimum order quantity (MOQ) for your products?",
+            "answer": "Our MOQ is 100 pcs per style and color."
+          },
+          {
+            "question": "What is the lead time for sampling and bulk production?",
+            "answer": "Our lead time for sampling is 7-15 days, and for bulk production is approximately 30 days."
+          },
+          {
+            "question": "Do you offer quality control services?",
+            "answer": "Yes, we conduct quality control checks to ensure that our products meet the highest standards."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cta-1",
+      "type": "cta",
+      "props": {
+        "heading": "Get Started with Asloom",
+        "body": "Contact us to learn more about our products and services.",
+        "action": {
+          "label": "Contact Us",
+          "targetPath": "/contact"
+        }
+      }
+    }
+  ]
+}

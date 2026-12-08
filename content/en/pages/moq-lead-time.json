@@ -1,0 +1,116 @@
+{
+  "path": "/moq-lead-time",
+  "role": "page",
+  "infoTask": "介绍MOQ和交货时间，包括不同产品的MOQ和交货时间，结尾引导联系。",
+  "seo": {
+    "title": "Low MOQ and Fast Lead Time | Asloom",
+    "description": "Asloom offers OEM/ODM manufacturing with low MOQ of 100 pcs per style and colour, and fast lead time of ~30 days. Contact us to request a quote.",
+    "canonicalPath": "/moq-lead-time",
+    "primaryKeyword": "MOQ and lead time",
+    "internalLinks": [],
+    "ogImage": null
+  },
+  "blocks": [
+    {
+      "id": "hero-1",
+      "type": "hero",
+      "props": {
+        "headline": "Low MOQ and Fast Lead Time",
+        "subhead": "Asloom offers OEM/ODM manufacturing with low MOQ of 100 pcs per style and colour, and fast lead time of ~30 days.",
+        "primaryCta": {
+          "label": "Contact Us",
+          "targetPath": "/contact"
+        }
+      }
+    },
+    {
+      "id": "table-1",
+      "type": "table",
+      "props": {
+        "headers": [
+          "Product",
+          "MOQ",
+          "Lead Time"
+        ],
+        "rows": [
+          [
+            "T-Shirts",
+            "100 pcs",
+            "~30 days"
+          ],
+          [
+            "Polos",
+            "100 pcs",
+            "~30 days"
+          ],
+          [
+            "Hoodies and Pants",
+            "100 pcs",
+            "~30 days"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "process-1",
+      "type": "process",
+      "props": {
+        "heading": "Our Manufacturing Process",
+        "steps": [
+          {
+            "title": "Sample Confirmation",
+            "description": "Buyer email approval before bulk cutting"
+          },
+          {
+            "title": "Bulk Production",
+            "description": "Production starts after sample confirmation"
+          },
+          {
+            "title": "Quality Control",
+            "description": "Strict quality control before dispatch"
+          }
+        ]
+      }
+    },
+    {
+      "id": "text-1",
+      "type": "text",
+      "props": {
+        "text": "We offer express sampling in 3-5 days with an additional 50% sample fee. Our monthly capacity is 100,000 pcs."
+      }
+    },
+    {
+      "id": "faq-1",
+      "type": "faq",
+      "props": {
+        "heading": "Frequently Asked Questions",
+        "items": [
+          {
+            "question": "What is the MOQ for each product?",
+            "answer": "The MOQ for each product is 100 pcs per style and colour."
+          },
+          {
+            "question": "What is the lead time for bulk production?",
+            "answer": "The lead time for bulk production is ~30 days."
+          },
+          {
+            "question": "Can I get a sample before bulk production?",
+            "answer": "Yes, we offer sampling in 7-15 days."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cta-1",
+      "type": "cta",
+      "props": {
+        "heading": "Get a Quote",
+        "body": "Contact us to get a quote for your custom apparel needs.",
+        "action": {
+          "label": "Contact Us",
+          "targetPath": "/contact"
+        }
+      }
+    }
+  ]
+}

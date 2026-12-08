@@ -1,0 +1,80 @@
+{
+  "path": "/buyer-types/team-gym",
+  "role": "page",
+  "infoTask": "本页介绍面向「Team and gym」买家的服务与采购场景。",
+  "seo": {
+    "title": "Asloom: Your Partner in Custom Team and Gym Apparel",
+    "description": "Asloom helps teams and gyms create their own custom apparel with low MOQ and fast lead times. Contact us to request a quote.",
+    "canonicalPath": "/buyer-types/team-gym",
+    "primaryKeyword": "team and gym apparel",
+    "internalLinks": [],
+    "ogImage": null
+  },
+  "blocks": [
+    {
+      "id": "hero-1",
+      "type": "hero",
+      "props": {
+        "headline": "Asloom: Your Partner in Custom Team and Gym Apparel",
+        "subhead": "We help teams and gyms create their own custom apparel with low MOQ and fast lead times.",
+        "primaryCta": {
+          "label": "Get Started",
+          "targetPath": "/contact"
+        }
+      }
+    },
+    {
+      "id": "features-1",
+      "type": "features",
+      "props": {
+        "heading": "What We Offer",
+        "items": [
+          {
+            "title": "Low MOQ",
+            "description": "We offer a low minimum order quantity of 100 pcs per style and color, making it easy for teams and gyms to create their own custom apparel."
+          },
+          {
+            "title": "Fast Lead Times",
+            "description": "Our lead times are approximately 30 days, ensuring that you receive your custom apparel quickly and efficiently."
+          },
+          {
+            "title": "Quality Control",
+            "description": "We have a strict quality control process in place to ensure that all products meet our high standards."
+          }
+        ]
+      }
+    },
+    {
+      "id": "proof-1",
+      "type": "proof",
+      "props": {
+        "heading": "Why Choose Us",
+        "items": [
+          {
+            "label": "Years in Business",
+            "value": "Since 2015",
+            "source": "brief"
+          },
+          {
+            "label": "Partner Factory Experience",
+            "value": "Over 20 years",
+            "source": "brief"
+          }
+        ],
+        "note": null
+      }
+    },
+    {
+      "id": "cta-1",
+      "type": "cta",
+      "props": {
+        "heading": "Get Started with Your Custom Team and Gym Apparel",
+        "body": "Contact us today to learn more about our custom apparel services and how we can help you create your own unique team and gym apparel.",
+        "action": {
+          "label": "Contact Us",
+          "targetPath": "/contact"
+        }
+      }
+    }
+  ]
+}

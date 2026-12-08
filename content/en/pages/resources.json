@@ -1,0 +1,68 @@
+{
+  "path": "/resources",
+  "role": "page",
+  "infoTask": "提供资源，包括fabric guide、size chart等，结尾引导联系。",
+  "seo": {
+    "title": "Cut-and-Sew Apparel Manufacturing Resources",
+    "description": "Asloom provides valuable resources for B2B buyers, including fabric guides, size charts, and technical specifications. Contact us to request a quote.",
+    "canonicalPath": "/resources",
+    "primaryKeyword": "resources",
+    "internalLinks": [],
+    "ogImage": null
+  },
+  "blocks": [
+    {
+      "id": "hero-1",
+      "type": "hero",
+      "props": {
+        "headline": "Cut-and-Sew Apparel Manufacturing Resources",
+        "subhead": "Asloom provides valuable resources for B2B buyers, including fabric guides, size charts, and technical specifications.",
+        "primaryCta": {
+          "label": "Get in Touch",
+          "targetPath": "/contact"
+        }
+      }
+    },
+    {
+      "id": "features-1",
+      "type": "features",
+      "props": {
+        "heading": "What Resources Do We Offer?",
+        "items": [
+          {
+            "title": "Fabric Guides",
+            "description": "Our fabric guides provide detailed information on fabric types, weights, and finishes."
+          },
+          {
+            "title": "Size Charts",
+            "description": "Our size charts ensure accurate sizing for your apparel products."
+          },
+          {
+            "title": "Technical Specifications",
+            "description": "Our technical specifications provide detailed information on production processes and quality control measures."
+          }
+        ]
+      }
+    },
+    {
+      "id": "collection-1",
+      "type": "collection",
+      "props": {
+        "collection": "posts",
+        "limit": 6
+      }
+    },
+    {
+      "id": "cta-1",
+      "type": "cta",
+      "props": {
+        "heading": "Get Access to Our Resources",
+        "body": "Contact us to learn more about our resources and how they can benefit your business.",
+        "action": {
+          "label": "Contact Us",
+          "targetPath": "/contact"
+        }
+      }
+    }
+  ]
+}

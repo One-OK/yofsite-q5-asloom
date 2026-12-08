@@ -1,0 +1,238 @@
+{
+  "schema_version": "contentdoc.v2",
+  "locale": "en-US",
+  "region": null,
+  "brand": {
+    "name": "Asloom",
+    "tagline": null
+  },
+  "site": {
+    "name": "Asloom",
+    "description": "We serve overseas B2B buyers with OEM/ODM manufacturing and low MOQ of 100 pcs per style and color.",
+    "canonicalBase": "https://asloom.com"
+  },
+  "theme": {
+    "primary": "#16324f",
+    "accent": "#c45122",
+    "surface": "#f3f5f8",
+    "text": "#131d29",
+    "muted": "#4b5a6b",
+    "font": "\"Inter\", \"Segoe UI\", system-ui, sans-serif",
+    "fontDisplay": "\"Space Grotesk\", \"Segoe UI\", system-ui, sans-serif",
+    "archetype": "industrial-precision",
+    "heroVariant": "split",
+    "headerVariant": "top-bar",
+    "cornerStyle": "engineered",
+    "surfaceMood": "cool-slate",
+    "featuresLayout": "hairline-grid",
+    "surfacePattern": "arch-grid",
+    "visualSeed": 40218
+  },
+  "images": [
+    {
+      "slot": "/:hero",
+      "prompt": "Asloom factory overview",
+      "alt": "Asloom factory overview",
+      "aspect": "16:9",
+      "url": null
+    },
+    {
+      "slot": "/about:hero",
+      "prompt": "Asloom logo",
+      "alt": "Asloom logo",
+      "aspect": "16:9",
+      "url": null
+    },
+    {
+      "slot": "/about:factory",
+      "prompt": "Factory photos can be provided",
+      "alt": "Factory photos can be provided",
+      "aspect": "16:9",
+      "url": null
+    },
+    {
+      "slot": "/contact:hero",
+      "prompt": "A photo of a person working in a factory",
+      "alt": "A photo of a person working in a factory",
+      "aspect": "16:9",
+      "url": null
+    },
+    {
+      "slot": "/faq:hero",
+      "prompt": "Apparel manufacturing factory",
+      "alt": "Apparel manufacturing factory",
+      "aspect": "16:9",
+      "url": null
+    },
+    {
+      "slot": "/how-it-works:hero",
+      "prompt": "apparel manufacturing factory",
+      "alt": "apparel manufacturing factory",
+      "aspect": "16:9",
+      "url": null
+    },
+    {
+      "slot": "/moq-lead-time:hero",
+      "prompt": "apparel manufacturing factory",
+      "alt": "apparel manufacturing factory",
+      "aspect": "16:9",
+      "url": null
+    },
+    {
+      "slot": "/products:hero",
+      "prompt": "apparel manufacturing",
+      "alt": "apparel manufacturing",
+      "aspect": "16:9",
+      "url": null
+    },
+    {
+      "slot": "/quality:hero",
+      "prompt": "Quality control inspection in a factory",
+      "alt": "Quality control inspection in a factory",
+      "aspect": "16:9",
+      "url": null
+    },
+    {
+      "slot": "/resources:hero",
+      "prompt": "Apparel manufacturing resources",
+      "alt": "Apparel manufacturing resources",
+      "aspect": "16:9",
+      "url": null
+    },
+    {
+      "slot": "/buyer-types:hero",
+      "prompt": "Apparel manufacturing factory",
+      "alt": "Apparel manufacturing factory",
+      "aspect": "16:9",
+      "url": null
+    },
+    {
+      "slot": "/buyer-types/brands:hero",
+      "prompt": "A photo of a person wearing a t-shirt with a brand logo",
+      "alt": "A photo of a person wearing a t-shirt with a brand logo",
+      "aspect": "16:9",
+      "url": null
+    },
+    {
+      "slot": "/buyer-types/team-gym:hero",
+      "prompt": "Team and gym apparel manufacturing",
+      "alt": "Team and gym apparel manufacturing",
+      "aspect": "16:9",
+      "url": null
+    },
+    {
+      "slot": "/buyer-types/uniform-promo:hero",
+      "prompt": "Uniform and promo products",
+      "alt": "Uniform and promo products",
+      "aspect": "16:9",
+      "url": null
+    },
+    {
+      "slot": "/glossary:hero",
+      "prompt": "A picture of a factory producing apparel",
+      "alt": "A picture of a factory producing apparel",
+      "aspect": "16:9",
+      "url": null
+    },
+    {
+      "slot": "/privacy:hero",
+      "prompt": "a lock icon with a background of a cityscape",
+      "alt": "a lock icon with a background of a cityscape",
+      "aspect": "16:9",
+      "url": null
+    },
+    {
+      "slot": "/services:hero",
+      "prompt": "Apparel manufacturing factory",
+      "alt": "Apparel manufacturing factory",
+      "aspect": "16:9",
+      "url": null
+    },
+    {
+      "slot": "/terms:hero",
+      "prompt": "A professional image of a person reading a document",
+      "alt": "A professional image of a person reading a document",
+      "aspect": "16:9",
+      "url": null
+    }
+  ],
+  "navigation": [
+    {
+      "label": "Home",
+      "path": "/"
+    },
+    {
+      "label": "About",
+      "path": "/about"
+    },
+    {
+      "label": "Services",
+      "path": "/services"
+    },
+    {
+      "label": "FAQ",
+      "path": "/faq"
+    },
+    {
+      "label": "MOQ Lead Time",
+      "path": "/moq-lead-time"
+    },
+    {
+      "label": "How It Works",
+      "path": "/how-it-works"
+    },
+    {
+      "label": "Quality",
+      "path": "/quality"
+    },
+    {
+      "label": "Products",
+      "path": "/products"
+    },
+    {
+      "label": "Resources",
+      "path": "/resources"
+    },
+    {
+      "label": "Buyer Types",
+      "path": "/buyer-types"
+    },
+    {
+      "label": "Glossary",
+      "path": "/glossary"
+    },
+    {
+      "label": "Privacy",
+      "path": "/privacy"
+    },
+    {
+      "label": "Terms",
+      "path": "/terms"
+    },
+    {
+      "label": "Brands",
+      "path": "/buyer-types/brands"
+    },
+    {
+      "label": "Team Gym",
+      "path": "/buyer-types/team-gym"
+    },
+    {
+      "label": "Uniform Promo",
+      "path": "/buyer-types/uniform-promo"
+    },
+    {
+      "label": "Contact",
+      "path": "/contact"
+    }
+  ],
+  "site_config_version": 1,
+  "template": {
+    "id": "marketing-v1",
+    "version": "1.1.0"
+  },
+  "content_doc_schema": "contentdoc.v2",
+  "prompt_pack_version": "2026-12.v2.30",
+  "content_dir": "content",
+  "theme_dir": "theme"
+}

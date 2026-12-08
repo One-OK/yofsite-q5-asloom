@@ -1,0 +1,108 @@
+{
+  "path": "/buyer-types",
+  "role": "page",
+  "infoTask": "介绍公司的买家类型，包括brands、team-gym、uniform-promo等，结尾引导联系。",
+  "seo": {
+    "title": "Your Partner in Cut-and-Sew Apparel Manufacturing | Asloom",
+    "description": "Asloom serves overseas B2B buyers with OEM/ODM manufacturing, low MOQ, and fast lead time. Contact us to request a quote.",
+    "canonicalPath": "/buyer-types",
+    "primaryKeyword": "Your Partner in Cut-and-Sew Apparel",
+    "internalLinks": []
+  },
+  "blocks": [
+    {
+      "id": "hero-1",
+      "type": "hero",
+      "props": {
+        "headline": "Your Partner in Cut-and-Sew Apparel Manufacturing",
+        "subhead": "Asloom serves overseas B2B buyers with OEM/ODM manufacturing, low MOQ, and fast lead time.",
+        "primaryCta": {
+          "label": "Contact Us",
+          "targetPath": "/contact"
+        }
+      }
+    },
+    {
+      "id": "features-1",
+      "type": "features",
+      "props": {
+        "heading": "How We Serve Different Buyer Types",
+        "items": [
+          {
+            "title": "Brands",
+            "description": "We offer OEM/ODM manufacturing with low MOQ of 100 pcs per style and colour, suitable for brands looking for customized apparel."
+          },
+          {
+            "title": "Team and Gym",
+            "description": "Our low MOQ and fast lead time make us an ideal partner for team and gym uniform orders."
+          },
+          {
+            "title": "Uniform and Promo",
+            "description": "We provide high-quality uniform and promotional apparel with flexible MOQ and lead time options."
+          }
+        ]
+      }
+    },
+    {
+      "id": "table-1",
+      "type": "table",
+      "props": {
+        "headers": [
+          "Buyer Type",
+          "MOQ",
+          "Lead Time"
+        ],
+        "rows": [
+          [
+            "Brands",
+            "100 pcs per style and colour",
+            "~30 days"
+          ],
+          [
+            "Team and Gym",
+            "100 pcs per style and colour",
+            "~30 days"
+          ],
+          [
+            "Uniform and Promo",
+            "100 pcs per colour",
+            "~30 days"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "faq-1",
+      "type": "faq",
+      "props": {
+        "heading": "Frequently Asked Questions",
+        "items": [
+          {
+            "question": "What is the minimum order quantity for each buyer type?",
+            "answer": "The minimum order quantity for each buyer type is 100 pcs per style and colour for brands and team/gym, and 100 pcs per colour for uniform and promo."
+          },
+          {
+            "question": "What is the lead time for each buyer type?",
+            "answer": "The lead time for each buyer type is approximately 30 days."
+          },
+          {
+            "question": "Can I customize my order?",
+            "answer": "Yes, we offer OEM/ODM manufacturing with flexible customization options."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cta-1",
+      "type": "cta",
+      "props": {
+        "heading": "Get in Touch",
+        "body": "Contact us to learn more about our services and how we can help you with your apparel needs.",
+        "action": {
+          "label": "Contact Us",
+          "targetPath": "/contact"
+        }
+      }
+    }
+  ]
+}

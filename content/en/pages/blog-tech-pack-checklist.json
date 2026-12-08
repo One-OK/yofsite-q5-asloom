@@ -1,0 +1,43 @@
+{
+  "path": "/blog/tech-pack-checklist",
+  "role": "post",
+  "infoTask": "Read: What a tech pack needs before a factory can quote",
+  "seo": {
+    "title": "What a Tech Pack Needs for Accurate Quotations",
+    "description": "Detailed package of information for design specifications, materials, and production requirements Contact us to request a quote.",
+    "canonicalPath": "/blog/tech-pack-checklist",
+    "primaryKeyword": "tech pack checklist",
+    "internalLinks": [],
+    "ogImage": null
+  },
+  "blocks": [
+    {
+      "id": "hero-tech-pack-checklist",
+      "type": "hero",
+      "props": {
+        "headline": "What a tech pack needs before a factory can quote",
+        "subhead": "A tech pack is a detailed package of information that includes design specifications, materials, and production requirements.",
+        "primaryCta": null
+      }
+    },
+    {
+      "id": "summary-tech-pack-checklist",
+      "type": "summary",
+      "props": {
+        "text": "A tech pack is a detailed package of information that includes design specifications, materials, and production requirements."
+      }
+    },
+    {
+      "id": "cta-contact",
+      "type": "cta",
+      "props": {
+        "heading": "Start your order",
+        "body": "Tell us what you need — Asloom will reply with a quote.",
+        "action": {
+          "label": "Contact us",
+          "targetPath": "/contact"
+        }
+      }
+    }
+  ]
+}

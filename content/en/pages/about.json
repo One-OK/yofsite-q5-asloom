@@ -1,0 +1,101 @@
+{
+  "path": "/about",
+  "role": "about",
+  "infoTask": "介绍公司历史、团队和文化，展示公司的价值观和使命，结尾引导联系。",
+  "seo": {
+    "title": "Asloom: Your Partner in Cut-and-Sew Apparel | Asloom",
+    "description": "We serve overseas B2B buyers with OEM/ODM manufacturing and low MOQ of 100 pcs per style and color. Contact us to request a quote.",
+    "canonicalPath": "/about",
+    "primaryKeyword": "Asloom: Your Partner in Cut-and-Sew",
+    "internalLinks": []
+  },
+  "blocks": [
+    {
+      "id": "hero-1",
+      "type": "hero",
+      "props": {
+        "headline": "Asloom: Your Partner in Cut-and-Sew Apparel Manufacturing",
+        "subhead": "We serve overseas B2B buyers with OEM/ODM manufacturing and low MOQ of 100 pcs per style and color.",
+        "primaryCta": {
+          "label": "Learn More",
+          "targetPath": "/contact"
+        }
+      }
+    },
+    {
+      "id": "summary-1",
+      "type": "summary",
+      "props": {
+        "text": "Asloom is a cut-and-sew apparel manufacturer with over 7 years of experience, serving brands, teams, and gyms worldwide."
+      }
+    },
+    {
+      "id": "image-1",
+      "type": "image",
+      "props": {
+        "prompt": "Factory photos can be provided",
+        "alt": "Factory photos can be provided",
+        "aspect": "16:9",
+        "url": null
+      }
+    },
+    {
+      "id": "proof-1",
+      "type": "proof",
+      "props": {
+        "heading": "Our Credentials",
+        "items": [
+          {
+            "label": "Years in Business",
+            "value": "Since 2015",
+            "source": "brief"
+          },
+          {
+            "label": "Team Size",
+            "value": "90 people",
+            "source": "brief"
+          },
+          {
+            "label": "Service Area",
+            "value": "Worldwide",
+            "source": "brief"
+          }
+        ],
+        "note": null
+      }
+    },
+    {
+      "id": "features-1",
+      "type": "features",
+      "props": {
+        "heading": "Why Choose Us?",
+        "items": [
+          {
+            "title": "Low MOQ",
+            "description": "We offer a low minimum order quantity of 100 pcs per style and color."
+          },
+          {
+            "title": "OEM/ODM Manufacturing",
+            "description": "We provide OEM/ODM manufacturing services for brands, teams, and gyms."
+          },
+          {
+            "title": "Fast Sampling Time",
+            "description": "Our sampling time is 7-15 days, and we offer express sampling options."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cta-1",
+      "type": "cta",
+      "props": {
+        "heading": "Get in Touch",
+        "body": "Contact us to learn more about our cut-and-sew apparel manufacturing services.",
+        "action": {
+          "label": "Contact Us",
+          "targetPath": "/contact"
+        }
+      }
+    }
+  ]
+}

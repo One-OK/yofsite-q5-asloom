@@ -1,0 +1,101 @@
+{
+  "path": "/buyer-types/uniform-promo",
+  "role": "page",
+  "infoTask": "本页介绍面向「Uniform and promo」买家的服务与采购场景。",
+  "seo": {
+    "title": "Uniform and Promo Solutions | Asloom",
+    "description": "Asloom provides high-quality cut-and-sew apparel manufacturing services for uniform and promotional products, serving overseas B2B buyers with low MOQ and fast",
+    "canonicalPath": "/buyer-types/uniform-promo",
+    "primaryKeyword": "uniform and promo solutions",
+    "internalLinks": [],
+    "ogImage": null
+  },
+  "blocks": [
+    {
+      "id": "hero-1",
+      "type": "hero",
+      "props": {
+        "headline": "Uniform and Promo Solutions",
+        "subhead": "Asloom provides high-quality cut-and-sew apparel manufacturing services for uniform and promotional products, serving overseas B2B buyers with low MOQ and fast lead times.",
+        "primaryCta": {
+          "label": "Get Started",
+          "targetPath": "/contact"
+        }
+      }
+    },
+    {
+      "id": "features-1",
+      "type": "features",
+      "props": {
+        "heading": "What We Offer",
+        "items": [
+          {
+            "title": "Low MOQ",
+            "description": "100 pcs per style and colour, making it easy for you to test new designs or produce small batches."
+          },
+          {
+            "title": "Fast Lead Times",
+            "description": "Sampling time: 7-15 days, bulk lead time: ~30 days, ensuring you get your products quickly and efficiently."
+          },
+          {
+            "title": "Quality Control",
+            "description": "We conduct rigorous quality control checks to ensure that our products meet your standards, including fabric approval, sample signoff,"
+          }
+        ]
+      }
+    },
+    {
+      "id": "process-1",
+      "type": "process",
+      "props": {
+        "heading": "How We Work",
+        "steps": [
+          {
+            "title": "Quotation and Sampling",
+            "description": "We provide detailed quotations and samples for your review and approval."
+          },
+          {
+            "title": "Production and Quality Control",
+            "description": "We manufacture your products with care and attention to detail, conducting regular quality control checks to ensure they meet your standards."
+          },
+          {
+            "title": "Shipping and Delivery",
+            "description": "We arrange for the shipping of your products, providing you with commercial invoices, packing lists, and courier waybills."
+          }
+        ]
+      }
+    },
+    {
+      "id": "proof-1",
+      "type": "proof",
+      "props": {
+        "heading": "Our Credentials",
+        "items": [
+          {
+            "label": "Years in Business",
+            "value": "Since 2015",
+            "source": "brief"
+          },
+          {
+            "label": "Certifications",
+            "value": "Fabric-level OEKO-TEX, GOTS, and GRS certificates",
+            "source": "brief"
+          }
+        ],
+        "note": null
+      }
+    },
+    {
+      "id": "cta-1",
+      "type": "cta",
+      "props": {
+        "heading": "Get in Touch",
+        "body": "If you have any questions or would like to discuss your uniform and promo needs, please don't hesitate to contact us.",
+        "action": {
+          "label": "Contact Us",
+          "targetPath": "/contact"
+        }
+      }
+    }
+  ]
+}

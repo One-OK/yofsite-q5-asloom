@@ -1,0 +1,100 @@
+{
+  "path": "/buyer-types/brands",
+  "role": "page",
+  "infoTask": "本页介绍面向「Brands」买家的服务与采购场景。",
+  "seo": {
+    "title": "Asloom: Your Partner in Cut-and-Sew Apparel | Asloom",
+    "description": "We provide OEM/ODM manufacturing services with low MOQ and fast lead time, serving brands worldwide. Contact us to request a quote.",
+    "canonicalPath": "/buyer-types/brands",
+    "primaryKeyword": "Asloom: Your Partner in Cut-and-Sew",
+    "internalLinks": []
+  },
+  "blocks": [
+    {
+      "id": "hero-1",
+      "type": "hero",
+      "props": {
+        "headline": "Asloom: Your Partner in Cut-and-Sew Apparel Manufacturing",
+        "subhead": "We provide OEM/ODM manufacturing services with low MOQ and fast lead time, serving brands worldwide.",
+        "primaryCta": {
+          "label": "Get in Touch",
+          "targetPath": "/contact"
+        }
+      }
+    },
+    {
+      "id": "features-1",
+      "type": "features",
+      "props": {
+        "heading": "Why Choose Asloom?",
+        "items": [
+          {
+            "title": "Low MOQ",
+            "description": "We offer a low minimum order quantity of 100 pcs per style and color, making it easy for brands to test new designs."
+          },
+          {
+            "title": "Fast Lead Time",
+            "description": "Our bulk lead time is approximately 30 days, ensuring that brands can get their products to market quickly."
+          },
+          {
+            "title": "Quality Control",
+            "description": "We have a rigorous quality control process in place, including third-party inspection and sample signoff, to ensure that products meet"
+          }
+        ]
+      }
+    },
+    {
+      "id": "process-1",
+      "type": "process",
+      "props": {
+        "heading": "How We Work",
+        "steps": [
+          {
+            "title": "Initial Consultation",
+            "description": "We discuss your design and production requirements to ensure that we can meet your needs."
+          },
+          {
+            "title": "Sampling and Prototyping",
+            "description": "We create samples and prototypes to ensure that the final product meets your expectations."
+          },
+          {
+            "title": "Production and Shipping",
+            "description": "We manufacture and ship your products, ensuring that they arrive on time and in good condition."
+          }
+        ]
+      }
+    },
+    {
+      "id": "proof-1",
+      "type": "proof",
+      "props": {
+        "heading": "Our Credentials",
+        "items": [
+          {
+            "label": "Years in Business",
+            "value": "Since 2015",
+            "source": "brief"
+          },
+          {
+            "label": "Certifications",
+            "value": "Fabric-level OEKO-TEX, GOTS, and GRS certificates",
+            "source": "brief"
+          }
+        ],
+        "note": null
+      }
+    },
+    {
+      "id": "cta-1",
+      "type": "cta",
+      "props": {
+        "heading": "Get Started Today",
+        "body": "Contact us to learn more about our services and how we can help you achieve your apparel manufacturing goals.",
+        "action": {
+          "label": "Contact Us",
+          "targetPath": "/contact"
+        }
+      }
+    }
+  ]
+}

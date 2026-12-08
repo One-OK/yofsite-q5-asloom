@@ -1,0 +1,109 @@
+{
+  "path": "/buyer-types",
+  "role": "page",
+  "infoTask": "介绍公司的买家类型，包括品牌、团队和促销等，结尾引导联系或服务页面。",
+  "seo": {
+    "title": "Buyer Types: Your Reliable Cut-and-Sew Apparel Manufacturer",
+    "description": "Asloom serves overseas B2B buyers with OEM/ODM manufacturing and low MOQ of 100 pcs per style and color. Contact us to request a quote.",
+    "canonicalPath": "/buyer-types",
+    "primaryKeyword": "Buyer Types",
+    "internalLinks": [],
+    "ogImage": null
+  },
+  "blocks": [
+    {
+      "id": "hero-1",
+      "type": "hero",
+      "props": {
+        "headline": "Buyer Types: Your Reliable Cut-and-Sew Apparel Manufacturer",
+        "subhead": "We serve overseas B2B buyers with OEM/ODM manufacturing and low MOQ of 100 pcs per style and color.",
+        "primaryCta": {
+          "label": "Get in Touch",
+          "targetPath": "/contact"
+        }
+      }
+    },
+    {
+      "id": "features-1",
+      "type": "features",
+      "props": {
+        "heading": "How we support different buyer types",
+        "items": [
+          {
+            "title": "Brands",
+            "description": "We offer customized apparel solutions with low MOQ and fast lead time, ideal for brands looking for reliable manufacturing partners."
+          },
+          {
+            "title": "Team and Gym",
+            "description": "Our OEM/ODM services cater to team and gym uniform needs, providing high-quality apparel with flexible MOQ and lead time options."
+          },
+          {
+            "title": "Uniform and Promo",
+            "description": "We provide customized uniform and promotional apparel solutions, leveraging our expertise in cut-and-sew manufacturing to meet specific"
+          }
+        ]
+      }
+    },
+    {
+      "id": "table-1",
+      "type": "table",
+      "props": {
+        "headers": [
+          "Buyer Type",
+          "MOQ",
+          "Lead Time"
+        ],
+        "rows": [
+          [
+            "Brands",
+            "100 pcs per style and color",
+            "~30 days"
+          ],
+          [
+            "Team and Gym",
+            "100 pcs per style and color",
+            "~30 days"
+          ],
+          [
+            "Uniform and Promo",
+            "100 pcs per style and color",
+            "~30 days"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "faq-1",
+      "type": "faq",
+      "props": {
+        "heading": "Frequently Asked Questions",
+        "items": [
+          {
+            "question": "What is the minimum order quantity (MOQ) for each buyer type?",
+            "answer": "The MOQ for each buyer type is 100 pcs per style and color."
+          },
+          {
+            "question": "What is the lead time for each buyer type?",
+            "answer": "The lead time for each buyer type is approximately 30 days."
+          },
+          {
+            "question": "Can I customize my apparel with my own design?",
+            "answer": "Yes, we offer OEM/ODM services that allow you to customize your apparel with your own design."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cta-1",
+      "type": "cta",
+      "props": {
+        "heading": "Get in Touch with Asloom",
+        "body": "Contact us to learn more about our cut-and-sew apparel manufacturing services and how we can support your business needs.",
+        "action": {
+          "label": "Contact Us",
+          "targetPath": "/contact"
+        }
+      }
+    }
+  ]
+}

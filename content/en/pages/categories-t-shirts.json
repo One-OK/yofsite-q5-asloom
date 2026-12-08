@@ -1,0 +1,50 @@
+{
+  "path": "/categories/t-shirts",
+  "role": "category",
+  "collection": "products",
+  "filter": {
+    "category": "T-Shirts"
+  },
+  "infoTask": "Browse T-Shirts styles and pick one to enquire about.",
+  "seo": {
+    "title": "Custom T-Shirts Manufacturer | Asloom",
+    "description": "57 T-Shirts products from Asloom. Browse the range and send your specifications for a quote. Send your specifications or a reference sample for a quote.",
+    "canonicalPath": "/categories/t-shirts",
+    "primaryKeyword": "T-Shirts",
+    "internalLinks": [],
+    "ogImage": null
+  },
+  "blocks": [
+    {
+      "id": "hero-t-shirts",
+      "type": "hero",
+      "props": {
+        "headline": "T-Shirts",
+        "subhead": "57 T-Shirts products from Asloom. Browse the range and send your specifications for a quote. Send your specifications or a reference sample for a quote.",
+        "primaryCta": null
+      }
+    },
+    {
+      "id": "list-t-shirts",
+      "type": "collection",
+      "props": {
+        "collection": "products",
+        "filter": {
+          "category": "T-Shirts"
+        }
+      }
+    },
+    {
+      "id": "cta-contact",
+      "type": "cta",
+      "props": {
+        "heading": "Start your order",
+        "body": "Tell us what you need — Asloom will reply with a quote.",
+        "action": {
+          "label": "Contact us",
+          "targetPath": "/contact"
+        }
+      }
+    }
+  ]
+}

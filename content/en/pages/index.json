@@ -1,0 +1,121 @@
+{
+  "path": "/",
+  "role": "home",
+  "infoTask": "首屏说明你是谁、做什么、给谁、凭什么信他，结尾引导联系；覆盖四个模块区：凭什么信他、产品展示、怎么下单/询盘；产品展示必须是独立的 collection 区块（collection 写 products，limit 写 数个），用事实表产品，不能只靠其它模块里的一两个品类数字凑数；信任点的组合方式由生成时决定。",
+  "seo": {
+    "title": "Asloom - Your Reliable Cut-and-Sew Apparel Manufacturer",
+    "description": "Asloom provides OEM/ODM manufacturing services with low MOQ of 100 pcs per style and color, serving overseas B2B buyers.",
+    "canonicalPath": "/",
+    "primaryKeyword": "Cut-and-Sew Apparel Manufacturer",
+    "internalLinks": [],
+    "ogImage": null
+  },
+  "blocks": [
+    {
+      "id": "hero-1",
+      "type": "hero",
+      "props": {
+        "headline": "Asloom - Your Reliable Cut-and-Sew Apparel Manufacturer",
+        "subhead": "We serve overseas B2B buyers with OEM/ODM manufacturing and low MOQ of 100 pcs per style and color.",
+        "primaryCta": {
+          "label": "Get in Touch",
+          "targetPath": "/contact"
+        }
+      }
+    },
+    {
+      "id": "summary-1",
+      "type": "summary",
+      "props": {
+        "text": "Asloom is a cut-and-sew apparel manufacturer with 8+ years of experience, serving brands, teams, gyms, and uniform/promo buyers worldwide."
+      }
+    },
+    {
+      "id": "collection-1",
+      "type": "collection",
+      "props": {
+        "collection": "products",
+        "limit": 6
+      }
+    },
+    {
+      "id": "process-1",
+      "type": "process",
+      "props": {
+        "heading": "How We Work",
+        "steps": [
+          {
+            "title": "Sampling",
+            "description": "We provide samples within 7-15 days."
+          },
+          {
+            "title": "Bulk Production",
+            "description": "We deliver bulk orders within ~30 days."
+          },
+          {
+            "title": "Quality Control",
+            "description": "We conduct thorough quality control before dispatch."
+          }
+        ]
+      }
+    },
+    {
+      "id": "proof-1",
+      "type": "proof",
+      "props": {
+        "heading": "Why Choose Us",
+        "items": [
+          {
+            "label": "Years in Business",
+            "value": "Since 2015",
+            "source": "brief"
+          },
+          {
+            "label": "Partner Factory Experience",
+            "value": "Over 20 years",
+            "source": "brief"
+          },
+          {
+            "label": "Team Size",
+            "value": "90 people",
+            "source": "brief"
+          }
+        ],
+        "note": null
+      }
+    },
+    {
+      "id": "faq-1",
+      "type": "faq",
+      "props": {
+        "heading": "Frequently Asked Questions",
+        "items": [
+          {
+            "question": "What is your MOQ?",
+            "answer": "Our MOQ is 100 pcs per style and color."
+          },
+          {
+            "question": "What is your lead time for bulk production?",
+            "answer": "Our lead time for bulk production is ~30 days."
+          },
+          {
+            "question": "Do you accept third-party inspection?",
+            "answer": "Yes, we accept third-party inspection."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cta-1",
+      "type": "cta",
+      "props": {
+        "heading": "Get in Touch",
+        "body": "Contact us to learn more about our services and how we can help you.",
+        "action": {
+          "label": "Contact Us",
+          "targetPath": "/contact"
+        }
+      }
+    }
+  ]
+}

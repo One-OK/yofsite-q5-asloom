@@ -1,0 +1,80 @@
+{
+  "path": "/buyer-types/team-gym",
+  "role": "page",
+  "infoTask": "本页介绍面向「Team and gym」买家的服务与采购场景。",
+  "seo": {
+    "title": "Your Partner for Team and Gym Apparel",
+    "description": "Asloom provides high-quality, custom-made apparel for teams and gyms worldwide. Tell us what you need and we will reply with a quote.",
+    "canonicalPath": "/buyer-types/team-gym",
+    "primaryKeyword": "Team and Gym",
+    "internalLinks": [],
+    "ogImage": null
+  },
+  "blocks": [
+    {
+      "id": "hero-1",
+      "type": "hero",
+      "props": {
+        "headline": "Your Partner for Team and Gym Apparel",
+        "subhead": "Asloom provides high-quality, custom-made apparel for teams and gyms worldwide.",
+        "primaryCta": {
+          "label": "Get in Touch",
+          "targetPath": "/contact"
+        }
+      }
+    },
+    {
+      "id": "process-1",
+      "type": "process",
+      "props": {
+        "heading": "How We Work with Team and Gym Buyers",
+        "steps": [
+          {
+            "title": "Initial Consultation",
+            "description": "We discuss your design requirements and provide a quote."
+          },
+          {
+            "title": "Sample Production",
+            "description": "We produce a sample for your approval, with a lead time of 7-15 days."
+          },
+          {
+            "title": "Bulk Production",
+            "description": "We start bulk production after receiving your approval, with a lead time of approximately 30 days."
+          }
+        ]
+      }
+    },
+    {
+      "id": "proof-1",
+      "type": "proof",
+      "props": {
+        "heading": "Why Choose Asloom for Your Team and Gym Apparel",
+        "items": [
+          {
+            "label": "Years in Business",
+            "value": "Since 2015",
+            "source": "brief"
+          },
+          {
+            "label": "MOQ",
+            "value": "100 pcs per style and colour",
+            "source": "brief"
+          }
+        ],
+        "note": null
+      }
+    },
+    {
+      "id": "cta-1",
+      "type": "cta",
+      "props": {
+        "heading": "Get Started with Your Team and Gym Apparel",
+        "body": "Contact us to discuss your custom apparel needs and receive a quote.",
+        "action": {
+          "label": "Contact Us",
+          "targetPath": "/contact"
+        }
+      }
+    }
+  ]
+}

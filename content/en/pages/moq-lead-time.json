@@ -1,0 +1,111 @@
+{
+  "path": "/moq-lead-time",
+  "role": "page",
+  "infoTask": "介绍MOQ和交期的详细信息，包括计算方式和影响因素，结尾引导联系或服务页面。",
+  "seo": {
+    "title": "Low MOQ and Fast Lead Time | Asloom",
+    "description": "Asloom offers 100 pcs per style and color with a lead time of ~30 days, serving overseas B2B buyers with OEM/ODM manufacturing.",
+    "canonicalPath": "/moq-lead-time",
+    "primaryKeyword": "MOQ and Lead Time",
+    "internalLinks": [],
+    "ogImage": null
+  },
+  "blocks": [
+    {
+      "id": "hero-1",
+      "type": "hero",
+      "props": {
+        "headline": "Low MOQ and Fast Lead Time",
+        "subhead": "Asloom offers 100 pcs per style and colour with a lead time of ~30 days, serving overseas B2B buyers with OEM/ODM manufacturing.",
+        "primaryCta": {
+          "label": "Contact Us",
+          "targetPath": "/contact"
+        }
+      }
+    },
+    {
+      "id": "table-1",
+      "type": "table",
+      "props": {
+        "headers": [
+          "Product",
+          "MOQ",
+          "Lead Time"
+        ],
+        "rows": [
+          [
+            "Full Custom",
+            "100 pcs per style and colour",
+            "~30 days"
+          ],
+          [
+            "Semi Custom",
+            "100 pcs per order",
+            "~30 days"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "process-1",
+      "type": "process",
+      "props": {
+        "heading": "How We Work",
+        "steps": [
+          {
+            "title": "Sample Confirmation",
+            "description": "Buyer email approval before bulk cutting"
+          },
+          {
+            "title": "Bulk Production",
+            "description": "Production starts after sample confirmation"
+          },
+          {
+            "title": "Dispatch",
+            "description": "Front, back, workmanship, trims, hangtags, packed and boxed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "text-1",
+      "type": "text",
+      "props": {
+        "text": "We also offer express sampling in 3-5 days with a +50% sample fee."
+      }
+    },
+    {
+      "id": "faq-1",
+      "type": "faq",
+      "props": {
+        "heading": "Frequently Asked Questions",
+        "items": [
+          {
+            "question": "What is the minimum order quantity?",
+            "answer": "Our MOQ is 100 pcs per style and colour."
+          },
+          {
+            "question": "How long does it take to produce an order?",
+            "answer": "Our lead time is ~30 days."
+          },
+          {
+            "question": "Can I get a sample before placing an order?",
+            "answer": "Yes, we offer sampling with a fee of $70-300 per style."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cta-1",
+      "type": "cta",
+      "props": {
+        "heading": "Get a Quote",
+        "body": "Contact us with your product requirements and we'll get back to you with a quote.",
+        "action": {
+          "label": "Contact Us",
+          "targetPath": "/contact"
+        }
+      }
+    }
+  ]
+}

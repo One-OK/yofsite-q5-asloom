@@ -1,0 +1,36 @@
+{
+  "path": "/products/k3967jh",
+  "role": "product",
+  "collection": "products",
+  "itemKey": "k3967jh",
+  "infoTask": "Read the Pants Manufacturer — Style K3967JH specification and send an enquiry.",
+  "seo": {
+    "title": "Pants Manufacturer — Style K3967JH | Asloom",
+    "description": "Style K3967JH in the Pants programme. OEM/ODM — cut and sewn to your specification. Send your specifications or a reference sample for a quote.",
+    "canonicalPath": "/products/k3967jh",
+    "primaryKeyword": "Pants Manufacturer — Style K3967JH",
+    "internalLinks": [],
+    "ogImage": null
+  },
+  "blocks": [
+    {
+      "id": "detail-k3967jh",
+      "type": "product-detail",
+      "props": {
+        "itemKey": "k3967jh"
+      }
+    },
+    {
+      "id": "cta-contact",
+      "type": "cta",
+      "props": {
+        "heading": "Start your order",
+        "body": "Tell us what you need — Asloom will reply with a quote.",
+        "action": {
+          "label": "Contact us",
+          "targetPath": "/contact"
+        }
+      }
+    }
+  ]
+}

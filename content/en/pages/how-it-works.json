@@ -1,0 +1,102 @@
+{
+  "path": "/how-it-works",
+  "role": "page",
+  "infoTask": "介绍公司的工作流程，包括设计、生产和质检等阶段，结尾引导联系或服务页面。",
+  "seo": {
+    "title": "How It Works: Your Reliable Cut-and-Sew Apparel Manufacturer",
+    "description": "Asloom provides OEM/ODM manufacturing services to overseas B2B buyers, with low MOQ of 100 pcs per style and color. Contact us to request a quote.",
+    "canonicalPath": "/how-it-works",
+    "primaryKeyword": "How It Works",
+    "internalLinks": [],
+    "ogImage": null
+  },
+  "blocks": [
+    {
+      "id": "hero-1",
+      "type": "hero",
+      "props": {
+        "headline": "How It Works: Your Reliable Cut-and-Sew Apparel Manufacturer",
+        "subhead": "Asloom provides OEM/ODM manufacturing services to overseas B2B buyers, with low MOQ of 100 pcs per style and colour.",
+        "primaryCta": {
+          "label": "Get Started",
+          "targetPath": "/contact"
+        }
+      }
+    },
+    {
+      "id": "process-1",
+      "type": "process",
+      "props": {
+        "heading": "How We Work",
+        "steps": [
+          {
+            "title": "Design and Sampling",
+            "description": "We provide sampling services, with a sampling time of 7-15 days. Buyer email approval is required before bulk cutting."
+          },
+          {
+            "title": "Production",
+            "description": "We have a bulk lead time of approximately 30 days. We provide dispatch photos, including front, back, workmanship, trims, hangtags, packed and boxed."
+          },
+          {
+            "title": "Quality Control and Shipping",
+            "description": "We accept third-party inspection and provide shipping documents, including commercial invoice, packing list, and courier waybill."
+          }
+        ]
+      }
+    },
+    {
+      "id": "features-1",
+      "type": "features",
+      "props": {
+        "heading": "What We Offer",
+        "items": [
+          {
+            "title": "Low MOQ",
+            "description": "We have a low MOQ of 100 pcs per style and colour, making it easy for you to start your business."
+          },
+          {
+            "title": "Flexible Payment Options",
+            "description": "We accept various payment methods, including Wise, PayPal, Alipay, bank transfer, and Ali Trade Assurance."
+          },
+          {
+            "title": "Quality Assurance",
+            "description": "We have a team of 90 people and partner with a factory that has over 20 years of experience, ensuring high-quality products."
+          }
+        ]
+      }
+    },
+    {
+      "id": "faq-1",
+      "type": "faq",
+      "props": {
+        "heading": "Frequently Asked Questions",
+        "items": [
+          {
+            "question": "What is the sampling time?",
+            "answer": "Our sampling time is 7-15 days."
+          },
+          {
+            "question": "What is the bulk lead time?",
+            "answer": "Our bulk lead time is approximately 30 days."
+          },
+          {
+            "question": "Do you accept third-party inspection?",
+            "answer": "Yes, we accept third-party inspection and provide shipping documents."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cta-1",
+      "type": "cta",
+      "props": {
+        "heading": "Get Started Today",
+        "body": "Contact us to learn more about our services and how we can help you with your apparel manufacturing needs.",
+        "action": {
+          "label": "Contact Us",
+          "targetPath": "/contact"
+        }
+      }
+    }
+  ]
+}

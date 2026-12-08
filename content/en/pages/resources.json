@@ -1,0 +1,68 @@
+{
+  "path": "/resources",
+  "role": "page",
+  "infoTask": "提供资源下载，包括产品手册、技术文档等，结尾引导联系或服务页面。",
+  "seo": {
+    "title": "Cut-and-Sew Apparel Manufacturer Resources",
+    "description": "Download product manuals, technical documents, and more to help you make informed decisions. Contact us to request a quote.",
+    "canonicalPath": "/resources",
+    "primaryKeyword": "Resources",
+    "internalLinks": [],
+    "ogImage": null
+  },
+  "blocks": [
+    {
+      "id": "hero-1",
+      "type": "hero",
+      "props": {
+        "headline": "Cut-and-Sew Apparel Manufacturer Resources",
+        "subhead": "Download product manuals, technical documents, and more to help you make informed decisions.",
+        "primaryCta": {
+          "label": "Get in Touch",
+          "targetPath": "/contact"
+        }
+      }
+    },
+    {
+      "id": "features-1",
+      "type": "features",
+      "props": {
+        "heading": "What Resources Do We Offer?",
+        "items": [
+          {
+            "title": "Product Manuals",
+            "description": "Detailed guides for our products, including specifications and care instructions."
+          },
+          {
+            "title": "Technical Documents",
+            "description": "In-depth information on our manufacturing processes, materials, and quality control measures."
+          },
+          {
+            "title": "Certification Documents",
+            "description": "Copies of our certifications, such as OEKO-TEX and GOTS, for your reference."
+          }
+        ]
+      }
+    },
+    {
+      "id": "collection-1",
+      "type": "collection",
+      "props": {
+        "collection": "posts",
+        "limit": 6
+      }
+    },
+    {
+      "id": "cta-1",
+      "type": "cta",
+      "props": {
+        "heading": "Need More Information?",
+        "body": "If you can't find what you're looking for, please don't hesitate to contact us. We're here to help.",
+        "action": {
+          "label": "Contact Us",
+          "targetPath": "/contact"
+        }
+      }
+    }
+  ]
+}

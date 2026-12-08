@@ -1,0 +1,36 @@
+{
+  "path": "/products/d06-1",
+  "role": "product",
+  "collection": "products",
+  "itemKey": "d06-1",
+  "infoTask": "Read the Hoodie Manufacturer — Style D06-1 specification and send an enquiry.",
+  "seo": {
+    "title": "Hoodie Manufacturer — Style D06-1 | Asloom",
+    "description": "Style D06-1 in the Hoodies programme. OEM/ODM — cut and sewn to your specification. Send your specifications or a reference sample for a quote.",
+    "canonicalPath": "/products/d06-1",
+    "primaryKeyword": "Hoodie Manufacturer — Style D06-1",
+    "internalLinks": [],
+    "ogImage": null
+  },
+  "blocks": [
+    {
+      "id": "detail-d06-1",
+      "type": "product-detail",
+      "props": {
+        "itemKey": "d06-1"
+      }
+    },
+    {
+      "id": "cta-contact",
+      "type": "cta",
+      "props": {
+        "heading": "Start your order",
+        "body": "Tell us what you need — Asloom will reply with a quote.",
+        "action": {
+          "label": "Contact us",
+          "targetPath": "/contact"
+        }
+      }
+    }
+  ]
+}

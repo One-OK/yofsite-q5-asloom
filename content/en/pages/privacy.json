@@ -1,0 +1,46 @@
+{
+  "path": "/privacy",
+  "role": "page",
+  "infoTask": "介绍公司的隐私政策，包括数据收集和使用等，结尾引导联系或服务页面。",
+  "seo": {
+    "title": "Asloom Privacy Policy | Asloom",
+    "description": "Asloom is committed to protecting your personal data and ensuring transparency in our data collection and usage practices.",
+    "canonicalPath": "/privacy",
+    "primaryKeyword": "Privacy Policy",
+    "internalLinks": [],
+    "ogImage": null
+  },
+  "blocks": [
+    {
+      "id": "hero-1",
+      "type": "hero",
+      "props": {
+        "headline": "Asloom Privacy Policy",
+        "subhead": "We are committed to protecting your personal data and ensuring transparency in our data collection and usage practices.",
+        "primaryCta": {
+          "label": "Contact Us",
+          "targetPath": "/contact"
+        }
+      }
+    },
+    {
+      "id": "text-1",
+      "type": "text",
+      "props": {
+        "text": "At Asloom, we value your trust and are dedicated to maintaining the confidentiality and security of your personal information. This privacy policy outlines our data collection, usage, and protection practices, and we encourage you to review it carefully."
+      }
+    },
+    {
+      "id": "cta-1",
+      "type": "cta",
+      "props": {
+        "heading": "Get in Touch with Us",
+        "body": "If you have any questions or concerns about our privacy policy, please don't hesitate to contact us.",
+        "action": {
+          "label": "Contact Us",
+          "targetPath": "/contact"
+        }
+      }
+    }
+  ]
+}

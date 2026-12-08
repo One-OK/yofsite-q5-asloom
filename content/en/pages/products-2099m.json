@@ -1,0 +1,36 @@
+{
+  "path": "/products/2099m",
+  "role": "product",
+  "collection": "products",
+  "itemKey": "2099m",
+  "infoTask": "Read the Polo Shirt Manufacturer — Style 2099M specification and send an enquiry.",
+  "seo": {
+    "title": "Polo Shirt Manufacturer — Style 2099M | Asloom",
+    "description": "Style 2099M in the Polos programme. OEM/ODM — cut and sewn to your specification. Send your specifications or a reference sample for a quote.",
+    "canonicalPath": "/products/2099m",
+    "primaryKeyword": "Polo Shirt Manufacturer — Style 2099M",
+    "internalLinks": [],
+    "ogImage": null
+  },
+  "blocks": [
+    {
+      "id": "detail-2099m",
+      "type": "product-detail",
+      "props": {
+        "itemKey": "2099m"
+      }
+    },
+    {
+      "id": "cta-contact",
+      "type": "cta",
+      "props": {
+        "heading": "Start your order",
+        "body": "Tell us what you need — Asloom will reply with a quote.",
+        "action": {
+          "label": "Contact us",
+          "targetPath": "/contact"
+        }
+      }
+    }
+  ]
+}

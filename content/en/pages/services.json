@@ -1,0 +1,108 @@
+{
+  "path": "/services",
+  "role": "services",
+  "infoTask": "展示公司的服务和产品，包括OEM/ODM制造、低MOQ等优势，结尾引导联系或询盘。",
+  "seo": {
+    "title": "Services: Your Reliable Cut-and-Sew Apparel Manufacturer",
+    "description": "Asloom provides OEM/ODM manufacturing services with low MOQ of 100 pcs per style and color, serving overseas B2B buyers.",
+    "canonicalPath": "/services",
+    "primaryKeyword": "Services",
+    "internalLinks": [],
+    "ogImage": null
+  },
+  "blocks": [
+    {
+      "id": "hero-1",
+      "type": "hero",
+      "props": {
+        "headline": "Services: Your Reliable Cut-and-Sew Apparel Manufacturer",
+        "subhead": "Asloom provides OEM/ODM manufacturing services with low MOQ of 100 pcs per style and colour, serving overseas B2B buyers.",
+        "primaryCta": {
+          "label": "Get in Touch",
+          "targetPath": "/contact"
+        }
+      }
+    },
+    {
+      "id": "summary-1",
+      "type": "summary",
+      "props": {
+        "text": "Asloom offers cut-and-sew apparel manufacturing services with a focus on quality, reliability, and customer satisfaction."
+      }
+    },
+    {
+      "id": "features-1",
+      "type": "features",
+      "props": {
+        "heading": "What We Offer",
+        "items": [
+          {
+            "title": "Low MOQ",
+            "description": "We offer a low minimum order quantity of 100 pcs per style and colour, making it easier for you to start your business."
+          },
+          {
+            "title": "OEM/ODM Manufacturing",
+            "description": "We provide OEM/ODM manufacturing services, allowing you to create your own custom apparel products."
+          },
+          {
+            "title": "Quality Control",
+            "description": "We have a strict quality control process in place to ensure that all products meet our high standards."
+          }
+        ]
+      }
+    },
+    {
+      "id": "process-1",
+      "type": "process",
+      "props": {
+        "heading": "How We Work",
+        "steps": [
+          {
+            "title": "Design and Sampling",
+            "description": "We work with you to create a custom design and provide samples for approval."
+          },
+          {
+            "title": "Production",
+            "description": "Once the design is approved, we begin production, ensuring that all products meet our high standards."
+          },
+          {
+            "title": "Quality Control and Shipping",
+            "description": "We conduct a thorough quality control check before shipping the products to you."
+          }
+        ]
+      }
+    },
+    {
+      "id": "proof-1",
+      "type": "proof",
+      "props": {
+        "heading": "Our Credentials",
+        "items": [
+          {
+            "label": "Years in Business",
+            "value": "Since 2015",
+            "source": "brief"
+          },
+          {
+            "label": "Certifications",
+            "value": "Fabric-level OEKO-TEX, GOTS, and GRS certificates",
+            "source": "brief"
+          }
+        ],
+        "note": null
+      }
+    },
+    {
+      "id": "cta-1",
+      "type": "cta",
+      "props": {
+        "heading": "Get in Touch with Us",
+        "body": "If you're interested in learning more about our services or would like to request a quote, please don't hesitate to contact us.",
+        "action": {
+          "label": "Contact Us",
+          "targetPath": "/contact"
+        }
+      }
+    }
+  ]
+}

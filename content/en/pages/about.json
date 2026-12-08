@@ -1,0 +1,102 @@
+{
+  "path": "/about",
+  "role": "about",
+  "infoTask": "介绍公司历史、使命和价值观，展现公司文化和团队精神，结尾引导联系或服务页面。",
+  "seo": {
+    "title": "Asloom: Your Reliable Cut-and-Sew Apparel Manufacturer",
+    "description": "Asloom has been in business since 2015, providing high-quality OEM/ODM manufacturing services to overseas B2B buyers. Contact us to request a quote.",
+    "canonicalPath": "/about",
+    "primaryKeyword": "About Asloom",
+    "internalLinks": [],
+    "ogImage": null
+  },
+  "blocks": [
+    {
+      "id": "hero-1",
+      "type": "hero",
+      "props": {
+        "headline": "Asloom: Your Reliable Cut-and-Sew Apparel Manufacturer",
+        "subhead": "We provide high-quality OEM/ODM manufacturing services to overseas B2B buyers, with low MOQ of 100 pcs per style and colour.",
+        "primaryCta": {
+          "label": "Learn More",
+          "targetPath": "/services"
+        }
+      }
+    },
+    {
+      "id": "summary-1",
+      "type": "summary",
+      "props": {
+        "text": "Asloom has been in business since 2015, serving worldwide with a team of 90 people. We specialize in cut-and-sew apparel manufacturing, offering low MOQ and flexible production options."
+      }
+    },
+    {
+      "id": "image-1",
+      "type": "image",
+      "props": {
+        "prompt": "Factory photos can be provided",
+        "alt": "Factory photos can be provided",
+        "aspect": "16:9",
+        "url": null
+      }
+    },
+    {
+      "id": "proof-1",
+      "type": "proof",
+      "props": {
+        "heading": "Our Credentials",
+        "items": [
+          {
+            "label": "Years in Business",
+            "value": "Since 2015",
+            "source": "brief"
+          },
+          {
+            "label": "Team Size",
+            "value": "90 people",
+            "source": "brief"
+          },
+          {
+            "label": "Service Area",
+            "value": "Worldwide",
+            "source": "brief"
+          }
+        ],
+        "note": null
+      }
+    },
+    {
+      "id": "features-1",
+      "type": "features",
+      "props": {
+        "heading": "Why Choose Us?",
+        "items": [
+          {
+            "title": "Low MOQ",
+            "description": "We offer a low MOQ of 100 pcs per style and colour, making it easier for you to start your business."
+          },
+          {
+            "title": "Flexible Production",
+            "description": "We provide flexible production options, including OEM/ODM manufacturing, to meet your specific needs."
+          },
+          {
+            "title": "High-Quality Products",
+            "description": "We specialize in cut-and-sew apparel manufacturing, ensuring high-quality products that meet your standards."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cta-1",
+      "type": "cta",
+      "props": {
+        "heading": "Get Started with Asloom",
+        "body": "Contact us to learn more about our services and how we can help you achieve your business goals.",
+        "action": {
+          "label": "Contact Us",
+          "targetPath": "/contact"
+        }
+      }
+    }
+  ]
+}

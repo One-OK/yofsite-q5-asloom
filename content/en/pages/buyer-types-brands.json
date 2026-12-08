@@ -1,0 +1,80 @@
+{
+  "path": "/buyer-types/brands",
+  "role": "page",
+  "infoTask": "本页介绍面向「Brands」买家的服务与采购场景。",
+  "seo": {
+    "title": "Brands Asloom: Your Reliable Cut-and-Sew Apparel",
+    "description": "Asloom provides OEM/ODM manufacturing services to brands worldwide with low MOQ of 100 pcs per style and color. Contact us to request a quote.",
+    "canonicalPath": "/buyer-types/brands",
+    "primaryKeyword": "Brands",
+    "internalLinks": [],
+    "ogImage": null
+  },
+  "blocks": [
+    {
+      "id": "hero-1",
+      "type": "hero",
+      "props": {
+        "headline": "Brands Asloom: Your Reliable Cut-and-Sew Apparel Manufacturer",
+        "subhead": "We provide OEM/ODM manufacturing services to brands worldwide with low MOQ of 100 pcs per style and colour.",
+        "primaryCta": {
+          "label": "Get in Touch",
+          "targetPath": "/contact"
+        }
+      }
+    },
+    {
+      "id": "features-1",
+      "type": "features",
+      "props": {
+        "heading": "What We Offer to Brands",
+        "items": [
+          {
+            "title": "Low MOQ",
+            "description": "We offer a low minimum order quantity of 100 pcs per style and colour, making it easier for brands to test new products or replenish stock."
+          },
+          {
+            "title": "Fast Lead Time",
+            "description": "Our bulk lead time is approximately 30 days, ensuring that brands can get their products to market quickly."
+          },
+          {
+            "title": "Quality Assurance",
+            "description": "We have a robust quality control process in place, including third-party inspection and testing, to ensure that our products meet"
+          }
+        ]
+      }
+    },
+    {
+      "id": "proof-1",
+      "type": "proof",
+      "props": {
+        "heading": "Our Credentials",
+        "items": [
+          {
+            "label": "Years in Business",
+            "value": "Since 2015",
+            "source": "brief"
+          },
+          {
+            "label": "Certifications",
+            "value": "Fabric-level OEKO-TEX, GOTS and GRS certificates",
+            "source": "brief"
+          }
+        ],
+        "note": null
+      }
+    },
+    {
+      "id": "cta-1",
+      "type": "cta",
+      "props": {
+        "heading": "Get Started with Asloom",
+        "body": "Contact us today to learn more about our OEM/ODM manufacturing services and how we can help your brand succeed.",
+        "action": {
+          "label": "Contact Us",
+          "targetPath": "/contact"
+        }
+      }
+    }
+  ]
+}

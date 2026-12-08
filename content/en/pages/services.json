@@ -1,0 +1,101 @@
+{
+  "path": "/services",
+  "role": "services",
+  "infoTask": "介绍公司的服务，包括OEM/ODM制造、低MOQ、快速交货等，结尾引导联系。",
+  "seo": {
+    "title": "Cut-and-Sew Apparel Manufacturer",
+    "description": "Asloom provides OEM/ODM manufacturing services with low MOQ and fast lead time, serving overseas B2B buyers. Contact us to request a quote.",
+    "canonicalPath": "/services",
+    "primaryKeyword": "services",
+    "internalLinks": [],
+    "ogImage": null
+  },
+  "blocks": [
+    {
+      "id": "hero-1",
+      "type": "hero",
+      "props": {
+        "headline": "Cut-and-Sew Apparel Manufacturer",
+        "subhead": "Asloom provides OEM/ODM manufacturing services with low MOQ and fast lead time, serving overseas B2B buyers.",
+        "primaryCta": {
+          "label": "Contact Us",
+          "targetPath": "/contact"
+        }
+      }
+    },
+    {
+      "id": "features-1",
+      "type": "features",
+      "props": {
+        "heading": "What We Offer",
+        "items": [
+          {
+            "title": "Low MOQ",
+            "description": "We offer a low minimum order quantity of 100 pieces per style and color, making it easier for you to start your business."
+          },
+          {
+            "title": "Fast Lead Time",
+            "description": "Our bulk lead time is approximately 30 days, and we also offer express sampling within 3-5 days."
+          },
+          {
+            "title": "Quality Control",
+            "description": "We have a strict quality control process in place, including third-party inspection and dispatch photos."
+          }
+        ]
+      }
+    },
+    {
+      "id": "process-1",
+      "type": "process",
+      "props": {
+        "heading": "How We Work",
+        "steps": [
+          {
+            "title": "Sampling",
+            "description": "We provide samples within 7-15 days, and you can approve or request revisions via email."
+          },
+          {
+            "title": "Bulk Production",
+            "description": "After sample approval, we start bulk production, and you can track the progress through our dispatch photos."
+          },
+          {
+            "title": "Shipping",
+            "description": "We provide commercial invoices, packing lists, and courier waybills, and you can choose your preferred shipping method."
+          }
+        ]
+      }
+    },
+    {
+      "id": "proof-1",
+      "type": "proof",
+      "props": {
+        "heading": "Our Credentials",
+        "items": [
+          {
+            "label": "Years in Business",
+            "value": "Since 2015",
+            "source": "brief"
+          },
+          {
+            "label": "Certifications",
+            "value": "Fabric-level OEKO-TEX, GOTS, and GRS certificates",
+            "source": "brief"
+          }
+        ],
+        "note": null
+      }
+    },
+    {
+      "id": "cta-1",
+      "type": "cta",
+      "props": {
+        "heading": "Get Started",
+        "body": "Contact us to learn more about our services and how we can help you with your apparel manufacturing needs.",
+        "action": {
+          "label": "Contact Us",
+          "targetPath": "/contact"
+        }
+      }
+    }
+  ]
+}

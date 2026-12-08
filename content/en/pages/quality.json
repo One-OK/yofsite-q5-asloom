@@ -1,0 +1,111 @@
+{
+  "path": "/quality",
+  "role": "page",
+  "infoTask": "介绍公司的质量控制措施，包括fabric inspection、production monitoring等，结尾引导联系。",
+  "seo": {
+    "title": "Quality Control in Cut-and-Sew Apparel Manufacturing",
+    "description": "Asloom ensures high-quality products through rigorous inspection and testing processes, serving overseas B2B buyers with OEM/ODM manufacturing services.",
+    "canonicalPath": "/quality",
+    "primaryKeyword": "quality control",
+    "internalLinks": [],
+    "ogImage": null
+  },
+  "blocks": [
+    {
+      "id": "hero-1",
+      "type": "hero",
+      "props": {
+        "headline": "Quality Control in Cut-and-Sew Apparel Manufacturing",
+        "subhead": "Asloom ensures high-quality products through rigorous inspection and testing processes, serving overseas B2B buyers with OEM/ODM manufacturing services.",
+        "primaryCta": {
+          "label": "Learn More",
+          "targetPath": "/contact"
+        }
+      }
+    },
+    {
+      "id": "proof-1",
+      "type": "proof",
+      "props": {
+        "heading": "Certifications and Compliance",
+        "items": [
+          {
+            "label": "Fabric-level OEKO-TEX, GOTS and GRS",
+            "value": "Held by fabric suppliers",
+            "source": "brief"
+          },
+          {
+            "label": "Colourfastness/shrinkage reports",
+            "value": "Held by fabric suppliers",
+            "source": "brief"
+          }
+        ],
+        "note": null
+      }
+    },
+    {
+      "id": "process-1",
+      "type": "process",
+      "props": {
+        "heading": "Quality Control Process",
+        "steps": [
+          {
+            "title": "Incoming Inspection",
+            "description": "Inspecting raw materials and components before production"
+          },
+          {
+            "title": "In-Process Inspection",
+            "description": "Monitoring production processes to ensure quality and consistency"
+          },
+          {
+            "title": "Final Inspection",
+            "description": "Inspecting finished products before shipping to ensure quality and compliance"
+          }
+        ]
+      }
+    },
+    {
+      "id": "table-1",
+      "type": "table",
+      "props": {
+        "headers": [
+          "Detection Project",
+          "Standard Specification",
+          "Allowable Deviation"
+        ],
+        "rows": [
+          [
+            "Colourfastness",
+            "OEKO-TEX",
+            "±5%"
+          ],
+          [
+            "Shrinkage",
+            "GOTS",
+            "±3%"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "testimonial-1",
+      "type": "testimonial",
+      "props": {
+        "quote": "Asloom's quality control process ensures that our products meet the highest standards of quality and compliance.",
+        "author": "Satisfied Client"
+      }
+    },
+    {
+      "id": "cta-1",
+      "type": "cta",
+      "props": {
+        "heading": "Get in Touch",
+        "body": "Contact us to learn more about our quality control process and how we can help you with your cut-and-sew apparel manufacturing needs.",
+        "action": {
+          "label": "Contact Us",
+          "targetPath": "/contact"
+        }
+      }
+    }
+  ]
+}

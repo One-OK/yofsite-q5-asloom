@@ -1,0 +1,46 @@
+{
+  "path": "/terms",
+  "role": "page",
+  "infoTask": "介绍公司的服务条款，包括付款、交货、退货等，结尾引导联系。",
+  "seo": {
+    "title": "Terms and Conditions — Request a quote",
+    "description": "Asloom is committed to providing high-quality cut-and-sew apparel manufacturing services to our B2B buyers worldwide. Contact us to request a quote.",
+    "canonicalPath": "/terms",
+    "primaryKeyword": "terms and conditions",
+    "internalLinks": [],
+    "ogImage": null
+  },
+  "blocks": [
+    {
+      "id": "hero-1",
+      "type": "hero",
+      "props": {
+        "headline": "Terms and Conditions",
+        "subhead": "Asloom is committed to providing high-quality cut-and-sew apparel manufacturing services to our B2B buyers worldwide.",
+        "primaryCta": {
+          "label": "Contact Us",
+          "targetPath": "/contact"
+        }
+      }
+    },
+    {
+      "id": "text-1",
+      "type": "text",
+      "props": {
+        "text": "Our terms and conditions outline the policies and procedures for our services, including payment, delivery, and returns. Please read these terms carefully before placing an order."
+      }
+    },
+    {
+      "id": "cta-1",
+      "type": "cta",
+      "props": {
+        "heading": "Have Questions or Need Assistance?",
+        "body": "If you have any questions or concerns about our terms and conditions, please don't hesitate to contact us.",
+        "action": {
+          "label": "Contact Us",
+          "targetPath": "/contact"
+        }
+      }
+    }
+  ]
+}

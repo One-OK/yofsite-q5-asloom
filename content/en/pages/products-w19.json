@@ -1,0 +1,36 @@
+{
+  "path": "/products/w19",
+  "role": "product",
+  "collection": "products",
+  "itemKey": "w19",
+  "infoTask": "Read the Hoodie Manufacturer — Style W19 specification and send an enquiry.",
+  "seo": {
+    "title": "Hoodie Manufacturer — Style W19 | Asloom",
+    "description": "Style W19 in the Hoodies programme. OEM/ODM — cut and sewn to your specification. Send your specifications or a reference sample for a quote.",
+    "canonicalPath": "/products/w19",
+    "primaryKeyword": "Hoodie Manufacturer — Style W19",
+    "internalLinks": [],
+    "ogImage": null
+  },
+  "blocks": [
+    {
+      "id": "detail-w19",
+      "type": "product-detail",
+      "props": {
+        "itemKey": "w19"
+      }
+    },
+    {
+      "id": "cta-contact",
+      "type": "cta",
+      "props": {
+        "heading": "Start your order",
+        "body": "Tell us what you need — Asloom will reply with a quote.",
+        "action": {
+          "label": "Contact us",
+          "targetPath": "/contact"
+        }
+      }
+    }
+  ]
+}

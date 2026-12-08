@@ -1,0 +1,36 @@
+{
+  "path": "/products/78058",
+  "role": "product",
+  "collection": "products",
+  "itemKey": "78058",
+  "infoTask": "Read the Sweatshirt Manufacturer — Style 78058 specification and send an enquiry.",
+  "seo": {
+    "title": "Sweatshirt Manufacturer — Style 78058 | Asloom",
+    "description": "Style 78058 in the Sweatshirts programme. OEM/ODM — cut and sewn to your specification. Send your specifications or a reference sample for a quote.",
+    "canonicalPath": "/products/78058",
+    "primaryKeyword": "Sweatshirt Manufacturer — Style 78058",
+    "internalLinks": [],
+    "ogImage": null
+  },
+  "blocks": [
+    {
+      "id": "detail-78058",
+      "type": "product-detail",
+      "props": {
+        "itemKey": "78058"
+      }
+    },
+    {
+      "id": "cta-contact",
+      "type": "cta",
+      "props": {
+        "heading": "Start your order",
+        "body": "Tell us what you need — Asloom will reply with a quote.",
+        "action": {
+          "label": "Contact us",
+          "targetPath": "/contact"
+        }
+      }
+    }
+  ]
+}

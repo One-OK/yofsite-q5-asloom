@@ -1,0 +1,54 @@
+{
+  "path": "/glossary",
+  "role": "page",
+  "infoTask": "解释行业术语，包括MOQ、OEM/ODM等，结尾引导联系。",
+  "seo": {
+    "title": "Asloom: Your Partner in Cut-and-Sew Apparel | Asloom",
+    "description": "We provide OEM/ODM manufacturing services with low MOQ and fast lead time. Tell us what you need and we will reply with a quote.",
+    "canonicalPath": "/glossary",
+    "primaryKeyword": "Asloom: Your Partner in Cut-and-Sew",
+    "internalLinks": []
+  },
+  "blocks": [
+    {
+      "id": "hero-1",
+      "type": "hero",
+      "props": {
+        "headline": "Asloom: Your Partner in Cut-and-Sew Apparel Manufacturing",
+        "subhead": "We provide OEM/ODM manufacturing services with low MOQ and fast lead time.",
+        "primaryCta": {
+          "label": "Contact Us",
+          "targetPath": "/contact"
+        }
+      }
+    },
+    {
+      "id": "definition-1",
+      "type": "definition",
+      "props": {
+        "term": "MOQ",
+        "definition": "Minimum Order Quantity, the smallest amount of products that can be ordered from a supplier."
+      }
+    },
+    {
+      "id": "definition-2",
+      "type": "definition",
+      "props": {
+        "term": "OEM/ODM",
+        "definition": "Original Equipment Manufacturer (OEM) and Original Design Manufacturer (ODM) refer to the production of products by a manufacturer for another company's brand."
+      }
+    },
+    {
+      "id": "cta-1",
+      "type": "cta",
+      "props": {
+        "heading": "Get in Touch with Asloom",
+        "body": "If you have any questions or would like to learn more about our services, please don't hesitate to contact us.",
+        "action": {
+          "label": "Contact Us",
+          "targetPath": "/contact"
+        }
+      }
+    }
+  ]
+}

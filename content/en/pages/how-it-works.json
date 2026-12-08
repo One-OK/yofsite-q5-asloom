@@ -1,0 +1,101 @@
+{
+  "path": "/how-it-works",
+  "role": "page",
+  "infoTask": "介绍公司的工作流程，包括sampling、bulk production、quality control等，结尾引导联系。",
+  "seo": {
+    "title": "Your Partner in Cut-and-Sew Apparel Manufacturing | Asloom",
+    "description": "Asloom provides OEM/ODM manufacturing services with low MOQ of 100 pcs per style and colour, serving brands, teams, gyms, and uniform/promo buyers worldwide.",
+    "canonicalPath": "/how-it-works",
+    "primaryKeyword": "Your Partner in Cut-and-Sew Apparel",
+    "internalLinks": []
+  },
+  "blocks": [
+    {
+      "id": "hero-1",
+      "type": "hero",
+      "props": {
+        "headline": "Your Partner in Cut-and-Sew Apparel Manufacturing",
+        "subhead": "Asloom provides OEM/ODM manufacturing services with low MOQ of 100 pcs per style and colour, serving brands, teams, gyms, and uniform/promo buyers worldwide.",
+        "primaryCta": {
+          "label": "Get Started",
+          "targetPath": "/contact"
+        }
+      }
+    },
+    {
+      "id": "process-1",
+      "type": "process",
+      "props": {
+        "heading": "How We Work",
+        "steps": [
+          {
+            "title": "Sampling",
+            "description": "We provide sampling services with a lead time of 7-15 days. Buyer email approval is required before bulk cutting."
+          },
+          {
+            "title": "Bulk Production",
+            "description": "Our bulk lead time is approximately 30 days. We accept third-party inspection and provide dispatch photos."
+          },
+          {
+            "title": "Quality Control",
+            "description": "We have a team of 90 people and partner with a factory that has over 20 years of experience. We also provide fabric approval and swatch cards upon request."
+          }
+        ]
+      }
+    },
+    {
+      "id": "features-1",
+      "type": "features",
+      "props": {
+        "heading": "What We Offer",
+        "items": [
+          {
+            "title": "Low MOQ",
+            "description": "We offer a low MOQ of 100 pcs per style and colour, making it easier for you to start your production."
+          },
+          {
+            "title": "Fast Sampling",
+            "description": "Our sampling lead time is 7-15 days, and we also offer express sampling services with a lead time of 3-5 days."
+          },
+          {
+            "title": "Quality Assurance",
+            "description": "We have a team of 90 people and partner with a factory that has over 20 years of experience, ensuring high-quality products."
+          }
+        ]
+      }
+    },
+    {
+      "id": "faq-1",
+      "type": "faq",
+      "props": {
+        "heading": "Frequently Asked Questions",
+        "items": [
+          {
+            "question": "What is your MOQ?",
+            "answer": "Our MOQ is 100 pcs per style and colour."
+          },
+          {
+            "question": "How long does sampling take?",
+            "answer": "Our sampling lead time is 7-15 days."
+          },
+          {
+            "question": "Do you accept third-party inspection?",
+            "answer": "Yes, we accept third-party inspection and provide dispatch photos."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cta-1",
+      "type": "cta",
+      "props": {
+        "heading": "Get Started Today",
+        "body": "Contact us to learn more about our OEM/ODM manufacturing services and how we can help you with your apparel production needs.",
+        "action": {
+          "label": "Contact Us",
+          "targetPath": "/contact"
+        }
+      }
+    }
+  ]
+}

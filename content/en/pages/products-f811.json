@@ -1,0 +1,36 @@
+{
+  "path": "/products/f811",
+  "role": "product",
+  "collection": "products",
+  "itemKey": "f811",
+  "infoTask": "Read the Sweatshirt Manufacturer — Style F811 specification and send an enquiry.",
+  "seo": {
+    "title": "Sweatshirt Manufacturer — Style F811 | Asloom",
+    "description": "Style F811 in the Sweatshirts programme. OEM/ODM — cut and sewn to your specification. Send your specifications or a reference sample for a quote.",
+    "canonicalPath": "/products/f811",
+    "primaryKeyword": "Sweatshirt Manufacturer — Style F811",
+    "internalLinks": [],
+    "ogImage": null
+  },
+  "blocks": [
+    {
+      "id": "detail-f811",
+      "type": "product-detail",
+      "props": {
+        "itemKey": "f811"
+      }
+    },
+    {
+      "id": "cta-contact",
+      "type": "cta",
+      "props": {
+        "heading": "Start your order",
+        "body": "Tell us what you need — Asloom will reply with a quote.",
+        "action": {
+          "label": "Contact us",
+          "targetPath": "/contact"
+        }
+      }
+    }
+  ]
+}
